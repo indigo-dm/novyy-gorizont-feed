@@ -1,37 +1,37 @@
 {
   "slug": "vishnevyy-sad",
   "project": "ЖК Вишнёвый сад",
-  "checked_at": "2026-12-02T13:18:44+03:00",
-  "source_ads": 290,
-  "full_ads": 290,
+  "checked_at": "2026-12-04T00:19:09+03:00",
+  "source_ads": 288,
+  "full_ads": 288,
   "excluded_ads": 0,
   "unique_plans": 82,
   "source_tag_counts": {
-    "AdStatus": 290,
-    "Address": 290,
-    "BuiltYear": 143,
-    "Category": 290,
-    "ContactMethod": 290,
-    "ContactPhone": 290,
-    "Decoration": 290,
-    "Description": 290,
-    "Floor": 290,
-    "Floors": 290,
-    "HouseType": 290,
-    "Id": 290,
-    "KitchenSpace": 290,
-    "Latitude": 260,
-    "LivingSpace": 290,
-    "Longitude": 260,
-    "ManagerName": 290,
-    "MarketType": 290,
-    "NewDevelopmentId": 290,
-    "OperationType": 290,
-    "Price": 290,
-    "PropertyRights": 290,
-    "Rooms": 290,
-    "Square": 290,
-    "Status": 290
+    "AdStatus": 288,
+    "Address": 288,
+    "BuiltYear": 141,
+    "Category": 288,
+    "ContactMethod": 288,
+    "ContactPhone": 288,
+    "Decoration": 288,
+    "Description": 288,
+    "Floor": 288,
+    "Floors": 288,
+    "HouseType": 288,
+    "Id": 288,
+    "KitchenSpace": 288,
+    "Latitude": 258,
+    "LivingSpace": 288,
+    "Longitude": 258,
+    "ManagerName": 288,
+    "MarketType": 288,
+    "NewDevelopmentId": 288,
+    "OperationType": 288,
+    "Price": 288,
+    "PropertyRights": 288,
+    "Rooms": 288,
+    "Square": 288,
+    "Status": 288
   },
   "parameter_catalog": [
     {
@@ -5277,169 +5277,6 @@
       "excluded_from_feed": false
     },
     {
-      "id": "12340413",
-      "house_id": "8276816",
-      "house": "Дом · ID 8276816",
-      "rooms": "1",
-      "area": "37.3",
-      "floor": "9",
-      "floors": "10",
-      "price": "5371200",
-      "decoration": "Без отделки",
-      "plan_id": "plan-e0819c4a5e7a",
-      "card_version": "592eeff18abdc784",
-      "image": "https://feed-api.indigo-dm.ru/media/projects/vishnevyy-sad/previews/12340413.webp",
-      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/vishnevyy-sad/thumbnails/12340413.webp",
-      "final_image": "https://feed-api.indigo-dm.ru/media/projects/vishnevyy-sad/images/12340413.png",
-      "promotion": null,
-      "source_images": [
-        {
-          "id": "src-594b269cd7b8",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/64e081e3ca02d.png",
-          "position": 1
-        },
-        {
-          "id": "src-626c849a13cf",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/64e88e8402f84.jpg",
-          "position": 2
-        },
-        {
-          "id": "src-b040c37e1715",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a00c5930.jpg",
-          "position": 3
-        },
-        {
-          "id": "src-9ead460df0d9",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a1c6c351.jpg",
-          "position": 4
-        },
-        {
-          "id": "src-2edf9c52ac82",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a62242ee.jpg",
-          "position": 5
-        },
-        {
-          "id": "src-5c37f3bbff91",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88aa90acca.jpg",
-          "position": 6
-        },
-        {
-          "id": "src-5daac3957db8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/678e47cf92ab4.jpg",
-          "position": 7
-        },
-        {
-          "id": "src-35ab1db4ed01",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/64db62b766435.png",
-          "position": 8
-        }
-      ],
-      "feed_images": [
-        {
-          "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/vishnevyy-sad/images/12340413/592eeff18abdc784.png",
-          "kind": "generated"
-        },
-        {
-          "id": "src-594b269cd7b8",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/64e081e3ca02d.png",
-          "kind": "source"
-        },
-        {
-          "id": "src-626c849a13cf",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/64e88e8402f84.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-b040c37e1715",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a00c5930.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-9ead460df0d9",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a1c6c351.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-2edf9c52ac82",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a62242ee.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-5c37f3bbff91",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88aa90acca.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-5daac3957db8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/678e47cf92ab4.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-35ab1db4ed01",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/64db62b766435.png",
-          "kind": "source"
-        }
-      ],
-      "feed_parameters": {},
-      "source_tags": [
-        "AdStatus",
-        "Address",
-        "BuiltYear",
-        "Category",
-        "ContactMethod",
-        "ContactPhone",
-        "Decoration",
-        "Description",
-        "Floor",
-        "Floors",
-        "HouseType",
-        "Id",
-        "KitchenSpace",
-        "Latitude",
-        "LivingSpace",
-        "Longitude",
-        "ManagerName",
-        "MarketType",
-        "NewDevelopmentId",
-        "OperationType",
-        "Price",
-        "PropertyRights",
-        "Rooms",
-        "Square",
-        "Status"
-      ],
-      "source_values": {
-        "Id": "12340413",
-        "ContactMethod": "По телефону и в сообщениях",
-        "ManagerName": "Отдел продаж",
-        "ContactPhone": "+78632098967",
-        "Category": "Квартиры",
-        "OperationType": "Продам",
-        "PropertyRights": "Застройщик",
-        "Address": "Аксай, Аксайский район, Ростовская область",
-        "Latitude": "47.281047",
-        "Longitude": "39.860683",
-        "Description": "Продаётся 1-комнатная квартира 37,3 кв. м в центре Аксая, 5 км до Ростова. Дом сдан!<br><br>О квартире:<br>•  Просторная кухня-гостиная, которую удобно зонировать<br>•  Отдельная спальня правильной квадратной формы<br>•  Прихожая с нишей под гардероб<br>•  Совместный санузел<br>• Расширенные окна Рехау, квартира очень светлая<br>•  9 этаж<br><br>ЖК «Вишневый сад»:<br>•  Прочный монолитный дом с кирпичной облицовкой<br>•  Мало- и среднеэтажная застройка: от 4 до 9 этажей <br>•  Теплые дома с экономией на коммунальных платежах до 60%<br>•  Индивидуальное отопление<br>•  Просторные квартиры с потолками до 3 м<br>•  Современные  планировки с гардеробными и 2 санузлами<br>•  Всего 5–7 квартир на этаже <br>•  Витражное или расширенное остекление <br>•  Просторный двор с детской площадкой и ландшафтным озеленением<br>•  Парковка рядом с домом — без проблем с местом<br>•  Внутри ЖК предусмотрены магазины, салоны красоты, ПВЗ — всё для жизни<br>•  Дом сдан<br><br>Расположение:<br>• Удобный выезд, 10 минут на авто до Ростова-на-Дону<br>• Рядом 4 садика, 2 школы, секции, бассейн, ледовая арена и современные парки <br><br>Почему выбирают «Вишнёвый сад»:<br>Готовый комфорт, продуманные планировки, тихий двор и надёжные дома — всё, что нужно для жизни и семьи. Жилой комплекс в Аксае, созданный по принципам ответственного девелопмента.<br><br>Свяжитесь с нами, чтобы подобрать подходящую квартиру!",
-        "Price": "5371200",
-        "Square": "37.3",
-        "Decoration": "Без отделки",
-        "Floor": "9",
-        "Status": "Квартира",
-        "MarketType": "Новостройка",
-        "NewDevelopmentId": "8276816",
-        "Rooms": "1",
-        "BuiltYear": "2025",
-        "KitchenSpace": "0",
-        "LivingSpace": "0",
-        "Floors": "10",
-        "HouseType": "Монолитно-кирпичный",
-        "AdStatus": "Free"
-      },
-      "source_description": "Продаётся 1-комнатная квартира 37,3 кв. м в центре Аксая, 5 км до Ростова. Дом сдан!<br><br>О квартире:<br>•  Просторная кухня-гостиная, которую удобно зонировать<br>•  Отдельная спальня правильной квадратной формы<br>•  Прихожая с нишей под гардероб<br>•  Совместный санузел<br>• Расширенные окна Рехау, квартира очень светлая<br>•  9 этаж<br><br>ЖК «Вишневый сад»:<br>•  Прочный монолитный дом с кирпичной облицовкой<br>•  Мало- и среднеэтажная застройка: от 4 до 9 этажей <br>•  Теплые дома с экономией на коммунальных платежах до 60%<br>•  Индивидуальное отопление<br>•  Просторные квартиры с потолками до 3 м<br>•  Современные  планировки с гардеробными и 2 санузлами<br>•  Всего 5–7 квартир на этаже <br>•  Витражное или расширенное остекление <br>•  Просторный двор с детской площадкой и ландшафтным озеленением<br>•  Парковка рядом с домом — без проблем с местом<br>•  Внутри ЖК предусмотрены магазины, салоны красоты, ПВЗ — всё для жизни<br>•  Дом сдан<br><br>Расположение:<br>• Удобный выезд, 10 минут на авто до Ростова-на-Дону<br>• Рядом 4 садика, 2 школы, секции, бассейн, ледовая арена и современные парки <br><br>Почему выбирают «Вишнёвый сад»:<br>Готовый комфорт, продуманные планировки, тихий двор и надёжные дома — всё, что нужно для жизни и семьи. Жилой комплекс в Аксае, созданный по принципам ответственного девелопмента.<br><br>Свяжитесь с нами, чтобы подобрать подходящую квартиру!",
-      "excluded_from_feed": false
-    },
-    {
       "id": "12340364",
       "house_id": "8276816",
       "house": "Дом · ID 8276816",
@@ -8858,169 +8695,6 @@
         "AdStatus": "Free"
       },
       "source_description": "<p>Продаётся уютная 2-комнатная квартира 53,1 кв. м в доме в центре Аксая, 5 км до Ростова. Дом сдан!<br><br>О квартире:<br>• 2 изолированные комнаты с выходом на балкон<br>• Удобная ниша на кухне для приготовления еды<br>• Прихожая с местом под гардероб<br>• Совмещенный санузел<br>• Расширенные окна Рехау, квартира очень светлая<br>• 9 этаж<br><br>ЖК «Вишневый сад»:<br>• Прочный монолитный дом с кирпичной облицовкой<br>• Мало- и среднеэтажная застройка: от 4 до 9 этажей <br>• Теплые дома с экономией на коммунальных платежах до 60%<br>• Индивидуальное отопление<br>• Просторные квартиры с потолками до 3 м<br>• Современные планировки с гардеробными и 2 санузлами<br>• Витражное или расширенное остекление <br>• Просторный двор с детской площадкой и ландшафтным озеленением<br>• Парковка рядом с домом — без проблем с местом<br>• Внутри ЖК предусмотрены магазины, салоны красоты, ПВЗ — всё для жизни<br>• Дом сдан<br><br>Расположение:<br>• Удобный выезд, 10 минут на авто до Ростова-на-Дону<br>• Рядом 4 садика, 2 школы, секции, бассейн, ледовая арена и современные парки<br><br>Почему выбирают «Вишнёвый сад»:<br>Готовый комфорт, продуманные планировки, тихий двор и надежные дома — всё, что нужно для жизни и семьи.<br><br>Свяжитесь с нами, чтобы подобрать подходящую квартиру!<br>Количество квартир ограничено. Подробности уточняйте в отделе продаж.</p>",
-      "excluded_from_feed": false
-    },
-    {
-      "id": "12340348",
-      "house_id": "8276816",
-      "house": "Дом · ID 8276816",
-      "rooms": "2",
-      "area": "53.2",
-      "floor": "7",
-      "floors": "10",
-      "price": "7607600",
-      "decoration": "Без отделки",
-      "plan_id": "plan-ccd83672bc15",
-      "card_version": "112b27971a7f1746",
-      "image": "https://feed-api.indigo-dm.ru/media/projects/vishnevyy-sad/previews/12340348.webp",
-      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/vishnevyy-sad/thumbnails/12340348.webp",
-      "final_image": "https://feed-api.indigo-dm.ru/media/projects/vishnevyy-sad/images/12340348.png",
-      "promotion": null,
-      "source_images": [
-        {
-          "id": "src-7d18ccb05fa0",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/64ddd0d50dc30.png",
-          "position": 1
-        },
-        {
-          "id": "src-626c849a13cf",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/64e88e8402f84.jpg",
-          "position": 2
-        },
-        {
-          "id": "src-b040c37e1715",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a00c5930.jpg",
-          "position": 3
-        },
-        {
-          "id": "src-9ead460df0d9",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a1c6c351.jpg",
-          "position": 4
-        },
-        {
-          "id": "src-2edf9c52ac82",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a62242ee.jpg",
-          "position": 5
-        },
-        {
-          "id": "src-5c37f3bbff91",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88aa90acca.jpg",
-          "position": 6
-        },
-        {
-          "id": "src-5daac3957db8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/678e47cf92ab4.jpg",
-          "position": 7
-        },
-        {
-          "id": "src-bf4d5f286af0",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/64db62b5cfb77.png",
-          "position": 8
-        }
-      ],
-      "feed_images": [
-        {
-          "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/vishnevyy-sad/images/12340348/112b27971a7f1746.png",
-          "kind": "generated"
-        },
-        {
-          "id": "src-7d18ccb05fa0",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/64ddd0d50dc30.png",
-          "kind": "source"
-        },
-        {
-          "id": "src-626c849a13cf",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/64e88e8402f84.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-b040c37e1715",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a00c5930.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-9ead460df0d9",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a1c6c351.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-2edf9c52ac82",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a62242ee.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-5c37f3bbff91",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88aa90acca.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-5daac3957db8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/678e47cf92ab4.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-bf4d5f286af0",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/64db62b5cfb77.png",
-          "kind": "source"
-        }
-      ],
-      "feed_parameters": {},
-      "source_tags": [
-        "AdStatus",
-        "Address",
-        "BuiltYear",
-        "Category",
-        "ContactMethod",
-        "ContactPhone",
-        "Decoration",
-        "Description",
-        "Floor",
-        "Floors",
-        "HouseType",
-        "Id",
-        "KitchenSpace",
-        "Latitude",
-        "LivingSpace",
-        "Longitude",
-        "ManagerName",
-        "MarketType",
-        "NewDevelopmentId",
-        "OperationType",
-        "Price",
-        "PropertyRights",
-        "Rooms",
-        "Square",
-        "Status"
-      ],
-      "source_values": {
-        "Id": "12340348",
-        "ContactMethod": "По телефону и в сообщениях",
-        "ManagerName": "Отдел продаж",
-        "ContactPhone": "+78632098967",
-        "Category": "Квартиры",
-        "OperationType": "Продам",
-        "PropertyRights": "Застройщик",
-        "Address": "Аксай, Аксайский район, Ростовская область",
-        "Latitude": "47.281047",
-        "Longitude": "39.860683",
-        "Description": "Продаётся уютная 2-комнатная квартира 53,2 кв. м в доме в центре Аксая, 5 км до Ростова. Дом сдан!<br><br>О квартире:<br>•  2 изолированные комнаты с выходом на балкон<br>•  Удобная ниша на кухне для приготовления еды<br>•  Прихожая с местом под гардероб<br>•  Совмещенный санузел<br>•  Расширенные окна Рехау, квартира очень светлая<br>• 7 этаж<br><br>ЖК «Вишневый сад»:<br>•  Прочный монолитный дом с кирпичной облицовкой<br>•  Мало- и среднеэтажная застройка: от 4 до 9 этажей <br>•  Теплые дома с экономией на коммунальных платежах до 60%<br>•  Индивидуальное отопление<br>•  Просторные квартиры с потолками до 3 м<br>•  Современные планировки с гардеробными и 2 санузлами<br>•  Витражное или расширенное остекление <br>•  Просторный двор с детской площадкой и ландшафтным озеленением<br>•  Парковка рядом с домом — без проблем с местом<br>•  Внутри ЖК предусмотрены магазины, салоны красоты, ПВЗ — всё для жизни<br>•  Дом сдан<br><br>Расположение:<br>• Удобный выезд, 10 минут на авто до Ростова-на-Дону<br>• Рядом 4 садика, 2 школы, секции, бассейн, ледовая арена и современные парки<br> <br>Почему выбирают «Вишнёвый сад»:<br>Готовый комфорт, продуманные планировки, тихий двор и надежные дома — всё, что нужно для жизни и семьи.<br><br>Свяжитесь с нами, чтобы подобрать подходящую квартиру!<br>Количество квартир ограничено. Подробности уточняйте в отделе продаж.",
-        "Price": "7607600",
-        "Square": "53.2",
-        "Decoration": "Без отделки",
-        "Floor": "7",
-        "Status": "Квартира",
-        "MarketType": "Новостройка",
-        "NewDevelopmentId": "8276816",
-        "Rooms": "2",
-        "BuiltYear": "2025",
-        "KitchenSpace": "0",
-        "LivingSpace": "0",
-        "Floors": "10",
-        "HouseType": "Монолитно-кирпичный",
-        "AdStatus": "Free"
-      },
-      "source_description": "Продаётся уютная 2-комнатная квартира 53,2 кв. м в доме в центре Аксая, 5 км до Ростова. Дом сдан!<br><br>О квартире:<br>•  2 изолированные комнаты с выходом на балкон<br>•  Удобная ниша на кухне для приготовления еды<br>•  Прихожая с местом под гардероб<br>•  Совмещенный санузел<br>•  Расширенные окна Рехау, квартира очень светлая<br>• 7 этаж<br><br>ЖК «Вишневый сад»:<br>•  Прочный монолитный дом с кирпичной облицовкой<br>•  Мало- и среднеэтажная застройка: от 4 до 9 этажей <br>•  Теплые дома с экономией на коммунальных платежах до 60%<br>•  Индивидуальное отопление<br>•  Просторные квартиры с потолками до 3 м<br>•  Современные планировки с гардеробными и 2 санузлами<br>•  Витражное или расширенное остекление <br>•  Просторный двор с детской площадкой и ландшафтным озеленением<br>•  Парковка рядом с домом — без проблем с местом<br>•  Внутри ЖК предусмотрены магазины, салоны красоты, ПВЗ — всё для жизни<br>•  Дом сдан<br><br>Расположение:<br>• Удобный выезд, 10 минут на авто до Ростова-на-Дону<br>• Рядом 4 садика, 2 школы, секции, бассейн, ледовая арена и современные парки<br> <br>Почему выбирают «Вишнёвый сад»:<br>Готовый комфорт, продуманные планировки, тихий двор и надежные дома — всё, что нужно для жизни и семьи.<br><br>Свяжитесь с нами, чтобы подобрать подходящую квартиру!<br>Количество квартир ограничено. Подробности уточняйте в отделе продаж.",
       "excluded_from_feed": false
     },
     {
