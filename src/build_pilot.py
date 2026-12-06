@@ -15,7 +15,7 @@ from urllib.parse import urlparse, urlunparse
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
-from project_context import ASSETS_DIR, CONFIG_PATH, INPUT_DIR, OUTPUT_DIR, ROOT, RULES_PATH, WORK_DIR
+from project_context import ASSETS_DIR, CONFIG_PATH, INPUT_DIR, OUTPUT_DIR, PROJECT_SLUG, ROOT, RULES_PATH, WORK_DIR
 
 INPUT_XML = INPUT_DIR / "avito.xml"
 PILOT_MANIFEST_PATH = OUTPUT_DIR / "pilot-manifest.json"
@@ -299,6 +299,23 @@ def move_image(images: list[dict[str, str]], from_position: int, to_position: in
     images.insert(target, image)
 
 
+def resolved_source_images(urls: list[str], config: dict[str, object]) -> list[dict[str, object]]:
+    """Keep source identity while serving explicitly configured, optimized copies."""
+    overrides = config.get("source_image_overrides", {})
+    result = []
+    for index, original in enumerate(urls, start=1):
+        url = original
+        filename = overrides.get(original)
+        if filename:
+            asset = (ASSETS_DIR / filename).resolve()
+            if not asset.is_relative_to(ASSETS_DIR.resolve()) or not asset.is_file():
+                raise ValueError(f"Missing or invalid optimized source image: {filename}")
+            relative = asset.relative_to(ASSETS_DIR.resolve()).as_posix()
+            url = f"{MEDIA_PUBLIC_ROOT}/projects/{PROJECT_SLUG}/assets/{relative}"
+        result.append({"id": source_image_id(original), "url": url, "position": index})
+    return result
+
+
 def output_images(
     item: dict[str, object], image_config: dict[str, object], public_base: str
 ) -> list[dict[str, str]]:
@@ -311,11 +328,14 @@ def output_images(
         "url": generated_url,
         "kind": "generated",
     }]
+    source_items = item.get("source_image_items")
+    if source_items is None:
+        source_items = resolved_source_images(item["source_images"], {})
     images.extend({
-        "id": source_image_id(url),
-        "url": url,
+        "id": image["id"],
+        "url": image["url"],
         "kind": "source",
-    } for url in item["source_images"])
+    } for image in source_items)
     override = image_config.get("lot_overrides", {}).get(str(item["id"]), {})
     for added in override.get("added", []):
         images.append({"id": str(added["id"]), "url": canonical_media_url(added["url"]), "kind": "added"})
@@ -490,10 +510,7 @@ def main() -> None:
 
     def decorate_item(item: dict[str, object]) -> None:
         item["promotion"] = active_promotion(item, rules, today)
-        item["source_image_items"] = [
-            {"id": source_image_id(url), "url": url, "position": index}
-            for index, url in enumerate(item["source_images"], start=1)
-        ]
+        item["source_image_items"] = resolved_source_images(item["source_images"], config)
         item["feed_parameters"] = output_parameters(item, parameter_config)
         item["card_version"] = card_version(item, current_renderer_digest)
         item["feed_images"] = output_images(item, image_config, public_base)

@@ -1,6 +1,9 @@
 {
   "project": "ЖК Труда 12/3",
   "source_feed_key": "truda-12-3",
+  "source_image_overrides": {
+    "https://pb12296.profitbase.ru/uploads/building_image/12296/6810cc156decd.png": "optimized/profitbase-6810cc156decd-50c5c44cf834.png"
+  },
   "public_image_base_url": "https://feed-api.indigo-dm.ru/media/projects/truda-12-3/images",
   "brand": {
     "green": "#194820",

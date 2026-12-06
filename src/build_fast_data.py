@@ -50,6 +50,13 @@ PROJECT_SITE.mkdir(parents=True, exist_ok=True)
 shutil.copy2(OUTPUT_DIR / "pilot-avito.xml", PROJECT_SITE / "pilot-avito.xml")
 shutil.copy2(OUTPUT_DIR / "avito.xml", PROJECT_SITE / "avito.xml")
 shutil.copy2(INPUT_DIR / "avito.xml", PROJECT_SITE / "source-profitbase.xml")
+for filename in config.get("source_image_overrides", {}).values():
+    asset = (ASSETS_DIR / filename).resolve()
+    if not asset.is_relative_to(ASSETS_DIR.resolve()) or not asset.is_file():
+        raise ValueError(f"Missing or invalid optimized source image: {filename}")
+    destination = PROJECT_SITE / "assets" / asset.relative_to(ASSETS_DIR.resolve())
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(asset, destination)
 
 public_items = []
 for item in manifest["items"]:

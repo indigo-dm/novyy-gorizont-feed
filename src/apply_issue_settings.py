@@ -76,12 +76,12 @@ def string_list(
     value: object,
     name: str,
     allowed: set[str] | None = None,
-    maximum: int = 250,
+    maximum: int | None = 250,
 ) -> list[str]:
     if not isinstance(value, list):
         raise ValueError(f"{name} must be a list")
     result = list(dict.fromkeys(str(item).strip() for item in value if str(item).strip()))
-    if len(result) > maximum:
+    if maximum is not None and len(result) > maximum:
         raise ValueError(f"{name} contains too many values")
     if allowed is not None and not set(result).issubset(allowed):
         raise ValueError(f"{name} contains unsupported values")
@@ -138,8 +138,8 @@ def filters(source: dict[str, object], name: str, allowed_houses: set[str]) -> d
     area_max = nullable_number(source.get("area_max"), f"{name}.area_max")
     if area_min is not None and area_max is not None and area_min > area_max:
         raise ValueError(f"{name}: area_min is greater than area_max")
-    include_ids = string_list(source.get("include_ids", []), f"{name}.include_ids")
-    exclude_ids = string_list(source.get("exclude_ids", []), f"{name}.exclude_ids")
+    include_ids = string_list(source.get("include_ids", []), f"{name}.include_ids", maximum=None)
+    exclude_ids = string_list(source.get("exclude_ids", []), f"{name}.exclude_ids", maximum=None)
     floors = string_list(source.get("floors", []), f"{name}.floors")
     plan_ids = string_list(source.get("plan_ids", []), f"{name}.plan_ids")
     if any(not value.isdigit() for value in include_ids + exclude_ids):
@@ -259,8 +259,8 @@ def settings_map(value: object, name: str) -> dict[str, object]:
 def image_settings(value: object, allowed_houses: set[str], project_slug: str) -> dict[str, object]:
     source = value if isinstance(value, dict) else {}
     raw_overrides = source.get("lot_overrides", {})
-    if not isinstance(raw_overrides, dict) or len(raw_overrides) > 250:
-        raise ValueError("image_settings.lot_overrides must be an object with no more than 250 lots")
+    if not isinstance(raw_overrides, dict):
+        raise ValueError("image_settings.lot_overrides must be an object")
     overrides: dict[str, object] = {}
     for lot_id, raw in raw_overrides.items():
         lot_id = str(lot_id)
@@ -365,8 +365,8 @@ def image_settings(value: object, allowed_houses: set[str], project_slug: str) -
 def parameter_settings(value: object, allowed_houses: set[str]) -> dict[str, object]:
     source = value if isinstance(value, dict) else {}
     raw_lots = source.get("lot_values", {})
-    if not isinstance(raw_lots, dict) or len(raw_lots) > 250:
-        raise ValueError("parameter_settings.lot_values must be an object with no more than 250 lots")
+    if not isinstance(raw_lots, dict):
+        raise ValueError("parameter_settings.lot_values must be an object")
     lots = {}
     for lot_id, values in raw_lots.items():
         lot_id = str(lot_id)
@@ -678,8 +678,8 @@ def validate(
         ends_at = iso_date(source.get("ends_at"), "ends_at")
         if starts_at and ends_at and starts_at > ends_at:
             raise ValueError(f"Rule {rule_id}: starts_at is after ends_at")
-        include_ids = string_list(source.get("include_ids", []), "include_ids")
-        exclude_ids = string_list(source.get("exclude_ids", []), "exclude_ids")
+        include_ids = string_list(source.get("include_ids", []), "include_ids", maximum=None)
+        exclude_ids = string_list(source.get("exclude_ids", []), "exclude_ids", maximum=None)
         floors = string_list(source.get("floors", []), "floors")
         apartment_numbers = string_list(source.get("apartment_numbers", []), "apartment_numbers", maximum=1000)
         if any(not value.isdigit() for value in include_ids + exclude_ids):
@@ -705,7 +705,7 @@ def validate(
             "include_ids": include_ids,
             "exclude_ids": exclude_ids,
         })
-    excluded_lot_ids = string_list(payload.get("excluded_lot_ids", []), "excluded_lot_ids")
+    excluded_lot_ids = string_list(payload.get("excluded_lot_ids", []), "excluded_lot_ids", maximum=None)
     if any(not value.isdigit() for value in excluded_lot_ids):
         raise ValueError("excluded_lot_ids must contain digits only")
     return {
