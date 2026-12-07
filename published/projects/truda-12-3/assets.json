@@ -53,6 +53,17 @@
       "uploaded": false
     },
     {
+      "key": "asset-125d90952cbc",
+      "name": "Profitbase 6810cc156decd 50c5c44cf834",
+      "description": "Загруженный фирменный материал объекта.",
+      "filename": "optimized/profitbase-6810cc156decd-50c5c44cf834.png",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/truda-12-3/assets/optimized/profitbase-6810cc156decd-50c5c44cf834.png",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
       "key": "asset-4e57c584baf2",
       "name": "Интерьер ванной",
       "description": "Дополнительный фирменный рендер объекта.",
