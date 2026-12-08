@@ -18,6 +18,54 @@ import xml.etree.ElementTree as ET
 FIELDS = ("ID", "URL", "Image", "Title", "Description", "Price", "Currency")
 
 
+def normalize_settings(value=None):
+    value = value if value is not None else {}
+    if not isinstance(value, dict):
+        raise ValueError('Некорректные условия Яндекса')
+    conditions, ids, images = value.get('conditions', []), value.get('include_ids', []), value.get('images', {})
+    if not isinstance(conditions, list) or not isinstance(ids, list) or not isinstance(images, dict):
+        raise ValueError('Некорректные условия Яндекса')
+    clean = []
+    for rule in conditions:
+        if not isinstance(rule, dict) or not isinstance(rule.get('field'), str) or not re.fullmatch(r'[A-Za-z][A-Za-z0-9_]{0,63}', rule['field']) or rule.get('op') not in {'eq','neq','contains','gte','lte','in'} or not isinstance(rule.get('value'), str) or not rule['value'].strip():
+            raise ValueError('Заполните все условия отбора')
+        entry = {key: rule[key].strip() for key in ('field','op','value')}
+        if entry['op'] in {'gte','lte'} and not re.fullmatch(r'-?\d+(?:[.,]\d+)?', entry['value']):
+            raise ValueError('Для сравнения укажите число')
+        clean.append(entry)
+    if any(not isinstance(lot, str) or not lot for lot in ids):
+        raise ValueError('Некорректный выбор квартир')
+    clean_images = {}
+    for lot, ref in images.items():
+        if not lot or not isinstance(ref, dict) or not isinstance(ref.get('id'), str) or not isinstance(ref.get('url'), str) or not re.match(r'^https?://', ref['url']):
+            raise ValueError('Некорректный выбор изображения')
+        clean_images[lot] = {'id':ref['id'], 'url':ref['url']}
+    result = {'conditions':clean, 'include_ids':list(dict.fromkeys(ids)), 'images':clean_images}
+    if len(json.dumps(result, ensure_ascii=False, separators=(',', ':')).encode('utf-8')) > 1024 * 1024:
+        raise ValueError('Настройки Яндекса превышают 1 МБ')
+    return result
+
+
+def needs_inventory(settings):
+    return any(rule['field'] in {'plan_id','house_id'} for rule in settings['conditions']) or any(ref['id'] for ref in settings['images'].values())
+
+
+def matches(fields, lot, settings):
+    if settings['include_ids'] and lot not in settings['include_ids']:
+        return False
+    for rule in settings['conditions']:
+        actual, expected, op = str(fields.get(rule['field'], '')).strip(), rule['value'], rule['op']
+        if op == 'eq' and actual != expected or op == 'neq' and actual == expected or op == 'contains' and expected.lower() not in actual.lower() or op == 'in' and actual not in [v.strip() for v in expected.split(';')]:
+            return False
+        if op in {'gte','lte'}:
+            if not re.fullmatch(r'-?\d+(?:[.,]\d+)?', actual):
+                return False
+            left, right = Decimal(actual.replace(',','.')), Decimal(expected.replace(',','.'))
+            if op == 'gte' and left < right or op == 'lte' and left > right:
+                return False
+    return True
+
+
 def validate_template(value: str) -> str:
     template = value.strip()
     if not template or len(template) > 2048 or any(character.isspace() for character in template):
@@ -76,8 +124,12 @@ def plain_text(value: str) -> str:
     return "\n".join(line for line in (" ".join(line.split()) for line in "".join(parser.parts).splitlines()) if line)
 
 
-def generate(xml: bytes, template: str, project_name: str, allow_empty: bool = False) -> tuple[bytes, int]:
+def generate(xml: bytes, template: str, project_name: str, allow_empty: bool = False, settings=None, inventory=None) -> tuple[bytes, int]:
     template = validate_template(template)
+    settings = normalize_settings(settings)
+    if needs_inventory(settings) and inventory is None:
+        raise ValueError('Для условий или изображений нужен опубликованный каталог квартир')
+    items = {str(item['id']):item for item in (inventory or {}).get('items', [])}
     if b"<!DOCTYPE" in xml.upper():
         raise ValueError("Неподдерживаемый DOCTYPE")
     root = ET.fromstring(xml)
@@ -88,6 +140,11 @@ def generate(xml: bytes, template: str, project_name: str, allow_empty: bool = F
     for ad in root.findall("Ad"):
         text = lambda tag: (ad.findtext(tag) or "").strip()
         lot_id = text("Id")
+        item = items.get(lot_id, {})
+        fields = {node.tag:(node.text or '').strip() for node in ad if len(node) == 0}
+        fields.update({key:str(item.get(key, '')) for key in ('plan_id','house_id')})
+        if not matches(fields, lot_id, settings):
+            continue
         if not lot_id or lot_id in seen:
             raise ValueError(f"ID {lot_id}: отсутствует или повторяется ID")
         seen.add(lot_id)
@@ -95,6 +152,12 @@ def generate(xml: bytes, template: str, project_name: str, allow_empty: bool = F
             url = page_url(template, {"id": lot_id, "house_id": text("NewDevelopmentId"), "apartment_number": text("ApartmentNumber")})
             images = [image.get("url") or (image.text or "").strip() for image in ad.findall("Images/Image")]
             image = next((value for value in images if urlsplit(value).scheme in {"http", "https"} and urlsplit(value).hostname), "")
+            ref = settings['images'].get(lot_id)
+            if ref:
+                selected = next((entry['url'] for entry in item.get('feed_images', []) if str(entry.get('id', '')) == ref['id']), '') if ref['id'] else ref['url']
+                if selected not in images or not selected:
+                    raise ValueError('Выбранное изображение больше не входит в опубликованную галерею. Выберите другое.')
+                image = selected
             if not image:
                 raise ValueError("Нет ссылки на изображение")
             price = text("Price")
@@ -168,10 +231,17 @@ def refresh_project(store, project: str, project_name: str) -> dict[str, object]
         source = store.read(source_key)
         if source is None:
             raise RuntimeError(f"Published source is missing: {project}")
-        if source[1] == pointer.get("source_etag") and store.head(pointer["csv_key"]):
+        settings = normalize_settings(pointer.get('settings'))
+        inventory_key = f'published/projects/{project}/inventory.json'
+        inventory_record = store.read(inventory_key) if needs_inventory(settings) else None
+        inventory_etag = inventory_record[1] if inventory_record else ''
+        if needs_inventory(settings) and not inventory_record:
+            raise RuntimeError(f'Published inventory is missing: {project}')
+        if source[1] == pointer.get("source_etag") and inventory_etag == pointer.get('inventory_etag', '') and store.head(pointer["csv_key"]):
             return {"project": project, "state": "unchanged"}
         try:
-            csv_body, offers = generate(source[0], pointer["url_template"], project_name, allow_empty=True)
+            inventory = json.loads(inventory_record[0]) if inventory_record else None
+            csv_body, offers = generate(source[0], pointer["url_template"], project_name, allow_empty=True, settings=settings, inventory=inventory)
         except (ValueError, ET.ParseError) as error:
             message = str(error)
             store.write(f"yandex-feeds/{project}/error.json", json.dumps({"manual_revision": pointer.get("manual_revision"), "source_etag": source[1], "message": message, "attempted_at": datetime.now(timezone.utc).isoformat()}, ensure_ascii=False).encode(), "application/json; charset=utf-8")
@@ -179,10 +249,10 @@ def refresh_project(store, project: str, project_name: str) -> dict[str, object]
         revision = str(uuid.uuid4())
         csv_key = f"yandex-feeds/{project}/files/{revision}.csv"
         store.write(csv_key, csv_body, "text/csv; charset=utf-8")
-        if store.head(source_key) != source[1]:
+        if store.head(source_key) != source[1] or inventory_record and store.head(inventory_key) != inventory_etag:
             store.delete(csv_key)
             continue
-        updated = {**pointer, "revision": revision, "csv_key": csv_key, "previous_csv_key": pointer["csv_key"], "source_etag": source[1], "offers": offers, "generated_at": datetime.now(timezone.utc).isoformat()}
+        updated = {**pointer, "revision": revision, "csv_key": csv_key, "previous_csv_key": pointer["csv_key"], "source_etag": source[1], "inventory_etag":inventory_etag, "offers": offers, "generated_at": datetime.now(timezone.utc).isoformat()}
         if store.write(pointer_key, json.dumps(updated, ensure_ascii=False).encode(), "application/json; charset=utf-8", if_match=record[1]):
             return {"project": project, "state": "updated", "offers": offers}
         store.delete(csv_key)

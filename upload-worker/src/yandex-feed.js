@@ -1,4 +1,6 @@
+import {normalizeSettings} from './yandex-options.js';
 const MAX_CSV_BYTES = 32 * 1024 * 1024;
+const needsInventory = settings => settings.conditions.some(rule => ['plan_id','house_id'].includes(rule.field)) || Object.values(settings.images).some(ref => ref.id);
 const HEADER = 'ID,URL,Image,Title,Description,Price,Currency';
 const pointerKey = project => `published/projects/${project}/yandex-feed.json`;
 const errorKey = project => `yandex-feeds/${project}/error.json`;
@@ -42,22 +44,31 @@ export async function feedStatus(request, env, origin, helpers) {
   const {pointer} = await readPointer(env,project);
   if (!pointer) return helpers.json({project,configured:false},200,origin,env);
   const source = await env.FEED_STORAGE.head(`published/projects/${project}/avito.xml`);
+  const settings = normalizeSettings(pointer.settings);
+  const inventory = needsInventory(settings) ? await env.FEED_STORAGE.head(`published/projects/${project}/inventory.json`) : null;
   const errorObject = await env.FEED_STORAGE.get(errorKey(project));
   const error = errorObject ? await errorObject.json() : null;
-  const fresh = Boolean(source && source.httpEtag === pointer.source_etag);
-  return helpers.json({project,configured:true,url_template:pointer.url_template,url:publicUrl(request,env,project,helpers),offers:pointer.offers,generated_at:pointer.generated_at,revision:pointer.revision,source_fresh:fresh,error:!fresh && error?.manual_revision === pointer.manual_revision && error?.source_etag === source?.httpEtag ? error.message : ''},200,origin,env);
+  const fresh = Boolean(source && source.httpEtag === pointer.source_etag && (!needsInventory(settings) || inventory && inventory.httpEtag === pointer.inventory_etag));
+  return helpers.json({project,configured:true,settings,url_template:pointer.url_template,url:publicUrl(request,env,project,helpers),offers:pointer.offers,generated_at:pointer.generated_at,revision:pointer.revision,source_fresh:fresh,error:!fresh && error?.manual_revision === pointer.manual_revision && error?.source_etag === source?.httpEtag ? error.message : ''},200,origin,env);
 }
 
 export async function saveFeed(request, env, origin, helpers) {
   if (!(await helpers.authorize(request,env))) return helpers.json({error:'Неверный пароль Feed Studio.'},401,origin,env);
   if (!helpers.r2Available(env)) return helpers.json({error:'Хранилище временно недоступно.'},503,origin,env);
-  if (Number(request.headers.get('Content-Length') || 0) > MAX_CSV_BYTES + 65536) return helpers.json({error:'CSV превышает 32 МБ.'},413,origin,env);
+  if (Number(request.headers.get('Content-Length') || 0) > MAX_CSV_BYTES + 2 * 1024 * 1024) return helpers.json({error:'CSV превышает 32 МБ.'},413,origin,env);
   const form = await request.formData();
   const project = String(form.get('project') || '');
   if (!validProject(project,env)) return helpers.json({error:'Неизвестный объект.'},400,origin,env);
   let template;
   try { template = validateTemplate(form.get('url_template')); }
   catch { return helpers.json({error:'Укажите корректный HTTP(S) URL страницы предложения.'},400,origin,env); }
+  let settings;
+  try { settings = normalizeSettings(JSON.parse(String(form.get('settings') || '{}'))); }
+  catch { return helpers.json({error:'Некорректные условия отбора или изображения.'},400,origin,env); }
+  const inventoryKey = `published/projects/${project}/inventory.json`;
+  const inventoryEtag = needsInventory(settings) ? String(form.get('inventory_etag') || '') : '';
+  const inventory = needsInventory(settings) ? await env.FEED_STORAGE.head(inventoryKey) : null;
+  if (needsInventory(settings) && (!inventory || !inventoryEtag || inventory.httpEtag !== inventoryEtag)) return helpers.json({error:'Каталог квартир изменился. Обновите выборку и повторите формирование.'},409,origin,env);
   const csv = form.get('file');
   const offers = Number(form.get('offers'));
   if (!(csv instanceof File) || !/^text\/csv(?:;|$)/.test(csv.type) || csv.size < HEADER.length || csv.size > MAX_CSV_BYTES || !Number.isSafeInteger(offers) || offers < 1 || !new RegExp(`^${HEADER}(?:\\r\\n|\\n)[^\\r\\n]`).test(await csv.slice(0,128).text())) return helpers.json({error:'Неверный CSV-файл или файл превышает 32 МБ.'},400,origin,env);
@@ -71,18 +82,18 @@ export async function saveFeed(request, env, origin, helpers) {
   await env.FEED_STORAGE.put(csvKey, await csv.arrayBuffer(), {httpMetadata:{contentType:'text/csv; charset=utf-8',cacheControl:'no-store'}});
   try {
     const latestSource = await env.FEED_STORAGE.head(sourceKey);
-    if (!latestSource || latestSource.httpEtag !== sourceEtag) {
+    if (!latestSource || latestSource.httpEtag !== sourceEtag || needsInventory(settings) && (await env.FEED_STORAGE.head(inventoryKey))?.httpEtag !== inventoryEtag) {
       await env.FEED_STORAGE.delete(csvKey);
       return helpers.json({error:'Фид обновился во время формирования. Повторите запрос.'},409,origin,env);
     }
     const now = new Date().toISOString();
-    const pointer = {version:1,project,revision,manual_revision:revision,url_template:template,csv_key:csvKey,previous_csv_key:current.pointer?.csv_key || '',source_etag:sourceEtag,offers,generated_at:now,manual_at:now};
+    const pointer = {version:1,project,revision,manual_revision:revision,url_template:template,settings,inventory_etag:inventoryEtag,csv_key:csvKey,previous_csv_key:current.pointer?.csv_key || '',source_etag:sourceEtag,offers,generated_at:now,manual_at:now};
     const saved = await env.FEED_STORAGE.put(pointerKey(project), JSON.stringify(pointer), {onlyIf:new Headers(current.object ? {'If-Match':current.object.httpEtag} : {'If-None-Match':'*'}),httpMetadata:{contentType:'application/json; charset=utf-8',cacheControl:'no-store'}});
     if (!saved) {
       await env.FEED_STORAGE.delete(csvKey);
       return helpers.json({error:'Другой запрос уже обновил фид. Повторите формирование.'},409,origin,env);
     }
-    return helpers.json({project,configured:true,url_template:template,url:publicUrl(request,env,project,helpers),offers,generated_at:now,revision,source_fresh:true},201,origin,env);
+    return helpers.json({project,configured:true,settings,url_template:template,url:publicUrl(request,env,project,helpers),offers,generated_at:now,revision,source_fresh:true},201,origin,env);
   } catch (error) {
     // Keep an unreferenced generated file for scoped maintenance after a failed commit.
     throw error;
