@@ -1,0 +1,101 @@
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import worker from '../upload-worker/src/index.js';
+import {cleanupGeneratedFeeds} from '../upload-worker/src/yandex-feed.js';
+import {onRequest} from '../pages-gateway/functions/[[path]].js';
+
+class Store {
+  records = new Map();
+  beforePut = null;
+  object(record, body=true) {
+    if (!record) return null;
+    return {key:record.key,etag:record.etag,httpEtag:`"${record.etag}"`,size:record.bytes.length,uploaded:record.uploaded,body:body ? new Response(record.bytes).body : undefined,
+      writeHttpMetadata(headers){if(record.options.httpMetadata?.contentType)headers.set('Content-Type',record.options.httpMetadata.contentType);},
+      async text(){return new TextDecoder().decode(record.bytes);},async json(){return JSON.parse(new TextDecoder().decode(record.bytes));}};
+  }
+  async put(key,value,options={}) {
+    if(this.beforePut)await this.beforePut(key);
+    const current=this.records.get(key);
+    const condition=options.onlyIf;
+    if(condition?.get('If-None-Match')==='*'&&current)return null;
+    if(condition?.get('If-Match')&&condition.get('If-Match')!==this.object(current)?.httpEtag)return null;
+    const bytes=typeof value==='string'?new TextEncoder().encode(value):new Uint8Array(await new Response(value).arrayBuffer());
+    const record={key,bytes,options,uploaded:new Date(),etag:createHash('sha256').update(bytes).digest('hex')};
+    this.records.set(key,record);return this.object(record,false);
+  }
+  async get(key){return this.object(this.records.get(key));}
+  async head(key){return this.object(this.records.get(key),false);}
+  async delete(keys){for(const key of Array.isArray(keys)?keys:[keys])this.records.delete(key);}
+  async list({prefix='',cursor='',limit=1000}){
+    const all=[...this.records.values()].filter(r=>r.key.startsWith(prefix)&&r.key>cursor).sort((a,b)=>a.key.localeCompare(b.key));
+    const selected=all.slice(0,limit);return {objects:selected,truncated:all.length>limit,cursor:selected.at(-1)?.key};
+  }
+}
+const store=new Store();
+const password='local-test';
+const env={FEED_STORAGE:store,ALLOWED_ORIGIN:'https://frontend.example',ALLOWED_PROJECTS:'orion,teatral',PUBLIC_BASE_URL:'https://public.example',PUBLIC_ACCESS_PASSWORD_HASH:createHash('sha256').update(password).digest('hex')};
+const auth={Origin:env.ALLOWED_ORIGIN,Authorization:`Bearer ${password}`};
+const key='published/projects/orion/yandex-feed.json';
+const sourceKey='published/projects/orion/avito.xml';
+const source='<Ads><Ad><Id>1</Id></Ad></Ads>';
+await store.put(sourceKey,source,{httpMetadata:{contentType:'application/xml'}});
+const csv=url=>'ID,URL,Image,Title,Description,Price,Currency\r\n1,'+url+',https://images.example/1.png,Квартира,Описание,10000000,RUB\r\n';
+async function post(url,extra={}){
+  const form=new FormData();
+  const fields={project:'orion',url_template:url,source_etag:(await store.head(sourceKey)).httpEtag,offers:'1',...extra};
+  for(const [name,value]of Object.entries(fields))form.set(name,value);
+  form.set('file',new File([csv(url)],'orion.csv',{type:'text/csv'}));
+  const request = new Request('https://worker.example/yandex-feed',{method:'POST',headers:auth,body:form});
+  return onRequest({request,env:{FEED_API:{fetch: forwarded => {
+    assert.notEqual(forwarded,request,'Multipart body must be rebuilt by gateway');
+    return worker.fetch(forwarded,env);
+  }}}});
+}
+const get=path=>worker.fetch(new Request('https://worker.example'+path,{headers:auth}),env);
+assert.equal((await get('/data/projects/orion/yandex.csv')).status,404);
+assert.equal((await (await get('/yandex-feed?project=orion')).json()).configured,false);
+assert.equal(store.records.has(key),false);
+assert.equal((await worker.fetch(new Request('https://worker.example/yandex-feed?project=orion',{headers:{Origin:env.ALLOWED_ORIGIN}}),env)).status,401);
+const xml=await get('/data/projects/orion/avito.xml');
+assert.equal(xml.headers.get('Access-Control-Expose-Headers'),'ETag');
+assert.ok(xml.headers.get('ETag'));
+let response=await post('https://first.example/');
+assert.equal(response.status,201);
+const first=await response.json();
+assert.equal(first.url,'https://public.example/data/projects/orion/yandex.csv');
+assert.equal((await (await get('/data/projects/orion/yandex.csv')).text()),csv('https://first.example/'));
+assert.equal((await worker.fetch(new Request('https://worker.example/data/projects/orion/yandex.csv'),env)).status,200);
+const head=await worker.fetch(new Request('https://worker.example/data/projects/orion/yandex.csv',{method:'HEAD'}),env);
+assert.equal(head.status,200);assert.equal(await head.text(),'');assert.match(head.headers.get('Content-Type'),/^text\/csv/);
+assert.equal((await get('/data/projects/teatral/yandex.csv')).status,404);
+assert.equal((await get('/data/projects/orion/yandex-feed.json')).status,404);
+const saved=await (await store.get(key)).text();
+assert.equal((await post('javascript:alert(1)')).status,400);
+assert.equal((await post('https://new.example/',{source_etag:'"old"'})).status,409);
+assert.equal(await (await store.get(key)).text(),saved);
+response=await post('https://second.example/');
+assert.equal(response.status,201);
+assert.equal((await response.json()).url,first.url);
+assert.equal((await (await get('/yandex-feed?project=orion')).json()).url_template,'https://second.example/');
+assert.equal((await (await get('/data/projects/orion/yandex.csv')).text()),csv('https://second.example/'));
+
+// Force two manual requests to commit from the same previous pointer.
+let arrivals=0;let release;const barrier=new Promise(resolve=>{release=resolve;});
+store.beforePut=async destination=>{if(destination===key){arrivals++;if(arrivals===2)release();await barrier;}};
+const concurrent=await Promise.all([post('https://third.example/'),post('https://fourth.example/')]);
+assert.deepEqual(concurrent.map(r=>r.status).sort(),[201,409]);
+store.beforePut=null;
+const pointer=await (await store.get(key)).json();
+assert.equal((await (await get('/data/projects/orion/yandex.csv')).text()),csv(pointer.url_template));
+await store.put(sourceKey,source+'\n');
+assert.equal((await (await get('/yandex-feed?project=orion')).json()).source_fresh,false);
+
+// Retain current/previous versions and all user images; clean only old generated CSVs.
+for(const record of store.records.values())record.uploaded=new Date('2020-01-01');
+const orphan='yandex-feeds/orion/files/00000000-0000-0000-0000-000000000001.csv';
+await store.put(orphan,'orphan');store.records.get(orphan).uploaded=new Date('2020-01-01');
+await store.put('uploads/orion/library/user.jpg','user image');store.records.get('uploads/orion/library/user.jpg').uploaded=new Date('2020-01-01');
+await cleanupGeneratedFeeds(env);
+assert.ok(await store.head(pointer.csv_key));assert.ok(await store.head(pointer.previous_csv_key));
+assert.equal(await store.head(orphan),null);assert.ok(await store.head('uploads/orion/library/user.jpg'));
+console.log({ok:true,manual_first_only:true,persistent_url:true,replace_url:true,project_isolation:true,auth:true,source_version_checked:true,concurrent_save_protected:true,scoped_cleanup:true});

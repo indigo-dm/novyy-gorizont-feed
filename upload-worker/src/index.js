@@ -1,3 +1,4 @@
+import {feedStatus as yandexFeedStatus, saveFeed as saveYandexFeed, publicFeed as publicYandexFeed, cleanupGeneratedFeeds} from './yandex-feed.js';
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
 const PUBLIC_ACCESS_PASSWORD_HASH = '8dce592bb594f861bf4b21de5955aa5b64a5547763b0b7ee97cb159572c628a3';
 
@@ -84,6 +85,7 @@ function mimeForKey(key) {
 function objectResponse(object, request, cacheControl, options = {}) {
   const headers = new Headers({
     'Access-Control-Allow-Origin': '*',
+    'Access-Control-Expose-Headers': 'ETag',
     'X-Content-Type-Options': 'nosniff',
     'Cache-Control': cacheControl,
     'X-Feed-Storage': 'r2',
@@ -1133,6 +1135,7 @@ async function cleanupServiceRecords(env) {
       validationCursor = page.truncated ? page.cursor : undefined;
     } while (validationCursor);
   }
+  await cleanupGeneratedFeeds(env);
   return { markerScanned, markerDeleted, validationScanned, validationDeleted };
 }
 
@@ -1446,6 +1449,8 @@ function publicDataTarget(path, env) {
 }
 
 async function publicData(request, env, path) {
+  const yandex = path.match(/^\/data\/projects\/([a-z0-9]+(?:-[a-z0-9]+)*)\/yandex\.csv$/);
+  if (yandex) return publicYandexFeed(request,env,yandex[1],{r2Available,objectResponse});
   const target = publicDataTarget(path, env);
   if (!target) {
     return new Response(JSON.stringify({ error: 'Файл не найден.' }), {
@@ -1566,6 +1571,8 @@ export default {
     }
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: corsHeaders(origin, env.ALLOWED_ORIGIN) });
     try {
+      if (request.method === 'GET' && path === '/yandex-feed') return await yandexFeedStatus(request,env,origin,{authorize,json,r2Available,publicBase});
+      if (request.method === 'POST' && path === '/yandex-feed') return await saveYandexFeed(request,env,origin,{authorize,json,r2Available,publicBase});
       if (request.method === 'POST' && (path === '/' || path === '/upload')) return await upload(request, env, origin);
       if (request.method === 'POST' && path === '/bulk-upload') return await bulkUpload(request, env, origin);
       if (request.method === 'GET' && path === '/image-library') return await listImageLibrary(request, env, origin);
