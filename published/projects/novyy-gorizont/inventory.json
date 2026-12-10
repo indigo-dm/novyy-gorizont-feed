@@ -1,38 +1,38 @@
 {
   "slug": "novyy-gorizont",
   "project": "ЖК Новый Горизонт",
-  "checked_at": "2026-12-09T00:19:02+03:00",
-  "source_ads": 184,
-  "full_ads": 184,
+  "checked_at": "2026-12-10T13:18:51+03:00",
+  "source_ads": 183,
+  "full_ads": 183,
   "excluded_ads": 0,
   "unique_plans": 9,
   "source_tag_counts": {
-    "AdStatus": 184,
-    "Address": 184,
-    "BalconyOrLoggiaMulti": 184,
-    "BuiltYear": 184,
-    "Category": 184,
-    "ContactMethod": 184,
-    "ContactPhone": 184,
+    "AdStatus": 183,
+    "Address": 183,
+    "BalconyOrLoggiaMulti": 183,
+    "BuiltYear": 183,
+    "Category": 183,
+    "ContactMethod": 183,
+    "ContactPhone": 183,
     "DealType": 2,
-    "Decoration": 184,
-    "Description": 184,
-    "Floor": 184,
-    "Floors": 184,
-    "HouseType": 184,
-    "Id": 184,
-    "KitchenSpace": 184,
-    "LivingSpace": 184,
-    "ManagerName": 184,
-    "MarketType": 184,
-    "NewDevelopmentId": 184,
-    "OperationType": 184,
-    "Price": 184,
-    "PropertyRights": 184,
-    "RoomType": 184,
-    "Rooms": 184,
-    "Square": 184,
-    "Status": 184
+    "Decoration": 183,
+    "Description": 183,
+    "Floor": 183,
+    "Floors": 183,
+    "HouseType": 183,
+    "Id": 183,
+    "KitchenSpace": 183,
+    "LivingSpace": 183,
+    "ManagerName": 183,
+    "MarketType": 183,
+    "NewDevelopmentId": 183,
+    "OperationType": 183,
+    "Price": 183,
+    "PropertyRights": 183,
+    "RoomType": 183,
+    "Rooms": 183,
+    "Square": 183,
+    "Status": 183
   },
   "parameter_catalog": [
     {
@@ -14575,177 +14575,6 @@
         "Address": "Ростов-на-Дону, Ростовская область, Тибетская",
         "Description": "Продаётся 2-комнатная квартира 65,3 кв.м в шаге от ТРЦ «Горизонт» и зелёной рощи СКА — удачное сочетание комфорта и природы.<br><br>О квартире:<br>•Удобная планировка «бабочка» — хорошее естественное освещение и вентиляция<br>•Кухня 11 кв.м — светлая, с выходом на лоджию<br>•2 отдельные спальни: 13 и 18 кв.м, одна с выходом на лоджию<br>•Санузел раздельный <br>•Предусмотрена зона под гардероб в прихожей<br>•11 этаж<br>•Улучшенная черновая отделка: выполнена стяжка и установлены перегородки<br><br>О жилом комплексе:<br>•Закрытая охраняемая территория — безопасно и комфортно для детей<br>•Рядом: 3 школы и 4 детских сада<br>•Благоустройство в экостиле: зоны отдыха, ландшафтный дизайн<br>•Просторные холлы с ресепшеном, колясочными и велопарковками<br>•Расширенный подземный паркинг с зарядными станциями для электромобилей и удобная гостевая парковка — места достаточно для всех<br>•В доме нет студий — меньше соседей, больше тишины и уюта<br><br>Расположение:<br>•Отличная транспортная доступность: рядом остановка, удобный выезд на Нагибина<br>•До центра 10 минут на автомобиле<br>•В 7 минутах пешком — аквапарк H2O и ТЦ «Горизонт» с кинотеатром, Ашаном и фитнес-центром<br>•Рядом роща СКА— отличное место для прогулок и отдыха<br><br>Почему выбирают «Новый Горизонт»:<br>Больше пространства за те же деньги, свежий воздух рядом с рощей СКА и развитая инфраструктура. <br><br>Свяжитесь с нами и выберите свою идеальную квартиру!",
         "Price": "9305250",
-        "Square": "65.3",
-        "Decoration": "Без отделки",
-        "Floor": "11",
-        "Status": "Квартира",
-        "MarketType": "Новостройка",
-        "NewDevelopmentId": "3379674",
-        "Rooms": "2",
-        "BuiltYear": "2027",
-        "KitchenSpace": "11.52",
-        "LivingSpace": "31.69",
-        "Floors": "22",
-        "HouseType": "Монолитно-кирпичный",
-        "AdStatus": "Free"
-      },
-      "source_description": "Продаётся 2-комнатная квартира 65,3 кв.м в шаге от ТРЦ «Горизонт» и зелёной рощи СКА — удачное сочетание комфорта и природы.<br><br>О квартире:<br>•Удобная планировка «бабочка» — хорошее естественное освещение и вентиляция<br>•Кухня 11 кв.м — светлая, с выходом на лоджию<br>•2 отдельные спальни: 13 и 18 кв.м, одна с выходом на лоджию<br>•Санузел раздельный <br>•Предусмотрена зона под гардероб в прихожей<br>•11 этаж<br>•Улучшенная черновая отделка: выполнена стяжка и установлены перегородки<br><br>О жилом комплексе:<br>•Закрытая охраняемая территория — безопасно и комфортно для детей<br>•Рядом: 3 школы и 4 детских сада<br>•Благоустройство в экостиле: зоны отдыха, ландшафтный дизайн<br>•Просторные холлы с ресепшеном, колясочными и велопарковками<br>•Расширенный подземный паркинг с зарядными станциями для электромобилей и удобная гостевая парковка — места достаточно для всех<br>•В доме нет студий — меньше соседей, больше тишины и уюта<br><br>Расположение:<br>•Отличная транспортная доступность: рядом остановка, удобный выезд на Нагибина<br>•До центра 10 минут на автомобиле<br>•В 7 минутах пешком — аквапарк H2O и ТЦ «Горизонт» с кинотеатром, Ашаном и фитнес-центром<br>•Рядом роща СКА— отличное место для прогулок и отдыха<br><br>Почему выбирают «Новый Горизонт»:<br>Больше пространства за те же деньги, свежий воздух рядом с рощей СКА и развитая инфраструктура. <br><br>Свяжитесь с нами и выберите свою идеальную квартиру!",
-      "excluded_from_feed": false
-    },
-    {
-      "id": "11924282",
-      "house_id": "3379674",
-      "house": "Дом 4",
-      "rooms": "2",
-      "area": "65.3",
-      "floor": "11",
-      "floors": "22",
-      "price": "9370550",
-      "decoration": "Без отделки",
-      "plan_id": "plan-930aa8547ac4",
-      "card_version": "522834e8c7361022",
-      "image": "https://feed-api.indigo-dm.ru/media/projects/novyy-gorizont/previews/11924282.webp",
-      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/novyy-gorizont/thumbnails/11924282.webp",
-      "final_image": "https://feed-api.indigo-dm.ru/media/projects/novyy-gorizont/images/11924282.png",
-      "promotion": null,
-      "source_images": [
-        {
-          "id": "src-52a38bbd625a",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/68cacb1edb9cc.png",
-          "position": 1
-        },
-        {
-          "id": "src-9a6d563e8b80",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/8bf751f9628c096422e760e3a00ad483.jpg",
-          "position": 2
-        },
-        {
-          "id": "src-789df0983ac5",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287752b5bdc6.jpg",
-          "position": 3
-        },
-        {
-          "id": "src-c171c42b470d",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287756b661fa.jpg",
-          "position": 4
-        },
-        {
-          "id": "src-c0e35a50e7a8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287758230bab.jpg",
-          "position": 5
-        },
-        {
-          "id": "src-f3dab7ff7fd7",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287759bb0c47.jpg",
-          "position": 6
-        },
-        {
-          "id": "src-88f1dd8da582",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc0878060.jpg",
-          "position": 7
-        },
-        {
-          "id": "src-48ba4aab152e",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc2aeaab2.jpg",
-          "position": 8
-        },
-        {
-          "id": "src-c3f2cb3b6179",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/6450cdea235cb.jpg",
-          "position": 9
-        }
-      ],
-      "feed_images": [
-        {
-          "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/novyy-gorizont/images/11924282/522834e8c7361022.png",
-          "kind": "generated"
-        },
-        {
-          "id": "src-52a38bbd625a",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/68cacb1edb9cc.png",
-          "kind": "source"
-        },
-        {
-          "id": "src-9a6d563e8b80",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/8bf751f9628c096422e760e3a00ad483.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-789df0983ac5",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287752b5bdc6.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-c171c42b470d",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287756b661fa.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-c0e35a50e7a8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287758230bab.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-f3dab7ff7fd7",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287759bb0c47.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-88f1dd8da582",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc0878060.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-48ba4aab152e",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc2aeaab2.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-c3f2cb3b6179",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/6450cdea235cb.jpg",
-          "kind": "source"
-        }
-      ],
-      "feed_parameters": {},
-      "source_tags": [
-        "AdStatus",
-        "Address",
-        "BalconyOrLoggiaMulti",
-        "BuiltYear",
-        "Category",
-        "ContactMethod",
-        "ContactPhone",
-        "Decoration",
-        "Description",
-        "Floor",
-        "Floors",
-        "HouseType",
-        "Id",
-        "KitchenSpace",
-        "LivingSpace",
-        "ManagerName",
-        "MarketType",
-        "NewDevelopmentId",
-        "OperationType",
-        "Price",
-        "PropertyRights",
-        "RoomType",
-        "Rooms",
-        "Square",
-        "Status"
-      ],
-      "source_values": {
-        "Id": "11924282",
-        "ContactMethod": "По телефону и в сообщениях",
-        "ManagerName": "Отдел продаж",
-        "ContactPhone": "+7 (999) 449-90-80",
-        "Category": "Квартиры",
-        "OperationType": "Продам",
-        "PropertyRights": "Застройщик",
-        "Address": "Ростов-на-Дону, Ростовская область, Тибетская",
-        "Description": "Продаётся 2-комнатная квартира 65,3 кв.м в шаге от ТРЦ «Горизонт» и зелёной рощи СКА — удачное сочетание комфорта и природы.<br><br>О квартире:<br>•Удобная планировка «бабочка» — хорошее естественное освещение и вентиляция<br>•Кухня 11 кв.м — светлая, с выходом на лоджию<br>•2 отдельные спальни: 13 и 18 кв.м, одна с выходом на лоджию<br>•Санузел раздельный <br>•Предусмотрена зона под гардероб в прихожей<br>•11 этаж<br>•Улучшенная черновая отделка: выполнена стяжка и установлены перегородки<br><br>О жилом комплексе:<br>•Закрытая охраняемая территория — безопасно и комфортно для детей<br>•Рядом: 3 школы и 4 детских сада<br>•Благоустройство в экостиле: зоны отдыха, ландшафтный дизайн<br>•Просторные холлы с ресепшеном, колясочными и велопарковками<br>•Расширенный подземный паркинг с зарядными станциями для электромобилей и удобная гостевая парковка — места достаточно для всех<br>•В доме нет студий — меньше соседей, больше тишины и уюта<br><br>Расположение:<br>•Отличная транспортная доступность: рядом остановка, удобный выезд на Нагибина<br>•До центра 10 минут на автомобиле<br>•В 7 минутах пешком — аквапарк H2O и ТЦ «Горизонт» с кинотеатром, Ашаном и фитнес-центром<br>•Рядом роща СКА— отличное место для прогулок и отдыха<br><br>Почему выбирают «Новый Горизонт»:<br>Больше пространства за те же деньги, свежий воздух рядом с рощей СКА и развитая инфраструктура. <br><br>Свяжитесь с нами и выберите свою идеальную квартиру!",
-        "Price": "9370550",
         "Square": "65.3",
         "Decoration": "Без отделки",
         "Floor": "11",
