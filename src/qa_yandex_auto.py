@@ -70,9 +70,10 @@ assert pointer["manual_revision"] == first["manual_revision"] and pointer["manua
 rows = list(csv.DictReader(io.StringIO(store.objects[pointer["csv_key"]].decode())))
 assert len(rows) == 1 and rows[0]["ID"] == "00123" and rows[0]["Price"] == "13000000.50"
 assert rows[0]["URL"] == "https://first.example/flats/00123?house=77&number=12%2F3"
-assert rows[0]["Description"] == 'Текст, "кавычки" & символы\nНовая строка'
+assert rows[0]["Description"] == 'Текст, "кавычки" & символы\nНовая строка\n\n2-комнатная квартира, 42,22 м², 12 этаж'
 assert rows[0]["Image"] == "https://example.test/branded.png"
-assert (rows[0]["Rooms"], rows[0]["Floor"], rows[0]["Square"]) == ("2", "12", "42.22")
+assert (rows[0]["custom_label_0"], rows[0]["custom_label_1"], rows[0]["custom_label_2"]) == ("Комнат: 2", "Этаж: 12", "Площадь: 42,22 м²")
+assert all(value in rows[0]["Title"] for value in ("2-комнатная квартира", "42,22 м²", "12 этаж"))
 count = len(store.objects)
 assert refresh_project(store, project, "ЖК Тест")["state"] == "unchanged" and len(store.objects) == count
 

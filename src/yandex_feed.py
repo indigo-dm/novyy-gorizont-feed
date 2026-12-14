@@ -15,7 +15,14 @@ from pathlib import Path
 from urllib.parse import quote, urlsplit, urlunsplit
 import xml.etree.ElementTree as ET
 
-FIELDS = ("ID", "URL", "Image", "Title", "Description", "Price", "Currency", "Rooms", "Floor", "Square")
+FIELDS = ("ID", "URL", "Image", "Title", "Description", "Price", "Currency", "custom_label_0", "custom_label_1", "custom_label_2")
+
+
+def with_details(value, details, separator):
+    normalized = lambda text: re.sub(r"\s", "", text.lower().replace(",", "."))
+    existing = normalized(value)
+    missing = [detail for detail in details if detail and not re.search(r"(?<![0-9])" + re.escape(normalized(detail)), existing)]
+    return value + (separator if value and missing else "") + ", ".join(missing)
 
 
 def normalize_settings(value=None):
@@ -169,7 +176,10 @@ def generate(xml: bytes, template: str, project_name: str, allow_empty: bool = F
         title = "Квартира-студия" if rooms in {"0", "Студия"} else f"{rooms}-комнатная квартира" if rooms else "Квартира"
         area = text("Square").replace(".", ",")
         title = text("Title") or title + (f", {area} м²" if area else "") + f" — {project_name}"
-        rows.append((lot_id, url, image, title, plain_text(text("Description")), price, "RUB" if price else "", rooms, text("Floor"), text("Square").replace(",", ".")))
+        floor = text("Floor")
+        room_name = "Квартира-студия" if rooms in {"0", "Студия"} else f"{rooms}-комнатная квартира" if rooms else ""
+        details = [room_name, f"{area} м²" if area else "", f"{floor} этаж" if floor else ""]
+        rows.append((lot_id, url, image, with_details(title, details, " · "), with_details(plain_text(text("Description")), details, "\n\n"), price, "RUB" if price else "", f"Комнат: {rooms}" if rooms else "", f"Этаж: {floor}" if floor else "", f"Площадь: {area} м²" if area else ""))
     if not rows and not allow_empty:
         raise ValueError("В опубликованном фиде нет предложений")
     buffer = io.StringIO(newline="")

@@ -39,7 +39,7 @@ const key='published/projects/orion/yandex-feed.json';
 const sourceKey='published/projects/orion/avito.xml';
 const source='<Ads><Ad><Id>1</Id></Ad></Ads>';
 await store.put(sourceKey,source,{httpMetadata:{contentType:'application/xml'}});
-const csv=url=>'ID,URL,Image,Title,Description,Price,Currency,Rooms,Floor,Square\r\n1,'+url+',https://images.example/1.png,Квартира,Описание,10000000,RUB,2,12,42.22\r\n';
+const csv=url=>'ID,URL,Image,Title,Description,Price,Currency,custom_label_0,custom_label_1,custom_label_2\r\n1,'+url+',https://images.example/1.png,Квартира,Описание,10000000,RUB,Комнат: 2,Этаж: 12,"Площадь: 42,22 м²"\r\n';
 async function post(url,extra={},body=csv(url)){
   const form=new FormData();
   const fields={project:'orion',url_template:url,source_etag:(await store.head(sourceKey)).httpEtag,offers:'1',...extra};
@@ -123,6 +123,7 @@ assert.equal(await store.head(orphan),null);assert.ok(await store.head('uploads/
 console.log({ok:true,manual_first_only:true,persistent_url:true,replace_url:true,project_isolation:true,auth:true,source_version_checked:true,concurrent_save_protected:true,scoped_cleanup:true});
 
 // An already open tab can still submit the original seven-column schema.
-assert.equal((await post('https://legacy.example/',{},csv('https://legacy.example/').replace(',Rooms,Floor,Square','').replace(',RUB,2,12,42.22',',RUB'))).status,201);
-assert.equal((await post('https://bad.example/',{},csv('https://bad.example/').replace(',Rooms,Floor,Square',',Unknown'))).status,400);
+assert.equal((await post('https://legacy.example/',{},csv('https://legacy.example/').replace(',custom_label_0,custom_label_1,custom_label_2','').replace(',RUB,Комнат: 2,Этаж: 12,"Площадь: 42,22 м²"',',RUB'))).status,201);
+assert.equal((await post('https://bad.example/',{},csv('https://bad.example/').replace(',custom_label_0,custom_label_1,custom_label_2',',Unknown'))).status,400);
+assert.equal((await post('https://previous.example/',{},csv('https://previous.example/').replace(',custom_label_0,custom_label_1,custom_label_2',',Rooms,Floor,Square'))).status,201);
 console.log('Expanded and legacy CSV headers accepted; unknown schema rejected');
