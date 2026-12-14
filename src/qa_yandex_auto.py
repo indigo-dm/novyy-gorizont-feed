@@ -42,7 +42,7 @@ source_key = f"published/projects/{project}/avito.xml"
 
 
 def xml(price="12500000.50", ids=("00123", "456")):
-    return ('<Ads>' + ''.join(f'<Ad><Id>{lot}</Id><Price>{price}</Price><Rooms>2</Rooms><Square>42.22</Square><NewDevelopmentId>77</NewDevelopmentId><ApartmentNumber>12/3</ApartmentNumber><Description>&lt;p&gt;Текст, "кавычки" &amp;amp; символы&lt;/p&gt;&lt;p&gt;Новая строка&lt;/p&gt;</Description><Images><Image url="https://example.test/branded.png"/></Images></Ad>' for lot in ids) + '</Ads>').encode()
+    return ('<Ads>' + ''.join(f'<Ad><Id>{lot}</Id><Price>{price}</Price><Rooms>2</Rooms><Floor>12</Floor><Square>42.22</Square><NewDevelopmentId>77</NewDevelopmentId><ApartmentNumber>12/3</ApartmentNumber><Description>&lt;p&gt;Текст, "кавычки" &amp;amp; символы&lt;/p&gt;&lt;p&gt;Новая строка&lt;/p&gt;</Description><Images><Image url="https://example.test/branded.png"/></Images></Ad>' for lot in ids) + '</Ads>').encode()
 
 
 store = Store()
@@ -72,6 +72,7 @@ assert len(rows) == 1 and rows[0]["ID"] == "00123" and rows[0]["Price"] == "1300
 assert rows[0]["URL"] == "https://first.example/flats/00123?house=77&number=12%2F3"
 assert rows[0]["Description"] == 'Текст, "кавычки" & символы\nНовая строка'
 assert rows[0]["Image"] == "https://example.test/branded.png"
+assert (rows[0]["Rooms"], rows[0]["Floor"], rows[0]["Square"]) == ("2", "12", "42.22")
 count = len(store.objects)
 assert refresh_project(store, project, "ЖК Тест")["state"] == "unchanged" and len(store.objects) == count
 

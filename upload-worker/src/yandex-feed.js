@@ -2,6 +2,8 @@ import {normalizeSettings} from './yandex-options.js';
 const MAX_CSV_BYTES = 32 * 1024 * 1024;
 const needsInventory = settings => settings.conditions.some(rule => ['plan_id','house_id'].includes(rule.field)) || Object.values(settings.images).some(ref => ref.id);
 const HEADER = 'ID,URL,Image,Title,Description,Price,Currency';
+// Keep accepting open tabs with the original seven-column export.
+const CSV_START = new RegExp(`^${HEADER}(?:,Rooms,Floor,Square)?(?:\\r\\n|\\n)[^\\r\\n]`);
 // Cloudflare marks compressed responses as weak; the underlying R2 object
 // version remains the quoted hash. Pointer CAS must keep its exact R2 ETag.
 const sourceVersion = value => String(value || '').trim().replace(/^W\/(?=")/, '');
@@ -91,7 +93,7 @@ export async function saveFeed(request, env, origin, helpers) {
   if (needsInventory(settings) && (!inventory || !inventoryEtag || inventory.httpEtag !== inventoryEtag)) return helpers.json({error:'Каталог квартир изменился. Обновите выборку и повторите формирование.'},409,origin,env);
   const csv = form.get('file');
   const offers = Number(form.get('offers'));
-  if (!(csv instanceof File) || !/^text\/csv(?:;|$)/.test(csv.type) || csv.size < HEADER.length || csv.size > MAX_CSV_BYTES || !Number.isSafeInteger(offers) || offers < 1 || !new RegExp(`^${HEADER}(?:\\r\\n|\\n)[^\\r\\n]`).test(await csv.slice(0,128).text())) return helpers.json({error:'Неверный CSV-файл или файл превышает 32 МБ.'},400,origin,env);
+  if (!(csv instanceof File) || !/^text\/csv(?:;|$)/.test(csv.type) || csv.size < HEADER.length || csv.size > MAX_CSV_BYTES || !Number.isSafeInteger(offers) || offers < 1 || !CSV_START.test(await csv.slice(0,128).text())) return helpers.json({error:'Неверный CSV-файл или файл превышает 32 МБ.'},400,origin,env);
   const sourceKey = `published/projects/${project}/avito.xml`;
   const sourceEtag = sourceVersion(form.get('source_etag'));
   const source = await env.FEED_STORAGE.head(sourceKey);

@@ -15,7 +15,7 @@ from pathlib import Path
 from urllib.parse import quote, urlsplit, urlunsplit
 import xml.etree.ElementTree as ET
 
-FIELDS = ("ID", "URL", "Image", "Title", "Description", "Price", "Currency")
+FIELDS = ("ID", "URL", "Image", "Title", "Description", "Price", "Currency", "Rooms", "Floor", "Square")
 
 
 def normalize_settings(value=None):
@@ -169,7 +169,7 @@ def generate(xml: bytes, template: str, project_name: str, allow_empty: bool = F
         title = "Квартира-студия" if rooms in {"0", "Студия"} else f"{rooms}-комнатная квартира" if rooms else "Квартира"
         area = text("Square").replace(".", ",")
         title = text("Title") or title + (f", {area} м²" if area else "") + f" — {project_name}"
-        rows.append((lot_id, url, image, title, plain_text(text("Description")), price, "RUB" if price else ""))
+        rows.append((lot_id, url, image, title, plain_text(text("Description")), price, "RUB" if price else "", rooms, text("Floor"), text("Square").replace(",", ".")))
     if not rows and not allow_empty:
         raise ValueError("В опубликованном фиде нет предложений")
     buffer = io.StringIO(newline="")
