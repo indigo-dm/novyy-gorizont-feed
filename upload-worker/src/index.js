@@ -1,4 +1,4 @@
-import {feedStatus as yandexFeedStatus, saveFeed as saveYandexFeed, publicFeed as publicYandexFeed, cleanupGeneratedFeeds} from './yandex-feed.js';
+import {feedStatus as yandexFeedStatus, saveFeed as saveYandexFeed, saveSelection as saveYandexSelection, publicFeed as publicYandexFeed, cleanupGeneratedFeeds} from './yandex-feed.js';
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
 const PUBLIC_ACCESS_PASSWORD_HASH = '8dce592bb594f861bf4b21de5955aa5b64a5547763b0b7ee97cb159572c628a3';
 
@@ -1573,6 +1573,7 @@ export default {
     try {
       if (request.method === 'GET' && path === '/yandex-feed') return await yandexFeedStatus(request,env,origin,{authorize,json,r2Available,publicBase});
       if (request.method === 'POST' && path === '/yandex-feed') return await saveYandexFeed(request,env,origin,{authorize,json,r2Available,publicBase});
+      if (request.method === 'POST' && path === '/yandex-feed/settings') return await saveYandexSelection(request,env,origin,{authorize,json,r2Available});
       if (request.method === 'POST' && (path === '/' || path === '/upload')) return await upload(request, env, origin);
       if (request.method === 'POST' && path === '/bulk-upload') return await bulkUpload(request, env, origin);
       if (request.method === 'GET' && path === '/image-library') return await listImageLibrary(request, env, origin);

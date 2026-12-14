@@ -55,6 +55,15 @@ const get=path=>worker.fetch(new Request('https://worker.example'+path,{headers:
 assert.equal((await get('/data/projects/orion/yandex.csv')).status,404);
 assert.equal((await (await get('/yandex-feed?project=orion')).json()).configured,false);
 assert.equal(store.records.has(key),false);
+const draftSettings={conditions:[{field:'Rooms',op:'eq',value:'2'}],include_ids:[],images:{}};
+const saveDraft=(settings,headers=auth)=>worker.fetch(new Request('https://worker.example/yandex-feed/settings',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({project:'orion',settings})}),env);
+assert.equal((await saveDraft(draftSettings,{Origin:env.ALLOWED_ORIGIN})).status,401);
+assert.equal((await saveDraft({conditions:null})).status,400);
+assert.equal((await saveDraft(draftSettings)).status,200);
+assert.deepEqual((await (await get('/yandex-feed?project=orion')).json()).draft_settings,draftSettings);
+assert.equal(store.records.has(key),false);
+assert.equal((await get('/data/projects/orion/yandex.csv')).status,404);
+assert.equal((await (await get('/yandex-feed?project=teatral')).json()).draft_settings,undefined);
 assert.equal((await worker.fetch(new Request('https://worker.example/yandex-feed?project=orion',{headers:{Origin:env.ALLOWED_ORIGIN}}),env)).status,401);
 const xml=await get('/data/projects/orion/avito.xml');
 assert.equal(xml.headers.get('Access-Control-Expose-Headers'),'ETag');
@@ -78,7 +87,11 @@ await store.put('published/projects/orion/inventory.json',JSON.stringify({items:
 const inventoryEtag=(await store.head('published/projects/orion/inventory.json')).httpEtag;
 assert.equal((await post('https://first.example/',{settings:JSON.stringify(options),inventory_etag:'"wrong"'})).status,409);
 assert.equal((await post('https://first.example/',{settings:'{"conditions":null}'})).status,400);
-assert.equal((await post('https://first.example/',{settings:JSON.stringify(options),inventory_etag:inventoryEtag})).status,201);
+assert.equal((await post('https://first.example/',{settings:JSON.stringify(options),source_etag:'W/'+(await store.head(sourceKey)).httpEtag,inventory_etag:'W/'+inventoryEtag})).status,201);
+const compressedPointer=await (await store.get(key)).json();
+assert.equal(compressedPointer.source_etag,(await store.head(sourceKey)).httpEtag);
+assert.equal(compressedPointer.inventory_etag,inventoryEtag);
+assert.equal((await post('https://first.example/',{source_etag:'W/"really-old"'})).status,409);
 assert.deepEqual((await (await get('/yandex-feed?project=orion')).json()).settings,options);
 await store.put('published/projects/orion/inventory.json','{"items":[],"changed":true}');
 assert.equal((await (await get('/yandex-feed?project=orion')).json()).source_fresh,false);
