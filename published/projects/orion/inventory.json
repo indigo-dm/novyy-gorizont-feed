@@ -1,33 +1,33 @@
 {
   "slug": "orion",
   "project": "ЖК Орион",
-  "checked_at": "2026-12-14T13:19:40+03:00",
-  "source_ads": 157,
-  "full_ads": 157,
+  "checked_at": "2026-12-15T13:19:32+03:00",
+  "source_ads": 156,
+  "full_ads": 156,
   "excluded_ads": 0,
-  "unique_plans": 89,
+  "unique_plans": 88,
   "source_tag_counts": {
-    "AdStatus": 157,
-    "Address": 157,
-    "ApartmentNumber": 157,
-    "Category": 157,
-    "CompanyName": 157,
-    "ContactMethod": 157,
-    "ContactPhone": 157,
-    "Decoration": 157,
-    "Description": 157,
-    "Floor": 157,
-    "Floors": 157,
-    "HouseType": 157,
-    "Id": 157,
-    "MarketType": 157,
-    "OperationType": 157,
-    "Price": 157,
-    "PropertyRights": 157,
-    "Rooms": 157,
-    "Square": 157,
-    "Status": 157,
-    "NewDevelopmentId": 74
+    "AdStatus": 156,
+    "Address": 156,
+    "ApartmentNumber": 156,
+    "Category": 156,
+    "CompanyName": 156,
+    "ContactMethod": 156,
+    "ContactPhone": 156,
+    "Decoration": 156,
+    "Description": 156,
+    "Floor": 156,
+    "Floors": 156,
+    "HouseType": 156,
+    "Id": 156,
+    "MarketType": 156,
+    "OperationType": 156,
+    "Price": 156,
+    "PropertyRights": 156,
+    "Rooms": 156,
+    "Square": 156,
+    "Status": 156,
+    "NewDevelopmentId": 73
   },
   "parameter_catalog": [
     {
@@ -28951,348 +28951,6 @@
       "excluded_from_feed": false
     },
     {
-      "id": "407635758",
-      "house_id": "10189300",
-      "house": "Дом",
-      "rooms": "1",
-      "area": "26.3",
-      "floor": "9",
-      "floors": "20",
-      "price": "4839200",
-      "decoration": "Без отделки",
-      "plan_id": "plan-bbc78710dcd1",
-      "card_version": "439b6ddfb380223d",
-      "image": "https://feed-api.indigo-dm.ru/media/projects/orion/previews/407635758.webp",
-      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/orion/thumbnails/407635758.webp",
-      "final_image": "https://feed-api.indigo-dm.ru/media/projects/orion/images/407635758.png",
-      "promotion": {
-        "rule_id": "promotion-1793962205682",
-        "name": "Семейная ипотека 0,6%",
-        "label": "Семейная ипотека",
-        "text": "0,6%"
-      },
-      "source_images": [
-        {
-          "id": "src-f6b21ea504d2",
-          "url": "https://maximum.abc-dev.ru/storage/2025/07/25/71bd83fe4fcb6157e52340ccc718947fdc46f2ed.jpg",
-          "position": 1
-        },
-        {
-          "id": "src-076d776e1543",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/15/0c42b48ae5bae8c172f0543527259668e278a618.jpeg",
-          "position": 2
-        },
-        {
-          "id": "src-90e6a4ccf8d6",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/7ddb76ed7d38321867cae73ab11cf19d013e2fcc.jpg",
-          "position": 3
-        },
-        {
-          "id": "src-7cab611efc16",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/0cb4d9d740a14d7b89b065cbb46a7bbd5ce6c34d.jpg",
-          "position": 4
-        },
-        {
-          "id": "src-9d5328ff27f7",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/25f014994d4e5f858c67a52bf173bb633661e998.jpg",
-          "position": 5
-        },
-        {
-          "id": "src-37ea5d298181",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/8a64ca55a732a23ccb5dcf06bf5f4ff27ecabfed.jpg",
-          "position": 6
-        },
-        {
-          "id": "src-a8e124ab67c8",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/7521f9490c617dcf3b47943c3d792713110b0236.jpg",
-          "position": 7
-        },
-        {
-          "id": "src-122880f50bee",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/e0f7c988ce7d3db267eed01f5ce8ce7cdd7d9550.jpg",
-          "position": 8
-        },
-        {
-          "id": "src-72809fab8046",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/6de639819fa22df8d764aa237eec57af4b6fbe9b.jpg",
-          "position": 9
-        },
-        {
-          "id": "src-08c7a6610b27",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/c0fb49722606feed422aa24de428af3c98cfdd89.jpg",
-          "position": 10
-        },
-        {
-          "id": "src-5c8508a9b0ed",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/c2fb1a322df1c06c64ff418793f6f09d9a2176a8.jpg",
-          "position": 11
-        },
-        {
-          "id": "src-26f7b8b3e333",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/31d5c5b5a01f87311a154c0fb123bd04c87eb3fa.jpg",
-          "position": 12
-        }
-      ],
-      "feed_images": [
-        {
-          "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635758/439b6ddfb380223d.png",
-          "kind": "generated"
-        },
-        {
-          "id": "src-076d776e1543",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/15/0c42b48ae5bae8c172f0543527259668e278a618.jpeg",
-          "kind": "source"
-        },
-        {
-          "id": "src-90e6a4ccf8d6",
-          "url": "https://maximum.abc-dev.ru/storage/2024/05/17/7ddb76ed7d38321867cae73ab11cf19d013e2fcc.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "lib-470d3ee26ec1974929f9",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-470d3ee26ec1974929f9.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-e4c4ab70737295056605",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-e4c4ab70737295056605.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-bc0a1613a01c76e80a59",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-bc0a1613a01c76e80a59.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-00e95c9daf254f4f2a98",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-00e95c9daf254f4f2a98.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-531324681ac44bdfc656",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-531324681ac44bdfc656.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-5f7ae6df27c49e5d71f1",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-5f7ae6df27c49e5d71f1.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-74be2254ce52984aa93c",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-74be2254ce52984aa93c.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-ae03d5b0452296f9f397",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-ae03d5b0452296f9f397.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-b14bca2da0506bc80d34",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-b14bca2da0506bc80d34.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-1224457f967653196a75",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-1224457f967653196a75.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-5f786d5e8a9219b88b0b",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-5f786d5e8a9219b88b0b.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-586fc6e1d53eb54053e5",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-586fc6e1d53eb54053e5.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-b6045b33a035b25ebc79",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-b6045b33a035b25ebc79.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-4a33cbeac7289ecd2186",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-4a33cbeac7289ecd2186.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-0f855bd4136be326e6ad",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-0f855bd4136be326e6ad.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-6cbba2b44de2716b5d3e",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-6cbba2b44de2716b5d3e.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-de5b435af264dd907e63",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-de5b435af264dd907e63.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-2ecba48e7447484b2697",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-2ecba48e7447484b2697.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-24a8ee9421c833df011d",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-24a8ee9421c833df011d.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-34b85dbaaa2668416be8",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-34b85dbaaa2668416be8.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-7cf056e85990628ff84c",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-7cf056e85990628ff84c.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-dcb24c79562a47c2d135",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-dcb24c79562a47c2d135.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-bc47092575f59019e6a9",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-bc47092575f59019e6a9.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-d78e2a7f08030fdeb091",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-d78e2a7f08030fdeb091.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-bf707560910d84650ecb",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-bf707560910d84650ecb.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-fa76f1a5600679a881dc",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-fa76f1a5600679a881dc.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-0083f972d97e7d7aa1db",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-0083f972d97e7d7aa1db.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-2de5ba6e6841d8281839",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-2de5ba6e6841d8281839.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-ea86be5954aec64420a0",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-ea86be5954aec64420a0.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-283e765d72d4597345b9",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-283e765d72d4597345b9.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-b999c97931ed5d3bde11",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/lib-b999c97931ed5d3bde11.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "src-f6b21ea504d2",
-          "url": "https://maximum.abc-dev.ru/storage/2025/07/25/71bd83fe4fcb6157e52340ccc718947fdc46f2ed.jpg",
-          "kind": "source"
-        }
-      ],
-      "feed_parameters": {
-        "NewDevelopmentId": "10189300",
-        "Address": "Ростовская область, Ростов-на-Дону, пр-т Стачки, д. 231/2",
-        "Description": "<strong>Продается светлая студия 26.3 кв. м в доме бизнес-класса у парка «Сказка».</strong> Центр Западного: все рядом — школы, детские сады, магазины, парки. Удобный выезд на пр. Стачки, до центра города — 15 минут.<br><br><strong>🏠 О квартире:</strong><br>• Широкая комната 17 кв. м. с возможностью зонирования<br>• Большая лоджия 4 кв. м<br>• Совмещенный санузел<br>• Прихожая с нишей под гардероб<br>• 9 этаж<br>• Улучшенная черновая отделка: выполнена стяжка пола, установлены межкомнатные перегородки и остеклен балкон.<br><br><strong>🏢 О жилом комплексе:</strong><br>• Бизнес-класс: панорамное остекление, окна Рехау, потолки до 3 м, фасады с подсветкой<br>• Камерный проект: 411 квартир, секции от 6 этажей — приватность и тишина<br>• Закрытая территория с охраной, видеонаблюдением, «умный дом»<br>• Ландшафтный дизайн с автополивом, безопасные детские и спортплощадки<br>• Премиальные холлы, колясочные, скоростные лифты до паркинга<br>• Подземный паркинг с зарядками и гостевая парковка<br>• Современные планировки с просторными комнатами<br><br><strong>📍 Расположение:</strong><br>• «Концепция 5-минутного города» — все для жизни рядом: до ТЦ, МФЦ, кинотеатра и спортклуба — не более 5 минут.<br>• До школ и садика меньше 2 минут пешком, рядом поликлиника и Южный Федеральный университет.<br>• 3 зеленых парка в пешей доступности — «Сказка», «Плевен», «Аллея Роз».<br>• Обжитой зеленый район — нет плотной высотной застройки, приятно гулять и дышать.<br>• Удобный выезд на проспект Стачки, до центра Ростова — 15 минут.<br><br><strong>📞 Позвоните нам — менеджер отправит буклет ЖК «Орион» и каталог планировок!</strong>",
-        "Courtyard": [
-          "Закрытая территория",
-          "Детская площадка",
-          "Спортивная площадка"
-        ],
-        "CeilingHeight": "3",
-        "NDAdditionally": [
-          "Панорамные окна"
-        ],
-        "Parking": [
-          "Подземная",
-          "За шлагбаумом во дворе"
-        ],
-        "PassengerElevator": "1",
-        "RoomType": [
-          "Изолированные"
-        ],
-        "ContactMethod": "По телефону и в сообщениях",
-        "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
-        "Rooms": "Студия",
-        "BathroomMulti": [
-          "Совмещенный"
-        ],
-        "BalconyOrLoggiaMulti": [
-          "Лоджия"
-        ],
-        "LivingSpace": "12.44",
-        "KitchenSpace": "4.23"
-      },
-      "source_tags": [
-        "AdStatus",
-        "Address",
-        "ApartmentNumber",
-        "Category",
-        "CompanyName",
-        "ContactMethod",
-        "ContactPhone",
-        "Decoration",
-        "Description",
-        "Floor",
-        "Floors",
-        "HouseType",
-        "Id",
-        "MarketType",
-        "NewDevelopmentId",
-        "OperationType",
-        "Price",
-        "PropertyRights",
-        "Rooms",
-        "Square",
-        "Status"
-      ],
-      "source_values": {
-        "Id": "407635758",
-        "AdStatus": "Free",
-        "ContactPhone": "+7 (863) 333-26-38",
-        "ContactMethod": "По телефону",
-        "NewDevelopmentId": "10189300",
-        "Description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
-        "Category": "Квартиры",
-        "OperationType": "Продам",
-        "Price": "4839200",
-        "Rooms": "1",
-        "Square": "26.3",
-        "Floor": "9",
-        "Floors": "20",
-        "HouseType": "Монолитный",
-        "MarketType": "Новостройка",
-        "PropertyRights": "Застройщик",
-        "Address": "Ростовская область, Ростов-на-Дону, пр-т Стачки, д. 231/2",
-        "ApartmentNumber": "90",
-        "Status": "Квартира",
-        "Decoration": "Без отделки",
-        "CompanyName": "Орион"
-      },
-      "source_description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
-      "excluded_from_feed": false
-    },
-    {
       "id": "407635861",
       "house_id": "10189300",
       "house": "Дом",
@@ -29642,10 +29300,10 @@
       "area": "26.33",
       "floor": "20",
       "floors": "20",
-      "price": "4792060",
+      "price": "7425060",
       "decoration": "Без отделки",
       "plan_id": "plan-0323fa965304",
-      "card_version": "0879cbf562dedf29",
+      "card_version": "6e80e1e1b440e18e",
       "image": "https://feed-api.indigo-dm.ru/media/projects/orion/previews/407635909.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/orion/thumbnails/407635909.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/orion/images/407635909.png",
@@ -29885,7 +29543,7 @@
         },
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635909/0879cbf562dedf29.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635909/6e80e1e1b440e18e.png",
           "kind": "generated"
         },
         {
@@ -29959,7 +29617,7 @@
         "Description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
         "Category": "Квартиры",
         "OperationType": "Продам",
-        "Price": "4792060",
+        "Price": "7425060",
         "Rooms": "1",
         "Square": "26.33",
         "Floor": "20",
@@ -30668,10 +30326,10 @@
       "area": "37.76",
       "floor": "20",
       "floors": "20",
-      "price": "6759040",
+      "price": "10535040",
       "decoration": "Без отделки",
       "plan_id": "plan-86386c18e760",
-      "card_version": "3088c25cc7b4857f",
+      "card_version": "e7b4d5f7924a7caa",
       "image": "https://feed-api.indigo-dm.ru/media/projects/orion/previews/407635906.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/orion/thumbnails/407635906.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/orion/images/407635906.png",
@@ -30911,7 +30569,7 @@
         },
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635906/3088c25cc7b4857f.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635906/e7b4d5f7924a7caa.png",
           "kind": "generated"
         },
         {
@@ -30985,7 +30643,7 @@
         "Description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
         "Category": "Квартиры",
         "OperationType": "Продам",
-        "Price": "6759040",
+        "Price": "10535040",
         "Rooms": "1",
         "Square": "37.76",
         "Floor": "20",
@@ -31010,10 +30668,10 @@
       "area": "37.98",
       "floor": "20",
       "floors": "20",
-      "price": "6798420",
+      "price": "10596420",
       "decoration": "Без отделки",
       "plan_id": "plan-270c562c7d34",
-      "card_version": "e3e35996f862ff7d",
+      "card_version": "f0a08ffd71a1c7c0",
       "image": "https://feed-api.indigo-dm.ru/media/projects/orion/previews/407635907.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/orion/thumbnails/407635907.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/orion/images/407635907.png",
@@ -31088,7 +30746,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635907/e3e35996f862ff7d.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635907/f0a08ffd71a1c7c0.png",
           "kind": "generated"
         },
         {
@@ -31327,7 +30985,7 @@
         "Description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
         "Category": "Квартиры",
         "OperationType": "Продам",
-        "Price": "6798420",
+        "Price": "10596420",
         "Rooms": "1",
         "Square": "37.98",
         "Floor": "20",
@@ -34772,10 +34430,10 @@
       "area": "48.6",
       "floor": "20",
       "floors": "20",
-      "price": "8213400",
+      "price": "13073400",
       "decoration": "Без отделки",
       "plan_id": "plan-f5d84376de15",
-      "card_version": "937e5c2d002624fd",
+      "card_version": "0677c52b15783576",
       "image": "https://feed-api.indigo-dm.ru/media/projects/orion/previews/407635908.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/orion/thumbnails/407635908.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/orion/images/407635908.png",
@@ -34850,7 +34508,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635908/937e5c2d002624fd.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635908/0677c52b15783576.png",
           "kind": "generated"
         },
         {
@@ -35089,7 +34747,7 @@
         "Description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
         "Category": "Квартиры",
         "OperationType": "Продам",
-        "Price": "8213400",
+        "Price": "13073400",
         "Rooms": "1",
         "Square": "48.6",
         "Floor": "20",
@@ -49473,10 +49131,10 @@
       "area": "85.53",
       "floor": "18",
       "floors": "20",
-      "price": "13513740",
+      "price": "22066740",
       "decoration": "Без отделки",
       "plan_id": "plan-1002b7d57f34",
-      "card_version": "5ca586347889fde3",
+      "card_version": "632d0d3663894b32",
       "image": "https://feed-api.indigo-dm.ru/media/projects/orion/previews/407635875.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/orion/thumbnails/407635875.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/orion/images/407635875.png",
@@ -49716,7 +49374,7 @@
         },
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635875/5ca586347889fde3.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635875/632d0d3663894b32.png",
           "kind": "generated"
         },
         {
@@ -49790,7 +49448,7 @@
         "Description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
         "Category": "Квартиры",
         "OperationType": "Продам",
-        "Price": "13513740",
+        "Price": "22066740",
         "Rooms": "3",
         "Square": "85.53",
         "Floor": "18",
@@ -49815,10 +49473,10 @@
       "area": "85.53",
       "floor": "19",
       "floors": "20",
-      "price": "13513740",
+      "price": "22066740",
       "decoration": "Без отделки",
       "plan_id": "plan-1002b7d57f34",
-      "card_version": "cef28dbe64004d6c",
+      "card_version": "769999ac96bf653e",
       "image": "https://feed-api.indigo-dm.ru/media/projects/orion/previews/407635887.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/orion/thumbnails/407635887.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/orion/images/407635887.png",
@@ -49893,7 +49551,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635887/cef28dbe64004d6c.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635887/769999ac96bf653e.png",
           "kind": "generated"
         },
         {
@@ -50132,7 +49790,7 @@
         "Description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
         "Category": "Квартиры",
         "OperationType": "Продам",
-        "Price": "13513740",
+        "Price": "22066740",
         "Rooms": "3",
         "Square": "85.53",
         "Floor": "19",
@@ -52209,10 +51867,10 @@
       "area": "89.41",
       "floor": "18",
       "floors": "20",
-      "price": "13947960",
+      "price": "22888960",
       "decoration": "Без отделки",
       "plan_id": "plan-3fada10e5473",
-      "card_version": "d47dc40f41ce5ead",
+      "card_version": "d7a68ddc365328cc",
       "image": "https://feed-api.indigo-dm.ru/media/projects/orion/previews/407635876.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/orion/thumbnails/407635876.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/orion/images/407635876.png",
@@ -52452,7 +52110,7 @@
         },
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635876/d47dc40f41ce5ead.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635876/d7a68ddc365328cc.png",
           "kind": "generated"
         },
         {
@@ -52526,7 +52184,7 @@
         "Description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
         "Category": "Квартиры",
         "OperationType": "Продам",
-        "Price": "13947960",
+        "Price": "22888960",
         "Rooms": "3",
         "Square": "89.41",
         "Floor": "18",
@@ -52551,10 +52209,10 @@
       "area": "89.41",
       "floor": "19",
       "floors": "20",
-      "price": "13947960",
+      "price": "22888960",
       "decoration": "Без отделки",
       "plan_id": "plan-3fada10e5473",
-      "card_version": "4fe4414383936822",
+      "card_version": "d54b0abeef3ce82a",
       "image": "https://feed-api.indigo-dm.ru/media/projects/orion/previews/407635888.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/orion/thumbnails/407635888.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/orion/images/407635888.png",
@@ -52629,7 +52287,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635888/4fe4414383936822.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635888/d54b0abeef3ce82a.png",
           "kind": "generated"
         },
         {
@@ -52868,7 +52526,7 @@
         "Description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
         "Category": "Квартиры",
         "OperationType": "Продам",
-        "Price": "13947960",
+        "Price": "22888960",
         "Rooms": "3",
         "Square": "89.41",
         "Floor": "19",
@@ -52893,10 +52551,10 @@
       "area": "89.41",
       "floor": "20",
       "floors": "20",
-      "price": "13769140",
+      "price": "22710140",
       "decoration": "Без отделки",
       "plan_id": "plan-3fada10e5473",
-      "card_version": "ddfbddf6a440766c",
+      "card_version": "9ad700d3eccf03db",
       "image": "https://feed-api.indigo-dm.ru/media/projects/orion/previews/407635900.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/orion/thumbnails/407635900.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/orion/images/407635900.png",
@@ -52971,7 +52629,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635900/ddfbddf6a440766c.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/orion/images/407635900/9ad700d3eccf03db.png",
           "kind": "generated"
         },
         {
@@ -53210,7 +52868,7 @@
         "Description": "ЖК «Орион» - это монолитно-каркасный дом бизнес-класса, который расположен по адресу проспект Стачки, д. 231/2.\r\nВентилируемый фасад здания придает дому минималистичный стиль, а также хорошо сохраняет тепло и способствует звукоизоляции, значительно сокращает затраты на отопление, а также устойчив к атмосферным воздействиям.\r\nВ квартирах нового ЖК всегда будет светло благодаря высоким потолкам, остеклению лоджий. С высотных этажей жилого комплекса открывается живописный вид на городские окрестности!\r\nЖК «Орион» расположен в Западном жилом массиве. Район с отлично развитой инфраструктурой, неподалеку есть зоны для прогулок, где можно приятно провести время. Для детей в шаговой доступности детские садики и школы.\r\n\r\nСоциальная и внутренняя инфраструктура:\r\nЖК «Орион» - полностью благоустроенный жилой комплекс.\r\nПридомовая территория с ландшафтным озеленением и зонами отдыха для детей и взрослых.\r\nДля детей и взрослых предусмотрены полностью оборудованные игровые и спортивные площадки с тренажерами.\r\nДля автовладельцев предусмотрен большой подземный паркинг с лифтовым спуском и системами пожаротушения.",
         "Category": "Квартиры",
         "OperationType": "Продам",
-        "Price": "13769140",
+        "Price": "22710140",
         "Rooms": "3",
         "Square": "89.41",
         "Floor": "20",
