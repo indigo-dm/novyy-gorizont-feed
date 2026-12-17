@@ -51,7 +51,7 @@ export function xmlChannel({prefix,filename,channel,validSettings,countOffers}) 
       if (body?.action==='source') {
         const base=body.base;
         if (typeof base!=='string' || base.length>256 || !/^https:\/\/[a-z0-9-]+\.abc-dev\.ru\/feed\/complex\/[1-9]\d*\/$/.test(base))
-          return reply({error:'Проверьте адрес фида Азбуки.'},400);
+          return reply({error:'Проверьте адрес исходного фида для автосопоставления.'},400);
         if (info.locked && base!==info.base) return reply({error:'Для объекта уже есть подтверждённые соответствия.'},409);
         if (!await store.head(sourceKey)) return reply({error:'Сначала сформируйте фид Авито.'},404);
         if (base!==config.base) {
