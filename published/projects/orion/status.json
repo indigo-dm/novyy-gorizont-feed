@@ -1,11 +1,11 @@
 {
   "slug": "orion",
   "project": "ЖК Орион",
-  "checked_at": "2026-12-16T00:19:45+03:00",
-  "source_ads": 156,
-  "full_ads": 156,
+  "checked_at": "2026-12-17T00:19:47+03:00",
+  "source_ads": 158,
+  "full_ads": 158,
   "excluded_ads": 0,
-  "unique_plans": 88,
+  "unique_plans": 89,
   "active_promotions": 2,
   "publish_ready": false,
   "mode": "full-demo"
