@@ -7,6 +7,11 @@ from realty_storage import refresh_xml
 from yandex_feed import plain_text
 
 
+def media_url(url):
+    return re.sub(r'^https?://indigo-feed-studio-gateway\.pages\.dev(?=/media/)',
+                  'https://feed-api.indigo-dm.ru', url, flags=re.I)
+
+
 def add(node, **fields):
     for name,value in fields.items():
         if value:
@@ -50,15 +55,16 @@ def generate(xml, s, mapping=None, project='orion', trial=False):
                 or not all(re.fullmatch('[1-9][0-9]*',f.get(k,'')) for k in ('Price','Floor','Floors'))
                 or int(f['Price'])<1500000 or int(f['Floor'])>int(f['Floors'])):
             raise ValueError('Проверьте цену, площадь, комнатность и этаж квартиры '+r['number'])
-        gallery=list(dict.fromkeys(n.get('url') or (n.text or '').strip() for n in ad.findall('Images/Image')))
+        plan_url=media_url(r['plan'])
+        gallery=list(dict.fromkeys(media_url(n.get('url') or (n.text or '').strip()) for n in ad.findall('Images/Image')))
         gallery=[v for v in gallery if urlsplit(v).scheme in ('http','https') and urlsplit(v).hostname]
         cards=[v for v in gallery if urlsplit(v).path.startswith(f'/media/projects/{project}/images/')]
-        plans=[u for u in gallery if u==r['plan'] or s['cards']=='include' and u in cards]
-        if s['planFirst'] and r['plan'] in plans:
-            plans.sort(key=lambda u:u!=r['plan'])
+        plans=[u for u in gallery if u==plan_url or s['cards']=='include' and u in cards]
+        if s['planFirst'] and plan_url in plans:
+            plans.sort(key=lambda u:u!=plan_url)
         if not plans:
             raise ValueError('Нет опубликованной планировки квартиры '+r['number'])
-        common=[u for u in gallery if u not in cards and u!=r['plan']]
+        common=[u for u in gallery if u not in cards and u!=plan_url]
         photos=common if photos is None else [u for u in photos if u in common]
         group=groups.setdefault(sec['house'] or 'section:'+name,dict(name=name,section=sec,
             floors='20' if project=='orion' else f['Floors'],flats={}))
@@ -104,4 +110,4 @@ def generate(xml, s, mapping=None, project='orion', trial=False):
 
 
 def refresh_domclick(store, project):
-    return refresh_xml(store,project,f'domclick-feeds/{project}/',generate,'domclick')
+    return refresh_xml(store,project,f'domclick-feeds/{project}/',generate,'domclick', export_version='vps-media-1')

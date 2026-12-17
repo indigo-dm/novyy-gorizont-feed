@@ -5,7 +5,7 @@ import uuid
 from pathlib import Path
 import xml.etree.ElementTree as ET
 
-from domclick_feed import generate, refresh_domclick
+from domclick_feed import generate, refresh_domclick, media_url
 from qa_yandex_auto import Store
 from platform_mapping import seed, sync, ORION
 from realty_storage import SOURCE
@@ -15,6 +15,14 @@ body=json.loads(request)
 settings=body['settings']
 auto,n=generate(xml,settings)
 assert n==body['offers']==158
+gateway='https://indigo-feed-studio-gateway.pages.dev'
+vps='https://feed-api.indigo-dm.ru'
+path='/media/projects/demo/images/123/card.jpg?v=2&size=100'
+assert media_url(gateway+path)==vps+path
+for url in (gateway+'/data/test.xml',gateway+'.example.org'+path,'https://example.org'+path,vps+path):
+    assert media_url(url)==url
+assert gateway+'/media/' not in auto.decode()
+assert vps+'/media/uploads/orion/library/' in auto.decode()
 
 
 def normalized(data):
@@ -39,7 +47,9 @@ assert len(units)==158 and '59398/1/334' in units and None not in units
 assert len(settings['registry'].strip().splitlines())==412
 assert normalized(generate(xml,dict(trial_settings,registry=''))[0])==normalized(sample)
 other=dict(settings,sections={name:dict(settings['sections']['Орион'],house='12345') for name in mapping['sections']})
-assert ET.fromstring(generate(xml,other,mapping,'demo')[0]).findtext('.//building/id')=='12345'
+demo=generate(xml,other,mapping,'demo')[0]
+assert ET.fromstring(demo).findtext('.//building/id')=='12345'
+assert gateway+'/media/' not in demo.decode() and vps+'/media/' in demo.decode()
 for wrong in (settings['registry'].replace('59398/1/334;42,22;3','59398/1/334;42,22;4'),
               settings['registry']+'\n59398/1/334;42,22;3', ''):
     try:
@@ -55,9 +65,11 @@ root='domclick-feeds/orion/'
 pointer=root+'current.json'
 revision=str(uuid.uuid4())
 key=root+'files/'+revision+'.xml'
-store.objects[key]=auto
+store.objects[key]=auto.replace(vps.encode(),gateway.encode())
 store.objects[pointer]=json.dumps(dict(project='orion',settings=settings,revision=revision,
     xml_key=key,source_etag=store.head(SOURCE))).encode()
+assert refresh_domclick(store,'orion')['state']=='updated'
+assert store.objects[json.loads(store.objects[pointer])['xml_key']]==auto
 assert refresh_domclick(store,'orion')['state']=='unchanged'
 store.objects['platform-maps/orion.json']=json.dumps({'base':ORION,'maps':{'domclick':mapping}}).encode()
 ads=ET.fromstring(xml)

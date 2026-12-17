@@ -10,7 +10,7 @@ SOURCE = 'published/projects/orion/avito.xml'
 JSON = 'application/json; charset=utf-8'
 
 
-def refresh_xml(store, project, root, generate, channel):
+def refresh_xml(store, project, root, generate, channel, *, export_version=None):
     pointer = root + "current.json"
     source = f'published/projects/{project}/avito.xml'
     map_key = f'platform-maps/{project}.json'
@@ -24,7 +24,10 @@ def refresh_xml(store, project, root, generate, channel):
         saved = store.read(map_key)
         version = saved[1] if saved else ''
         mapping = json.loads(saved[0]).get('maps',{}).get(channel) if saved else None
-        if store.head(source) == ptr['source_etag'] and version == ptr.get('mapping_etag','') and store.head(ptr['xml_key']):
+        # Rebuild previously enabled exports once when their format changes.
+        if ((export_version is None or ptr.get('export_version') == export_version)
+                and store.head(source) == ptr['source_etag'] and version == ptr.get('mapping_etag','')
+                and store.head(ptr['xml_key'])):
             return {'state':'unchanged'}
         xml, etag = store.read(source)
         try:
@@ -76,6 +79,8 @@ def refresh_xml(store, project, root, generate, channel):
         store.write(key, body, 'application/xml; charset=utf-8')
         updated = {**ptr, 'revision':revision, 'source_etag':etag, 'xml_key':key, 'mapping_etag':version, 'skipped':skipped,
                    'previous_xml_key':ptr['xml_key'], 'offers':offers, 'generated_at':datetime.now(timezone.utc).isoformat()}
+        if export_version is not None:
+            updated['export_version'] = export_version
         if store.head(source) == etag and (store.head(map_key) or "") == version and store.write(pointer, json.dumps(updated).encode(), JSON, if_match=record[1]):
             return {'state':'updated', 'offers':offers}
         store.delete(key)
