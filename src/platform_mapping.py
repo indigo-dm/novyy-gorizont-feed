@@ -42,7 +42,7 @@ def area(s):
 
 
 def seed(project, channel):
-    if project=='orion' and channel in ('yrl','cian'):
+    if project=='orion' and channel in ('yrl','cian','domclick'):
         return json.loads(Path(__file__).with_name(f'orion-{channel}.json').read_bytes())
     return {'lots':{}, 'sections':{}}
 
@@ -62,7 +62,10 @@ def candidates(channel, root):
         for b in root.findall('complex/buildings/building'):
             for n in b.findall('flats/flat'):
                 yield dict(id=text(n,'flat_id'),number=text(n,'apartment'),section=text(b,'name'),
-                    house=text(b,'id'),floor=text(n,'floor'),square=text(n,'area'),plan=text(n,'plan'))
+                    house=text(b,'id'),floor=text(n,'floor'),square=text(n,'area'),
+                    plan=text(n,'plan') or text(n,'plans/plan'),domrf=text(n,'domrf_id'),
+                    living=text(n,'living_area'),kitchen=text(n,'kitchen_area'),
+                    year=text(b,'built_year'),quarter=text(b,'ready_quarter'))
     elif channel=='yrl' and root.tag=='realty-feed':
         for n in root.findall('offer'):
             if text(n,'type')!='продажа' or text(n,'category')!='квартира':
@@ -110,6 +113,7 @@ def sync(store, project, fetch=download, raw=None):
         mapping = maps[channel]
         lots = mapping['lots']
         todo = [k for k in current if k not in lots]
+        # Reuse the local registry between new listings, without fetching a second feed per run.
         if todo:
             try:
                 rows = list(candidates(channel,parse(fetch(base+filename))))
@@ -118,6 +122,21 @@ def sync(store, project, fetch=download, raw=None):
             except (OSError,ValueError,ET.ParseError,LookupError):
                 state['failures'].append(channel)
                 rows = []
+            if channel=='domclick':
+                occurrences = Counter(row['id'] for row in rows)
+                by_id = {row['id']:row for row in rows if occurrences[row['id']]==1}
+                for k,ad in current.items():
+                    old = lots.get(k)
+                    candidate = by_id.get(old['id']) if old else None
+                    if not candidate or not compatible(candidate,ad) or not compatible(old,ad):
+                        continue
+                    name = old['section']
+                    if name!=candidate['section'] or old['plan']!=candidate['plan']:
+                        continue
+                    if not mapping['sections'].get(name) and candidate['house']:
+                        mapping['sections'][name] = candidate['house']
+                    if not old.get('domrf') and candidate['domrf']:
+                        old['domrf'] = candidate['domrf']
             match(mapping,channel,current,todo,rows,original,maps['cian']['lots'])
         state['pending'][channel] = [k for k,n in current.items()
             if k not in lots or not compatible(lots[k],n)]
@@ -181,6 +200,45 @@ def match(mapping,channel,current,todo,rows,original,bridge):
             if value:
                 defaults.setdefault(field,value)
         mapping['sections'][section] = r.pop('house') or house or ''
-        if channel=='yrl':
+        if channel in ('yrl','domclick'):
             mapping.setdefault('dates',{}).setdefault(section,{'year':r.pop('year'),'quarter':r.pop('quarter')})
         lots[k] = r
+
+
+def dom_registry(settings, project):
+    raw = settings.get('registry','')
+    if not raw and project=='orion':
+        raw = Path(__file__).with_name('orion-domrf.csv').read_text(encoding='utf-8-sig')
+    index, used = {}, set()
+    for i,line in enumerate(raw.splitlines(),1):
+        if not line.strip() or re.match(r'"?domrf_id"?[;\t]',line.strip(),re.I):
+            continue
+        cells = [v.strip().strip('"') for v in re.split(r'[;\t]',line)]
+        if not 3<=len(cells)<=5:
+            raise ValueError(f'Некорректная строка реестра ДОМ.РФ {i}')
+        unit,size,floor = cells[:3]
+        number = cells[3] if len(cells)>3 else unit.split('/')[-1]
+        key = (cells[4] if len(cells)>4 else '',number)
+        if (not number or not re.fullmatch(r'[1-9]\d*/\d+/\d+',unit) or not area(size)
+                or not re.fullmatch('[1-9][0-9]*',floor) or unit in used or key in index):
+            raise ValueError(f'Ошибка или повтор в реестре ДОМ.РФ {i}')
+        used.add(unit)
+        index[key] = (unit,area(size),floor)
+    return index
+
+
+def dom_unit(index, settings, row, ad):
+    manual = settings.get('ids',{}).get(row['id'])
+    if manual:
+        return manual
+    source = row.get('domrf') or text(ad,'DomRfId')
+    number = row['number']
+    hit = index.get((row['section'],number)) or index.get(('',number))
+    if not hit:
+        return source
+    unit,size,floor = hit
+    actual = area(text(ad,'Square'))
+    if (floor!=text(ad,'Floor') or not actual or abs(size-actual)>Decimal('0.01')
+            or source and source!=unit):
+        raise ValueError('Несовпадение данных ДОМ.РФ для квартиры '+number)
+    return unit

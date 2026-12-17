@@ -1,3 +1,4 @@
+import {domclick} from './domclick-feed.js';
 import {cian} from './cian-feed.js';
 import {realtyApi, publicRealty, cleanupRealty} from './yandex-realty.js';
 import {feedStatus as yandexFeedStatus, saveFeed as saveYandexFeed, saveSelection as saveYandexSelection, publicFeed as publicYandexFeed, cleanupGeneratedFeeds} from './yandex-feed.js';
@@ -1140,6 +1141,7 @@ async function cleanupServiceRecords(env) {
   await cleanupGeneratedFeeds(env);
   await cleanupRealty(env);
   await cian.cleanup(env);
+  await domclick.cleanup(env);
   return { markerScanned, markerDeleted, validationScanned, validationDeleted };
 }
 
@@ -1453,8 +1455,8 @@ function publicDataTarget(path, env) {
 }
 
 async function publicData(request, env, path) {
-  const xml = path.match(/^\/data\/projects\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(cian|yandex-realty)\.xml$/);
-  if (xml) return (xml[2]==='cian'?cian.publicFeed:publicRealty)(request,env,{r2Available,objectResponse},xml[1]);
+  const xml = path.match(/^\/data\/projects\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(domclick|cian|yandex-realty)\.xml$/);
+  if (xml) return (xml[2]==='domclick'?domclick.publicFeed:xml[2]==='cian'?cian.publicFeed:publicRealty)(request,env,{r2Available,objectResponse},xml[1]);
   const yandex = path.match(/^\/data\/projects\/([a-z0-9]+(?:-[a-z0-9]+)*)\/yandex\.csv$/);
   if (yandex) return publicYandexFeed(request,env,yandex[1],{r2Available,objectResponse});
   const target = publicDataTarget(path, env);
@@ -1577,6 +1579,9 @@ export default {
     }
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: corsHeaders(origin, env.ALLOWED_ORIGIN) });
     try {
+      if (path === '/domclick-feed' && ['GET','POST'].includes(request.method)) {
+        return await domclick.api(request,env,origin,{authorize,json,r2Available,publicBase});
+      }
       if (path === '/cian-feed' && ['GET','POST'].includes(request.method)) return await cian.api(request,env,origin,{authorize,json,r2Available,publicBase});
       if (path === '/yandex-realty' && ['GET','POST'].includes(request.method)) return await realtyApi(request,env,origin,{authorize,json,r2Available,publicBase});
       if (request.method === 'GET' && path === '/yandex-feed') return await yandexFeedStatus(request,env,origin,{authorize,json,r2Available,publicBase});

@@ -129,7 +129,7 @@ assert.equal((await post('https://previous.example/',{},csv('https://previous.ex
 console.log('Expanded and legacy CSV headers accepted; unknown schema rejected');
 
 // Optional fixture from the real browser exporter (qa_realty.cjs).
-for (const [fixture,channel,filename] of [[process.argv[2],'yandex-realty','yandex-realty.xml'],[process.argv[3],'cian-feed','cian.xml']]) {
+for (const [fixture,channel,filename] of [[process.argv[2],'yandex-realty','yandex-realty.xml'],[process.argv[3],'cian-feed','cian.xml'],[process.argv[4],'domclick-feed','domclick.xml']]) {
   if (!fixture) continue;
   const {readFileSync}=await import('node:fs');
   const payload=JSON.parse(readFileSync(fixture,'utf8'));
@@ -148,6 +148,11 @@ for (const [fixture,channel,filename] of [[process.argv[2],'yandex-realty','yand
   assert.equal((await send({},{Origin:auth.Origin})).status,401);
   assert.equal((await send({source_etag:'old'})).status,409);
   assert.equal((await send({xml:'<invalid/>'})).status,400);
+  if(channel==='domclick-feed') {
+    assert.equal((await send({xml:payload.xml.replace(/<domrf_id>[^<]+<\/domrf_id>/,'')})).status,400);
+    assert.equal((await send({xml:payload.xml.replace(/<price>\d+<\/price>/,'<price>1</price>')})).status,400);
+    assert.equal((await get('/domclick-feed?project=teatral')).status,200);
+  }
   const first=await send();
   assert.equal(first.status,201);
   const info=await first.json();
@@ -162,7 +167,7 @@ for (const [fixture,channel,filename] of [[process.argv[2],'yandex-realty','yand
   const again=await send({revision:info.revision});
   assert.equal(again.status,201);
   assert.equal((await again.json()).url,info.url);
-  await store.put(sourceKey,source+(channel==='cian-feed'?'   ':'  '));
+  await store.put(sourceKey,source+' '+channel);
   assert.equal((await (await get(endpoint)).json()).source_fresh,false);
   assert.equal((await store.head(key)).httpEtag,direct.httpEtag);
   assert.equal((await store.head(otherKey))?.httpEtag,other?.httpEtag);
@@ -189,3 +194,31 @@ assert.equal((await saveOther({action:'source',base:base.replace('12','13'),mapp
 assert.equal((await (await get('/cian-feed?project=orion')).json()).mapping,undefined);
 assert.equal((await get('/data/projects/teatral/cian.xml')).status,404);
 console.log('Source isolation, allowlist, CAS and project binding OK');
+
+// Local gateway exercise. No network or writes to deployment storage.
+const cache=new Map(), tasks=[];
+globalThis.caches={default:{
+  async match(key){return cache.get(key.url)?.clone()},
+  async put(key,value){cache.set(key.url,value)}
+}};
+let callsMedia=0;
+const mediaURL='https://gateway.test/media/uploads/orion/library/lib-470d3ee26ec1974929f9.jpg';
+const serve=(url,options={})=>onRequest({request:new Request(url,options),waitUntil:t=>tasks.push(t),
+  env:{FEED_API:{async fetch(req){
+    callsMedia++;
+    if(callsMedia===1) return new Response(null,{status:503});
+    if(req.headers.has('Range')) return new Response('a',{status:206});
+    if(req.url.includes('ffffffff')) return new Response(null,{status:404});
+    return new Response('abc',{headers:{'Content-Type':'image/jpeg','Cache-Control':'public, max-age=300','Content-Length':'3'}});
+  }}}});
+assert.equal(await (await serve(mediaURL)).text(),'abc');
+await Promise.all(tasks);
+assert.equal(callsMedia,2);
+assert.equal((await serve(mediaURL)).headers.get('X-Feed-Image-Cache'),'HIT');
+assert.equal((await serve(mediaURL,{method:'HEAD'})).body,null);
+assert.equal(callsMedia,2);
+assert.equal((await serve(mediaURL,{headers:{Range:'bytes=0-0'}})).status,206);
+assert.equal((await serve(mediaURL.replace('470d3ee2','ffffffff'))).status,404);
+assert.equal(cache.size,1);
+assert.equal(callsMedia,4);
+console.log('Gateway library images: retry, cache, HEAD, Range and 404 OK');

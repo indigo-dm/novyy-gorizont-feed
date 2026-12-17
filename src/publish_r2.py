@@ -9,6 +9,7 @@ from pathlib import Path
 from yandex_feed import S3Store, refresh_project
 from yandex_realty import refresh_realty
 from cian_feed import refresh_cian
+from domclick_feed import refresh_domclick
 from platform_mapping import sync
 
 
@@ -151,7 +152,7 @@ def main() -> None:
                                   "unavailable": mapping["failures"]}))
         except Exception as error:
             print(f"::warning title=Mapping retained::{slug} {type(error).__name__}")
-        for refresh in (refresh_realty, refresh_cian):
+        for refresh in (refresh_realty, refresh_cian, refresh_domclick):
             try:
                 result = refresh(store, slug)
                 print(json.dumps({refresh.__name__: result}, ensure_ascii=False))

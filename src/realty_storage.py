@@ -1,6 +1,6 @@
 """Atomic replacement of manually enabled XML exports."""
 import json
-from platform_mapping import compatible
+from platform_mapping import compatible, dom_registry, dom_unit
 import re
 import uuid
 from datetime import datetime, timezone
@@ -49,10 +49,16 @@ def refresh_xml(store, project, root, generate, channel):
                         if re.fullmatch(r'(?:19|20|21)\d\d|2200',dates.get('year','')) and dates.get('quarter') in ('1','2','3','4'):
                             sections[name] = dict(dates,house=house,stage='')
                 settings = dict(settings,sections=sections)
+                registry = dom_registry(settings,project) if channel=='domclick' else {}
                 for ad in list(ads):
                     lot = (ad.findtext('Id') or '').strip()
                     row = mapping['lots'].get(lot)
-                    if not row or not compatible(row,ad) or row['section'] not in sections:
+                    if channel=='domclick' and row and not compatible(row,ad):
+                        raise ValueError('Изменились характеристики квартиры '+lot+'. Проверьте соответствие.')
+                    section = 'Орион' if channel=='domclick' and project=='orion' else (row or {}).get('section')
+                    if (not row or not compatible(row,ad) or section not in sections or
+                            channel=='domclick' and (not sections[section].get('house') or
+                            not dom_unit(registry,settings,row,ad))):
                         skipped.append(lot)
                         ads.remove(ad)
                 if skipped and not len(ads):
