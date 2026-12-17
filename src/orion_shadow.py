@@ -6,6 +6,7 @@ import os
 import re
 import sys
 import time
+import traceback
 from concurrent.futures import ThreadPoolExecutor
 
 import boto3
@@ -240,5 +241,9 @@ if __name__ == "__main__":
     try:
         main()
     except Exception as exc:
-        print(f"::error::Orion shadow sync failed ({type(exc).__name__})", file=sys.stderr)
+        lines = [str(f.lineno) for f in traceback.extract_tb(exc.__traceback__) if f.filename == __file__]
+        detail = type(exc).__name__
+        if isinstance(exc, ClientError):
+            detail += " " + exc.operation_name + " " + str(exc.response["ResponseMetadata"]["HTTPStatusCode"])
+        print(f"::error::Orion shadow sync failed ({detail}, lines {','.join(lines)})", file=sys.stderr)
         sys.exit(1)
