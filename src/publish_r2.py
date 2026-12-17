@@ -7,6 +7,7 @@ import shutil
 import subprocess
 from pathlib import Path
 from yandex_feed import S3Store, refresh_project
+from yandex_realty import refresh_realty
 
 
 PROJECT_FILES = (
@@ -139,7 +140,16 @@ def main() -> None:
         if not args.data_only:
             sync_project_media(aws, endpoint, bucket, project_dir, slug, process_env)
         project_name = next(str(item["name"]) for item in registry["projects"] if item["slug"] == slug)
-        yandex = refresh_project(S3Store(aws, endpoint, bucket, process_env), slug, project_name)
+        store = S3Store(aws, endpoint, bucket, process_env)
+        if slug == "orion":
+            try:
+                realty = refresh_realty(store, slug)
+                print(json.dumps({"realty": realty}, ensure_ascii=False))
+                if realty["state"] == "validation_error":
+                    print("::warning title=Realty feed retained::Check Orion in Feed Studio")
+            except Exception:
+                print("::warning title=Realty feed update failed::Check Orion storage and retry")
+        yandex = refresh_project(store, slug, project_name)
         print(json.dumps({"yandex": yandex}, ensure_ascii=False))
         if yandex["state"] == "validation_error":
             print(f"::warning title=Yandex feed retained::{slug}: {yandex['message']}")

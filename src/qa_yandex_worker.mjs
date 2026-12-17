@@ -127,3 +127,40 @@ assert.equal((await post('https://legacy.example/',{},csv('https://legacy.exampl
 assert.equal((await post('https://bad.example/',{},csv('https://bad.example/').replace(',custom_label_0,custom_label_1,custom_label_2',',Unknown'))).status,400);
 assert.equal((await post('https://previous.example/',{},csv('https://previous.example/').replace(',custom_label_0,custom_label_1,custom_label_2',',Rooms,Floor,Square'))).status,201);
 console.log('Expanded and legacy CSV headers accepted; unknown schema rejected');
+
+// Optional fixture from the real browser exporter (qa_realty.cjs).
+if (process.argv[2]) {
+  const {readFileSync}=await import('node:fs');
+  const payload=JSON.parse(readFileSync(process.argv[2],'utf8'));
+  const endpoint='/yandex-realty?project=orion';
+  const path='/data/projects/orion/yandex-realty.xml';
+  const send=(changes={},headers=auth)=>onRequest({
+    request:new Request('https://worker.example'+endpoint,{method:'POST',headers:{...headers,'Content-Type':'application/json'},
+      body:JSON.stringify({...payload,...changes})}),
+    env:{FEED_API:{fetch:r=>worker.fetch(r,env)}}
+  });
+  const direct=await store.head(key);
+  payload.source_etag=(await store.head(sourceKey)).httpEtag;
+  assert.equal((await get(path)).status,404);
+  assert.equal((await send({},{Origin:auth.Origin})).status,401);
+  assert.equal((await send({source_etag:'old'})).status,409);
+  assert.equal((await send({xml:'<invalid/>'})).status,400);
+  const first=await send();
+  assert.equal(first.status,201);
+  const info=await first.json();
+  assert.equal(info.url,env.PUBLIC_BASE_URL+path);
+  assert.equal((await send()).status,409);
+  assert.equal((await (await get(endpoint)).json()).source_fresh,true);
+  const publicFile=await worker.fetch(new Request(info.url),env);
+  assert.equal(await publicFile.text(),payload.xml);
+  assert.match(publicFile.headers.get('Content-Type'),/application\/xml/);
+  assert.equal((await worker.fetch(new Request(info.url,{method:'HEAD'}),env)).status,200);
+  assert.equal((await get(path.replace('orion','teatral'))).status,404);
+  const again=await send({revision:info.revision});
+  assert.equal(again.status,201);
+  assert.equal((await again.json()).url,info.url);
+  await store.put(sourceKey,source+'  ');
+  assert.equal((await (await get(endpoint)).json()).source_fresh,false);
+  assert.equal((await store.head(key)).httpEtag,direct.httpEtag);
+  console.log('Realty: auth, public GET/HEAD, revision conflicts, stable URL, isolation OK');
+}
