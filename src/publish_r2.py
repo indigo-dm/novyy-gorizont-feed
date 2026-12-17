@@ -9,6 +9,7 @@ from pathlib import Path
 from yandex_feed import S3Store, refresh_project
 from yandex_realty import refresh_realty
 from cian_feed import refresh_cian
+from platform_mapping import sync
 
 
 PROJECT_FILES = (
@@ -142,21 +143,22 @@ def main() -> None:
             sync_project_media(aws, endpoint, bucket, project_dir, slug, process_env)
         project_name = next(str(item["name"]) for item in registry["projects"] if item["slug"] == slug)
         store = S3Store(aws, endpoint, bucket, process_env)
-        if slug == "orion":
+        try:
+            raw = project_dir / "source-profitbase.xml"
+            mapping = sync(store, slug, raw=raw.read_bytes() if raw.is_file() else None)
+            if mapping:
+                print(json.dumps({"pending": {k: len(v) for k,v in mapping["pending"].items()},
+                                  "unavailable": mapping["failures"]}))
+        except Exception as error:
+            print(f"::warning title=Mapping retained::{slug} {type(error).__name__}")
+        for refresh in (refresh_realty, refresh_cian):
             try:
-                realty = refresh_realty(store, slug)
-                print(json.dumps({"realty": realty}, ensure_ascii=False))
-                if realty["state"] == "validation_error":
-                    print("::warning title=Realty feed retained::Check Orion in Feed Studio")
-            except Exception:
-                print("::warning title=Realty feed update failed::Check Orion storage and retry")
-            try:
-                cian = refresh_cian(store, slug)
-                print(json.dumps({"cian": cian}, ensure_ascii=False))
-                if cian["state"] == "validation_error":
-                    print("::warning title=Cian feed retained::Check Orion in Feed Studio")
+                result = refresh(store, slug)
+                print(json.dumps({refresh.__name__: result}, ensure_ascii=False))
+                if result["state"] == "validation_error":
+                    print(f"::warning title=XML retained::Check {slug} {refresh.__name__}")
             except Exception as error:
-                print(f"::warning title=Cian update failed::{type(error).__name__} - check Orion storage and retry")
+                print(f"::warning title=XML refresh failed::{slug} {refresh.__name__} {type(error).__name__}")
         yandex = refresh_project(store, slug, project_name)
         print(json.dumps({"yandex": yandex}, ensure_ascii=False))
         if yandex["state"] == "validation_error":

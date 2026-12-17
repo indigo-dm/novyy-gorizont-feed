@@ -18,13 +18,13 @@ def fields(parent, **values):
             ET.SubElement(parent, name).text = value
 
 
-def generate(xml, settings):
+def generate(xml, settings, mapping=None, project="orion"):
     if b'<!DOCTYPE' in xml.upper():
         raise ValueError('Недопустимый DOCTYPE')
     source = ET.fromstring(xml)
     if source.tag != 'Ads' or any(ad.tag != 'Ad' for ad in source):
         raise ValueError('Некорректный XML объекта')
-    rows = json.loads(Path(__file__).with_name('orion-cian.json').read_text(encoding='utf-8'))['lots']
+    rows = mapping['lots'] if mapping is not None else json.loads(Path(__file__).with_name('orion-cian.json').read_text(encoding='utf-8'))['lots']
     root = ET.Element('feed')
     fields(root, feed_version='2')
     seen = set()
@@ -70,7 +70,7 @@ def generate(xml, settings):
             parts = urlsplit(url)
             if parts.scheme not in ('http','https') or not parts.hostname:
                 continue
-            if settings['cards'] != 'include' and parts.path.startswith('/media/projects/orion/images/'):
+            if settings['cards'] != 'include' and parts.path.startswith(f'/media/projects/{project}/images/'):
                 continue
             images[url] = None
         plan = row['plan'] if row['plan'] in images else ''
@@ -103,4 +103,4 @@ def generate(xml, settings):
 
 
 def refresh_cian(store, project):
-    return refresh_xml(store, project, ROOT, generate)
+    return refresh_xml(store, project, ROOT.replace('/orion/', f'/{project}/'), generate, 'cian')

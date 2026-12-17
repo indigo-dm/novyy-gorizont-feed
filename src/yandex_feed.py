@@ -221,7 +221,7 @@ class S3Store:
             path.write_bytes(body)
             args = ["--key", key, "--body", str(path), "--content-type", content_type, "--cache-control", "no-store"]
             if if_match is not None:
-                args += ["--if-match", if_match]
+                args += ["--if-none-match" if if_match == "*" else "--if-match", if_match]
             return self.call("put-object", args, conflict_ok=if_match is not None) is not None
 
     def delete(self, key: str):

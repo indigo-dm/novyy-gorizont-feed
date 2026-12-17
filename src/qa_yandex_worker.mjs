@@ -168,3 +168,24 @@ for (const [fixture,channel,filename] of [[process.argv[2],'yandex-realty','yand
   assert.equal((await store.head(otherKey))?.httpEtag,other?.httpEtag);
   console.log(channel,'auth, public GET/HEAD, revision conflicts, stable URL, isolation OK');
 }
+
+const extra='/cian-feed?project=teatral';
+const extraSource='published/projects/teatral/avito.xml';
+const base='https://test.abc-dev.ru/feed/complex/12/';
+const saveOther=body=>worker.fetch(new Request('https://worker.example'+extra,{
+  method:'POST',headers:{...auth,'Content-Type':'application/json'},body:JSON.stringify(body)
+}),env);
+await store.put(extraSource,source);
+assert.equal((await saveOther({action:'source',base:'https://example.com/'})).status,400);
+assert.equal((await saveOther({action:'source',base})).status,200);
+assert.equal((await (await get('/yandex-realty?project=teatral')).json()).base,base);
+assert.equal((await saveOther({action:'source',base})).status,409);
+const sample={lots:{1:{id:'888',number:'1',section:'A'}},sections:{A:''}};
+await store.put('platform-maps/teatral.json',JSON.stringify({base,maps:{cian:sample}}));
+const mapped=await (await get(extra)).json();
+assert.deepEqual(mapped.mapping,sample);
+assert.equal(mapped.locked,true);
+assert.equal((await saveOther({action:'source',base:base.replace('12','13'),mapping_etag:mapped.mapping_etag})).status,409);
+assert.equal((await (await get('/cian-feed?project=orion')).json()).mapping,undefined);
+assert.equal((await get('/data/projects/teatral/cian.xml')).status,404);
+console.log('Source isolation, allowlist, CAS and project binding OK');

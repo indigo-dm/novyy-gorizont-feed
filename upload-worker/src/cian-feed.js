@@ -7,7 +7,7 @@ function validSettings(s) {
       (s.complex && (!/^[1-9]\d{0,9}$/.test(s.complex) || Number(s.complex)>2147483647)) ||
       typeof s.planFirst!=='boolean' || !['hide','include'].includes(s.cards)) return false;
   const sections=Object.entries(s.sections || {});
-  return sections.length===4 && sections.every(([name,v])=>name.startsWith('Литер ') &&
+  return sections.length>0 && sections.every(([name,v])=>name.trim() && !['__proto__','constructor','prototype'].includes(name) &&
     typeof v?.house==='string' && (!v.house || /^[1-9]\d{0,17}$/.test(v.house)));
 }
 
@@ -49,4 +49,4 @@ function countOffers(xml) {
   }
   return 0;
 }
-export const cian = xmlChannel({root:'cian-feeds/orion/',publicPath:'/data/projects/orion/cian.xml',validSettings,countOffers});
+export const cian = xmlChannel({prefix:'cian-feeds',channel:'cian',filename:'cian.xml',validSettings,countOffers});

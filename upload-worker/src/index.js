@@ -1453,8 +1453,8 @@ function publicDataTarget(path, env) {
 }
 
 async function publicData(request, env, path) {
-  if (path === '/data/projects/orion/cian.xml') return cian.publicFeed(request,env,{r2Available,objectResponse});
-  if (path === '/data/projects/orion/yandex-realty.xml') return publicRealty(request,env,{r2Available,objectResponse});
+  const xml = path.match(/^\/data\/projects\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(cian|yandex-realty)\.xml$/);
+  if (xml) return (xml[2]==='cian'?cian.publicFeed:publicRealty)(request,env,{r2Available,objectResponse},xml[1]);
   const yandex = path.match(/^\/data\/projects\/([a-z0-9]+(?:-[a-z0-9]+)*)\/yandex\.csv$/);
   if (yandex) return publicYandexFeed(request,env,yandex[1],{r2Available,objectResponse});
   const target = publicDataTarget(path, env);

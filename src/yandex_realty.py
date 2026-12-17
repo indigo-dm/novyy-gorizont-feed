@@ -20,8 +20,8 @@ def fields(parent, values):
             ET.SubElement(parent, name).text = value
 
 
-def generate(xml, settings):
-    mapping = json.loads(Path(__file__).with_name('orion-yrl.json').read_text(encoding='utf8'))
+def generate(xml, settings, mapping=None, project="orion"):
+    mapping = mapping or json.loads(Path(__file__).with_name('orion-yrl.json').read_text(encoding='utf8'))
     if b'<!DOCTYPE' in xml.upper():
         raise ValueError('Недопустимый DOCTYPE')
     source = ET.fromstring(xml)
@@ -52,8 +52,9 @@ def generate(xml, settings):
         offer = ET.SubElement(root, 'offer', {'internal-id': row['id']})
         fields(offer, {'type':'продажа', 'creation-date':row['created'], 'property-type':'жилая',
                        'category':'квартира', 'deal-status':'продажа от застройщика'})
-        fields(ET.SubElement(offer, 'location'), {'country':'Россия', 'locality-name':'Ростов-на-Дону',
-                'region':'Ростовская область', 'district':'Советский район', 'address':settings['address']})
+        fields(ET.SubElement(offer, 'location'), {'country':'Россия', 'locality-name':settings.get('city','Ростов-на-Дону' if project=='orion' else ''),
+                'region':settings.get('region','Ростовская область' if project=='orion' else ''),
+                'district':settings.get('district','Советский район' if project=='orion' else ''), 'address':settings['address']})
         fields(ET.SubElement(offer, 'price'), {'value':f['Price'], 'currency':'RUB'})
         fields(ET.SubElement(offer, 'sales-agent'), {'category':'developer', 'phone':settings['phone'],
                 'organization':settings['company'], 'url':settings['website'], 'email':settings['mail']})
@@ -88,7 +89,7 @@ def generate(xml, settings):
             'lift':'1' if any(n.isdecimal() and int(n)>0 for n in lifts) else '0' if lifts == ['0','0'] else '',
             'description':plain_text(f.get('Description',''))[:10000], 'new-flat':'да',
             'studio':'1' if studio else '', 'rooms':'' if studio else f['Rooms'],
-            'floor':f['Floor'], 'floors-total':f['Floors'], 'building-name':'Орион',
+            'floor':f['Floor'], 'floors-total':f['Floors'], 'building-name':settings.get('name','Орион' if project=='orion' else ''),
             'yandex-building-id':settings['complex'], 'yandex-house-id':section['house'],
             'building-section':row['section'], 'built-year':section['year'], 'ready-quarter':section['quarter'],
             'building-state':section['stage'], 'ceiling-height':f.get('CeilingHeight')})
@@ -96,4 +97,4 @@ def generate(xml, settings):
 
 
 def refresh_realty(store, project):
-    return refresh_xml(store, project, ROOT, generate)
+    return refresh_xml(store, project, ROOT.replace('/orion/', f'/{project}/'), generate, 'yrl')

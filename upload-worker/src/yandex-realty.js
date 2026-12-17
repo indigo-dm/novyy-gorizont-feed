@@ -7,7 +7,7 @@ function validSettings(s) {
   if (!s.company.trim() || !s.address.trim() || !/\d/.test(s.phone) || !/^[1-9]\d*$/.test(s.complex) ||
       s.website && !/^https?:\/\/\S+$/.test(s.website)) return false;
   const sections = Object.entries(s.sections);
-  return sections.length === 4 && sections.every(([name,row])=>name.startsWith('Литер ') && row &&
+  return sections.length > 0 && sections.every(([name,row])=>name.trim() && !['__proto__','constructor','prototype'].includes(name) && row &&
     ['house','year','quarter','stage'].every(k=>text(row[k])) &&
     (!row.house || /^[1-9]\d*$/.test(row.house)) && /^(19|20|21)\d\d$|^2200$/.test(row.year) &&
     /^[1-4]$/.test(row.quarter) && ['','unfinished','built','hand-over'].includes(row.stage));
@@ -48,5 +48,5 @@ function countOffers(xml) {
 }
 
 export const {api:realtyApi,publicFeed:publicRealty,cleanup:cleanupRealty} = xmlChannel({
-  root:'realty-feeds/orion/',publicPath:'/data/projects/orion/yandex-realty.xml',validSettings,countOffers
+  prefix:'realty-feeds',channel:'yrl',filename:'yandex-realty.xml',validSettings,countOffers
 });
