@@ -8,6 +8,7 @@ import subprocess
 from pathlib import Path
 from yandex_feed import S3Store, refresh_project
 from yandex_realty import refresh_realty
+from cian_feed import refresh_cian
 
 
 PROJECT_FILES = (
@@ -149,6 +150,13 @@ def main() -> None:
                     print("::warning title=Realty feed retained::Check Orion in Feed Studio")
             except Exception:
                 print("::warning title=Realty feed update failed::Check Orion storage and retry")
+            try:
+                cian = refresh_cian(store, slug)
+                print(json.dumps({"cian": cian}, ensure_ascii=False))
+                if cian["state"] == "validation_error":
+                    print("::warning title=Cian feed retained::Check Orion in Feed Studio")
+            except Exception as error:
+                print(f"::warning title=Cian update failed::{type(error).__name__} - check Orion storage and retry")
         yandex = refresh_project(store, slug, project_name)
         print(json.dumps({"yandex": yandex}, ensure_ascii=False))
         if yandex["state"] == "validation_error":

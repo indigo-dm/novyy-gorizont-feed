@@ -129,11 +129,14 @@ assert.equal((await post('https://previous.example/',{},csv('https://previous.ex
 console.log('Expanded and legacy CSV headers accepted; unknown schema rejected');
 
 // Optional fixture from the real browser exporter (qa_realty.cjs).
-if (process.argv[2]) {
+for (const [fixture,channel,filename] of [[process.argv[2],'yandex-realty','yandex-realty.xml'],[process.argv[3],'cian-feed','cian.xml']]) {
+  if (!fixture) continue;
   const {readFileSync}=await import('node:fs');
-  const payload=JSON.parse(readFileSync(process.argv[2],'utf8'));
-  const endpoint='/yandex-realty?project=orion';
-  const path='/data/projects/orion/yandex-realty.xml';
+  const payload=JSON.parse(readFileSync(fixture,'utf8'));
+  const endpoint='/'+channel+'?project=orion';
+  const path='/data/projects/orion/'+filename;
+  const otherKey=(channel==='cian-feed'?'realty-feeds':'cian-feeds')+'/orion/current.json';
+  const other=await store.head(otherKey);
   const send=(changes={},headers=auth)=>onRequest({
     request:new Request('https://worker.example'+endpoint,{method:'POST',headers:{...headers,'Content-Type':'application/json'},
       body:JSON.stringify({...payload,...changes})}),
@@ -159,8 +162,9 @@ if (process.argv[2]) {
   const again=await send({revision:info.revision});
   assert.equal(again.status,201);
   assert.equal((await again.json()).url,info.url);
-  await store.put(sourceKey,source+'  ');
+  await store.put(sourceKey,source+(channel==='cian-feed'?'   ':'  '));
   assert.equal((await (await get(endpoint)).json()).source_fresh,false);
   assert.equal((await store.head(key)).httpEtag,direct.httpEtag);
-  console.log('Realty: auth, public GET/HEAD, revision conflicts, stable URL, isolation OK');
+  assert.equal((await store.head(otherKey))?.httpEtag,other?.httpEtag);
+  console.log(channel,'auth, public GET/HEAD, revision conflicts, stable URL, isolation OK');
 }

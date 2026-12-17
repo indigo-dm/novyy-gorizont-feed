@@ -1,19 +1,17 @@
 """Regenerate the opt-in Orion Realty feed from the published Avito snapshot."""
 import json
 import re
-import uuid
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlsplit
 
 from yandex_feed import plain_text
+from realty_storage import SOURCE, refresh_xml
 
 ROOT = 'realty-feeds/orion/'
 POINTER = ROOT + 'current.json'
-SOURCE = 'published/projects/orion/avito.xml'
 NS = 'http://webmaster.yandex.ru/schemas/feed/realty/2010-06'
-JSON = 'application/json; charset=utf-8'
 
 
 def fields(parent, values):
@@ -98,32 +96,4 @@ def generate(xml, settings):
 
 
 def refresh_realty(store, project):
-    if project != 'orion':
-        return {'state':'unsupported'}
-    for _ in range(4):
-        record = store.read(POINTER)
-        if not record:
-            return {'state':'not_configured'}
-        ptr = json.loads(record[0])
-        if ptr.get('project') != project or not re.fullmatch(ROOT + r'files/[a-f0-9-]{36}\.xml', ptr['xml_key']):
-            raise ValueError('Invalid Realty pointer')
-        if store.head(SOURCE) == ptr['source_etag'] and store.head(ptr['xml_key']):
-            return {'state':'unchanged'}
-        xml, etag = store.read(SOURCE)
-        try:
-            body, offers = generate(xml, ptr['settings'])
-        except (ValueError, KeyError, ET.ParseError) as error:
-            if store.head(SOURCE) != etag or store.head(POINTER) != record[1]:
-                continue
-            store.write(ROOT+'error.json', json.dumps({'revision':ptr['revision'], 'source_etag':etag,
-                        'message':str(error)}).encode(), JSON)
-            return {'state':'validation_error', 'message':str(error)}
-        revision = str(uuid.uuid4())
-        key = ROOT + 'files/' + revision + '.xml'
-        store.write(key, body, 'application/xml; charset=utf-8')
-        updated = {**ptr, 'revision':revision, 'source_etag':etag, 'xml_key':key,
-                   'previous_xml_key':ptr['xml_key'], 'offers':offers, 'generated_at':datetime.now(timezone.utc).isoformat()}
-        if store.head(SOURCE) == etag and store.write(POINTER, json.dumps(updated).encode(), JSON, if_match=record[1]):
-            return {'state':'updated', 'offers':offers}
-        store.delete(key)
-    raise RuntimeError('Realty feed changed repeatedly during update')
+    return refresh_xml(store, project, ROOT, generate)

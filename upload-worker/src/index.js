@@ -1,3 +1,4 @@
+import {cian} from './cian-feed.js';
 import {realtyApi, publicRealty, cleanupRealty} from './yandex-realty.js';
 import {feedStatus as yandexFeedStatus, saveFeed as saveYandexFeed, saveSelection as saveYandexSelection, publicFeed as publicYandexFeed, cleanupGeneratedFeeds} from './yandex-feed.js';
 const JSON_HEADERS = { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' };
@@ -1138,6 +1139,7 @@ async function cleanupServiceRecords(env) {
   }
   await cleanupGeneratedFeeds(env);
   await cleanupRealty(env);
+  await cian.cleanup(env);
   return { markerScanned, markerDeleted, validationScanned, validationDeleted };
 }
 
@@ -1451,6 +1453,7 @@ function publicDataTarget(path, env) {
 }
 
 async function publicData(request, env, path) {
+  if (path === '/data/projects/orion/cian.xml') return cian.publicFeed(request,env,{r2Available,objectResponse});
   if (path === '/data/projects/orion/yandex-realty.xml') return publicRealty(request,env,{r2Available,objectResponse});
   const yandex = path.match(/^\/data\/projects\/([a-z0-9]+(?:-[a-z0-9]+)*)\/yandex\.csv$/);
   if (yandex) return publicYandexFeed(request,env,yandex[1],{r2Available,objectResponse});
@@ -1574,6 +1577,7 @@ export default {
     }
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: corsHeaders(origin, env.ALLOWED_ORIGIN) });
     try {
+      if (path === '/cian-feed' && ['GET','POST'].includes(request.method)) return await cian.api(request,env,origin,{authorize,json,r2Available,publicBase});
       if (path === '/yandex-realty' && ['GET','POST'].includes(request.method)) return await realtyApi(request,env,origin,{authorize,json,r2Available,publicBase});
       if (request.method === 'GET' && path === '/yandex-feed') return await yandexFeedStatus(request,env,origin,{authorize,json,r2Available,publicBase});
       if (request.method === 'POST' && path === '/yandex-feed') return await saveYandexFeed(request,env,origin,{authorize,json,r2Available,publicBase});
