@@ -30,6 +30,8 @@ ALLOWED_PARAMETERS = {
     "KitchenSpace",
     "LivingSpace",
     "RoomType",
+    "Decoration",
+    "ContactPhone",
     "ContactMethod",
     "BalconyOrLoggiaMulti",
     "VideoURL",
@@ -233,6 +235,16 @@ def parameter_value(tag: str, value: object, name: str) -> object:
         if result < 1 or result > 8:
             raise ValueError(f"{name} is outside the allowed range")
         return str(result)
+    if tag == "ContactPhone":
+        phone = text(value, name, 40)
+        if not re.fullmatch(r"\+?[0-9 ()-]+", phone) or not 7 <= sum(c.isdigit() for c in phone) <= 15:
+            raise ValueError(f"{name}: проверьте контактный телефон")
+        return phone
+    if tag == "Decoration":
+        result = str(value).strip()
+        if result not in {"Без отделки", "Предчистовая", "Чистовая"}:
+            raise ValueError(f"{name}: недопустимая отделка")
+        return result
     if tag == "ContactMethod":
         result = str(value).strip()
         if result not in CONTACT_METHODS:
@@ -580,9 +592,10 @@ def promotion_render_ids(
     ]
 
 
-def parameter_room_value(item: dict[str, object], settings: object) -> str:
+def card_parameter_values(item: dict[str, object], settings: object) -> tuple[str, str]:
     source = settings if isinstance(settings, dict) else {}
     value = str(item.get("rooms") or "")
+    decoration = str(item.get("decoration") or "Без отделки")
     item_id = str(item.get("id") or "")
     house_id = str(item.get("house_id") or "")
     floor = str(item.get("floor") or "")
@@ -615,14 +628,15 @@ def parameter_room_value(item: dict[str, object], settings: object) -> str:
         values = rule.get("values") if isinstance(rule.get("values"), dict) else {}
         if "Rooms" in values:
             value = str(values["Rooms"])
+        decoration = str(values.get("Decoration", decoration))
     lot_values = source.get("lot_values") if isinstance(source.get("lot_values"), dict) else {}
     individual = lot_values.get(item_id) if isinstance(lot_values.get(item_id), dict) else {}
     if "Rooms" in individual:
         value = str(individual["Rooms"])
-    return value
+    return value, str(individual.get("Decoration", decoration))
 
 
-def parameter_room_render_ids(
+def card_parameter_render_ids(
     previous_settings: object,
     selected_settings: object,
     project_slug: str,
@@ -642,8 +656,8 @@ def parameter_room_render_ids(
         for item in items
         if isinstance(item, dict)
         and item.get("id") is not None
-        and parameter_room_value(item, previous_settings)
-        != parameter_room_value(item, selected_settings)
+        and card_parameter_values(item, previous_settings)
+        != card_parameter_values(item, selected_settings)
     ]
 
 
@@ -783,7 +797,7 @@ def main() -> None:
         for field in render_material_fields
     ) or previous_card_settings != selected_card_settings
     rules_changed = previous.get("rules", []) != validated["rules"]
-    room_parameters_changed = (
+    card_parameters_changed = (
         previous.get("parameter_settings", {}) != validated["parameter_settings"]
     )
     affected_ids: list[str] | None = []
@@ -799,16 +813,16 @@ def main() -> None:
                 affected_ids = None
             else:
                 changed_ids.update(promotion_ids)
-        if affected_ids is not None and room_parameters_changed:
-            room_ids = parameter_room_render_ids(
+        if affected_ids is not None and card_parameters_changed:
+            card_ids = card_parameter_render_ids(
                 previous.get("parameter_settings", {}),
                 validated["parameter_settings"],
                 project_slug,
             )
-            if room_ids is None:
+            if card_ids is None:
                 affected_ids = None
             else:
-                changed_ids.update(room_ids)
+                changed_ids.update(card_ids)
         if affected_ids is not None:
             affected_ids = sorted(changed_ids)
     mode = "full" if affected_ids is None or bool(affected_ids) else "fast"

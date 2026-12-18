@@ -110,6 +110,20 @@ PARAMETER_CATALOG = [
         "supported": True,
     },
     {
+        "tag": "Decoration",
+        "name": "Отделка",
+        "kind": "select",
+        "values": ["Без отделки", "Предчистовая", "Чистовая"],
+        "supported": True,
+    },
+    {
+        "tag": "ContactPhone",
+        "name": "Контактный телефон",
+        "kind": "text",
+        "max": 40,
+        "supported": True,
+    },
+    {
         "tag": "ContactMethod",
         "name": "Способ связи",
         "kind": "select",

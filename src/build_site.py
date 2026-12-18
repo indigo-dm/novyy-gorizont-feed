@@ -68,7 +68,7 @@ for item in manifest["items"]:
         "floor": str(item["floor"]),
         "floors": str(item["floors"]),
         "price": str(item["price"]),
-        "decoration": item["decoration"],
+        "decoration": item["source_values"].get("Decoration", "Без отделки"),
         "plan_id": item["plan_id"],
         "card_version": str(item.get("card_version") or ""),
         "image": f"{public_prefix}/previews/{item['id']}.webp",

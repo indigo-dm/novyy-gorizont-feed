@@ -1,7 +1,11 @@
 from __future__ import annotations
 
-from apply_issue_settings import parameter_value
-from build_pilot import sort_key
+import tempfile
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+from apply_issue_settings import card_parameter_values, parameter_settings, parameter_value
+from build_pilot import output_parameters, sort_key, write_feed
 from parameter_catalog import PARAMETER_CATALOG
 
 
@@ -56,5 +60,42 @@ for value in ("https://example.com/video/123", "http://vkvideo.ru/video-123_456"
         pass
     else:
         raise AssertionError(f"VideoURL accepted an unsupported URL: {value}")
+
+assert catalog["Decoration"]["values"] == ["Без отделки", "Предчистовая", "Чистовая"]
+assert catalog["ContactPhone"]["kind"] == "text"
+for tag, bad in [("Decoration", "Другое"), ("ContactPhone", ""), ("ContactPhone", "телефон")]:
+    try:
+        parameter_value(tag, bad, tag)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError(tag)
+
+settings = parameter_settings({
+    "bulk_rules": [{"id": "test", "include_ids": ["1", "2"], "values": {
+        "Decoration": "Предчистовая", "ContactPhone": "+7 (900) 000-00-01",
+        "Description": "{{Decoration}} {{decoration}} {{ContactPhone}}",
+    }}],
+    "lot_values": {"2": {"Decoration": "Чистовая", "ContactPhone": "89000000002"}},
+}, set())
+source = ET.fromstring("<Ads>" + "".join(
+    f"<Ad><Id>{i}</Id><ContactPhone>89000000000</ContactPhone><Decoration>Без отделки</Decoration></Ad>"
+    for i in range(1, 4)) + "</Ads>")
+items = []
+for i in ("1", "2", "3"):
+    lot = dict(id=i, rooms="1", area="45", feed_images=[])
+    lot["feed_parameters"] = output_parameters(lot, settings)
+    items.append(lot)
+assert card_parameter_values(items[0], settings) == ("1", "Предчистовая")
+assert card_parameter_values(items[1], settings) == ("1", "Чистовая")
+assert card_parameter_values(items[2], settings) == card_parameter_values(items[2], {})
+with tempfile.TemporaryDirectory() as tmp:
+    path = Path(tmp) / "avito.xml"
+    write_feed(source, {a.findtext("Id"): a for a in source}, items, path)
+    ads = ET.parse(path).findall("Ad")
+    assert [a.findtext("ContactPhone") for a in ads] == ["+7 (900) 000-00-01", "89000000002", "89000000000"]
+    assert [a.findtext("Decoration") for a in ads] == ["Предчистовая", "Чистовая", "Без отделки"]
+    assert ads[1].findtext("Description") == "Чистовая Чистовая 89000000002"
+    assert all(len(a.findall(tag)) == 1 for a in ads for tag in ("ContactPhone", "Decoration"))
 
 print({"parameter_catalog": True, "parameter_validation": True})
