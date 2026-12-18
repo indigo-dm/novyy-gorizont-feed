@@ -1,38 +1,38 @@
 {
   "slug": "novyy-gorizont",
   "project": "ЖК Новый Горизонт",
-  "checked_at": "2026-12-17T00:19:26+03:00",
-  "source_ads": 183,
-  "full_ads": 183,
+  "checked_at": "2026-12-18T00:19:26+03:00",
+  "source_ads": 182,
+  "full_ads": 182,
   "excluded_ads": 0,
-  "unique_plans": 9,
+  "unique_plans": 8,
   "source_tag_counts": {
-    "AdStatus": 183,
-    "Address": 183,
-    "BalconyOrLoggiaMulti": 183,
-    "BuiltYear": 183,
-    "Category": 183,
-    "ContactMethod": 183,
-    "ContactPhone": 183,
-    "DealType": 2,
-    "Decoration": 183,
-    "Description": 183,
-    "Floor": 183,
-    "Floors": 183,
-    "HouseType": 183,
-    "Id": 183,
-    "KitchenSpace": 183,
-    "LivingSpace": 183,
-    "ManagerName": 183,
-    "MarketType": 183,
-    "NewDevelopmentId": 183,
-    "OperationType": 183,
-    "Price": 183,
-    "PropertyRights": 183,
-    "RoomType": 183,
-    "Rooms": 183,
-    "Square": 183,
-    "Status": 183
+    "AdStatus": 182,
+    "Address": 182,
+    "BalconyOrLoggiaMulti": 182,
+    "BuiltYear": 182,
+    "Category": 182,
+    "ContactMethod": 182,
+    "ContactPhone": 182,
+    "DealType": 1,
+    "Decoration": 182,
+    "Description": 182,
+    "Floor": 182,
+    "Floors": 182,
+    "HouseType": 182,
+    "Id": 182,
+    "KitchenSpace": 182,
+    "LivingSpace": 182,
+    "ManagerName": 182,
+    "MarketType": 182,
+    "NewDevelopmentId": 182,
+    "OperationType": 182,
+    "Price": 182,
+    "PropertyRights": 182,
+    "RoomType": 182,
+    "Rooms": 182,
+    "Square": 182,
+    "Status": 182
   },
   "parameter_catalog": [
     {
@@ -224,179 +224,6 @@
     }
   ],
   "items": [
-    {
-      "id": "9290600",
-      "house_id": "3379663",
-      "house": "Дом 3",
-      "rooms": "1",
-      "area": "43.1",
-      "floor": "2",
-      "floors": "22",
-      "price": "6163300",
-      "decoration": "Без отделки",
-      "plan_id": "plan-f0bd29313806",
-      "card_version": "6ddbbcb899314e3e",
-      "image": "https://feed-api.indigo-dm.ru/media/projects/novyy-gorizont/previews/9290600.webp",
-      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/novyy-gorizont/thumbnails/9290600.webp",
-      "final_image": "https://feed-api.indigo-dm.ru/media/projects/novyy-gorizont/images/9290600.png",
-      "promotion": null,
-      "source_images": [
-        {
-          "id": "src-b4181d2c294f",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/615889b22f0c8.png",
-          "position": 1
-        },
-        {
-          "id": "src-507ce1e3318f",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/6287767692163.jpg",
-          "position": 2
-        },
-        {
-          "id": "src-789df0983ac5",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287752b5bdc6.jpg",
-          "position": 3
-        },
-        {
-          "id": "src-c171c42b470d",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287756b661fa.jpg",
-          "position": 4
-        },
-        {
-          "id": "src-c0e35a50e7a8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287758230bab.jpg",
-          "position": 5
-        },
-        {
-          "id": "src-f3dab7ff7fd7",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287759bb0c47.jpg",
-          "position": 6
-        },
-        {
-          "id": "src-88f1dd8da582",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc0878060.jpg",
-          "position": 7
-        },
-        {
-          "id": "src-48ba4aab152e",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc2aeaab2.jpg",
-          "position": 8
-        },
-        {
-          "id": "src-d15e86bea438",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/61588ebd09210.jpg",
-          "position": 9
-        }
-      ],
-      "feed_images": [
-        {
-          "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/novyy-gorizont/images/9290600/6ddbbcb899314e3e.png",
-          "kind": "generated"
-        },
-        {
-          "id": "src-b4181d2c294f",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/615889b22f0c8.png",
-          "kind": "source"
-        },
-        {
-          "id": "src-507ce1e3318f",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/6287767692163.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-789df0983ac5",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287752b5bdc6.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-c171c42b470d",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287756b661fa.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-c0e35a50e7a8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287758230bab.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-f3dab7ff7fd7",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287759bb0c47.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-88f1dd8da582",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc0878060.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-48ba4aab152e",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc2aeaab2.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-d15e86bea438",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/61588ebd09210.jpg",
-          "kind": "source"
-        }
-      ],
-      "feed_parameters": {},
-      "source_tags": [
-        "AdStatus",
-        "Address",
-        "BalconyOrLoggiaMulti",
-        "BuiltYear",
-        "Category",
-        "ContactMethod",
-        "ContactPhone",
-        "DealType",
-        "Decoration",
-        "Description",
-        "Floor",
-        "Floors",
-        "HouseType",
-        "Id",
-        "KitchenSpace",
-        "LivingSpace",
-        "ManagerName",
-        "MarketType",
-        "NewDevelopmentId",
-        "OperationType",
-        "Price",
-        "PropertyRights",
-        "RoomType",
-        "Rooms",
-        "Square",
-        "Status"
-      ],
-      "source_values": {
-        "Id": "9290600",
-        "ContactMethod": "По телефону и в сообщениях",
-        "ManagerName": "Отдел продаж",
-        "ContactPhone": "+7 (999) 449-90-80",
-        "Category": "Квартиры",
-        "OperationType": "Продам",
-        "PropertyRights": "Застройщик",
-        "Address": "Ростов-на-Дону, Ростовская область, Тибетская, 1В, 3",
-        "Description": "<p>О жилом комплексе:</p><p>•Закрытая охраняемая территория — безопасно и комфортно для детей</p><p>•Рядом: 3 школы и 4 детских сада</p><p>•Благоустройство в экостиле: зоны отдыха, ландшафтный дизайн</p><p>•Просторные холлы с ресепшеном, колясочными и велопарковками</p><p>•Расширенный подземный паркинг с зарядными станциями для электромобилей и удобная гостевая парковка — места достаточно для всех</p><p>•В доме нет студий — меньше соседей, больше тишины и уюта</p><p>Расположение:</p><p>•Отличная транспортная доступность: рядом остановка, удобный выезд на Нагибина</p><p>•До центра 10 минут на автомобиле</p><p>•В 7 минутах пешком — аквапарк H2O и ТЦ «Горизонт» с кинотеатром, Ашаном и фитнес-центром</p><p>•Рядом роща СКА— отличное место для прогулок и отдыха</p><p>Почему выбирают «Новый Горизонт»:</p><p>Больше пространства за те же деньги, свежий воздух рядом с рощей СКА и развитая инфраструктура.</p><p>Свяжитесь с нами и выберите свою идеальную квартиру!</p>",
-        "Price": "6163300",
-        "Square": "43.1",
-        "Decoration": "Без отделки",
-        "Floor": "2",
-        "Status": "Квартира",
-        "MarketType": "Новостройка",
-        "NewDevelopmentId": "3379663",
-        "Rooms": "1",
-        "BuiltYear": "2024",
-        "KitchenSpace": "10.24",
-        "LivingSpace": "14.51",
-        "Floors": "22",
-        "HouseType": "Монолитно-кирпичный",
-        "DealType": "Прямая продажа",
-        "AdStatus": "Free"
-      },
-      "source_description": "<p>О жилом комплексе:</p><p>•Закрытая охраняемая территория — безопасно и комфортно для детей</p><p>•Рядом: 3 школы и 4 детских сада</p><p>•Благоустройство в экостиле: зоны отдыха, ландшафтный дизайн</p><p>•Просторные холлы с ресепшеном, колясочными и велопарковками</p><p>•Расширенный подземный паркинг с зарядными станциями для электромобилей и удобная гостевая парковка — места достаточно для всех</p><p>•В доме нет студий — меньше соседей, больше тишины и уюта</p><p>Расположение:</p><p>•Отличная транспортная доступность: рядом остановка, удобный выезд на Нагибина</p><p>•До центра 10 минут на автомобиле</p><p>•В 7 минутах пешком — аквапарк H2O и ТЦ «Горизонт» с кинотеатром, Ашаном и фитнес-центром</p><p>•Рядом роща СКА— отличное место для прогулок и отдыха</p><p>Почему выбирают «Новый Горизонт»:</p><p>Больше пространства за те же деньги, свежий воздух рядом с рощей СКА и развитая инфраструктура.</p><p>Свяжитесь с нами и выберите свою идеальную квартиру!</p>",
-      "excluded_from_feed": false
-    },
     {
       "id": "9290769",
       "house_id": "3379663",

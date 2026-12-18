@@ -1,7 +1,7 @@
 {
   "slug": "teatral",
   "project": "ЖК Театрал",
-  "checked_at": "2026-12-17T00:18:45+03:00",
+  "checked_at": "2026-12-18T00:19:33+03:00",
   "source_ads": 20,
   "full_ads": 20,
   "excluded_ads": 0,
@@ -235,10 +235,10 @@
       "area": "60.3",
       "floor": "4",
       "floors": "17",
-      "price": "14472000",
+      "price": "13266000",
       "decoration": "Без отделки",
       "plan_id": "plan-7aae14107c6a",
-      "card_version": "def1dbae68d15fe3",
+      "card_version": "c115b2046f5bba27",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479461.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479461.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479461.png",
@@ -298,7 +298,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479461/def1dbae68d15fe3.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479461/c115b2046f5bba27.png",
           "kind": "generated"
         },
         {
@@ -395,7 +395,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "<p>Закрытие продаж! Последние квартиры в статусной локации Ростова.</p><p><br></p><p>Продается большая 1-комнатная квартира 60,3 кв.м. в новостройке в центре Ростова. Дом сдан.</p><p><br></p><p><br></p><p>Планировка</p><p><br></p><p>– спальня 19 кв.м.</p><p><br></p><p>– кухня-гостиная 19,1 кв.м.</p><p><br></p><p>– продуманные зоны хранения</p><p><br></p><p>– санузел 6 кв.м.</p><p><br></p><p>– панорамные окна</p><p><br></p><p>– 4 этаж</p><p><br></p><p><br></p><p>Локация</p><p><br></p><p>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:</p><p><br></p><p>– Школа - 2 мин.</p><p><br></p><p>– Детский сад - 5 мин.</p><p><br></p><p>– Медицинский центр - 3 мин.</p><p><br></p><p>– Ул. Пушкинская - 3 мин.</p><p><br></p><p>– Парк Революции - 4 мин.</p><p><br></p><p><br></p><p>ЖК \"Театрал\"</p><p><br></p><p>Дом бизнес-класса с выразительной архитектурой в центре Ростова. </p><p><br></p><p>• Премиум локация</p><p><br></p><p>• Собственная котельная</p><p><br></p><p>• 5-6 квартир на этаже</p><p><br></p><p>• Закрытая территория</p><p><br></p><p>• Впечатляющие стильные холлы</p><p><br></p><p>• Подземный паркинг</p><p><br></p><p>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов</p><p><br></p><p>• Кафе, супермаркеты на 1 этаже</p><p><br></p><p><br></p><p>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!</p>",
-        "Price": "14472000",
+        "Price": "13266000",
         "Square": "60.3",
         "Decoration": "Без отделки",
         "Floor": "4",
@@ -420,10 +420,10 @@
       "area": "70",
       "floor": "3",
       "floors": "17",
-      "price": "17010000",
+      "price": "14000000",
       "decoration": "Без отделки",
       "plan_id": "plan-1a8655c613bb",
-      "card_version": "be8272a82bd5cadf",
+      "card_version": "1d8862833be7eb90",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479545.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479545.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479545.png",
@@ -483,7 +483,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479545/be8272a82bd5cadf.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479545/1d8862833be7eb90.png",
           "kind": "generated"
         },
         {
@@ -581,7 +581,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается большая светлая 2-комнатная квартира 70 кв.м. в новостройке в центре Ростова. Дом сдан.<br><br>Планировка<br>– 2 изолированные комнаты<br>– кухня 15,6 кв.м.<br>– 2 санузла<br>– 3 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "17010000",
+        "Price": "14000000",
         "Square": "70",
         "Decoration": "Без отделки",
         "Floor": "3",
@@ -606,10 +606,10 @@
       "area": "70.2",
       "floor": "4",
       "floors": "17",
-      "price": "17058600",
+      "price": "14742000",
       "decoration": "Без отделки",
       "plan_id": "plan-fdab7ad4fcca",
-      "card_version": "2e7be72dfc9a9fbc",
+      "card_version": "714a402f326e5811",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479550.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479550.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479550.png",
@@ -669,7 +669,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479550/2e7be72dfc9a9fbc.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479550/714a402f326e5811.png",
           "kind": "generated"
         },
         {
@@ -767,7 +767,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается большая светлая 2-комнатная квартира 70,2 кв.м. в новостройке в центре Ростова. Дом сдан.<br><br>Планировка<br>– 2 изолированные комнаты<br>– кухня 15,6 кв.м.<br>– 2 санузла<br>– панорамные окна<br>– 4 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "17058600",
+        "Price": "14742000",
         "Square": "70.2",
         "Decoration": "Без отделки",
         "Floor": "4",
@@ -792,10 +792,10 @@
       "area": "70.2",
       "floor": "6",
       "floors": "17",
-      "price": "17199000",
+      "price": "14742000",
       "decoration": "Без отделки",
       "plan_id": "plan-fdab7ad4fcca",
-      "card_version": "fc7aff857ed9d5b8",
+      "card_version": "dc54173d705b1025",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479560.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479560.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479560.png",
@@ -855,7 +855,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479560/fc7aff857ed9d5b8.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479560/dc54173d705b1025.png",
           "kind": "generated"
         },
         {
@@ -953,7 +953,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается большая светлая 2-комнатная квартира 70,2 кв.м. в новостройке в центре Ростова. Дом сдан.<br><br>Планировка<br>– 2 изолированные комнаты<br>– кухня 15,6 кв.м.<br>– 2 санузла<br>– панорамные окна<br>– 6 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "17199000",
+        "Price": "14742000",
         "Square": "70.2",
         "Decoration": "Без отделки",
         "Floor": "6",
@@ -978,10 +978,10 @@
       "area": "70.7",
       "floor": "2",
       "floors": "17",
-      "price": "17180100",
+      "price": "14140000",
       "decoration": "Без отделки",
       "plan_id": "plan-77e0f0e577fb",
-      "card_version": "631467ebf3ef52f1",
+      "card_version": "8f9d2a48afa9f82f",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479540.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479540.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479540.png",
@@ -1041,7 +1041,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479540/631467ebf3ef52f1.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479540/8f9d2a48afa9f82f.png",
           "kind": "generated"
         },
         {
@@ -1139,7 +1139,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается большая светлая 2-комнатная квартира 70,7 кв.м. в новостройке в центре Ростова. Дом сдан.<br><br>Планировка<br>– 2 изолированные комнаты<br>– кухня 15,3 кв.м.<br>– 2 санузла<br>– 2 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "17180100",
+        "Price": "14140000",
         "Square": "70.7",
         "Decoration": "Без отделки",
         "Floor": "2",
@@ -1164,10 +1164,10 @@
       "area": "88.4",
       "floor": "3",
       "floors": "17",
-      "price": "21923200",
+      "price": "17680000",
       "decoration": "Без отделки",
       "plan_id": "plan-0802fc878438",
-      "card_version": "4cb7f3b2a37a3261",
+      "card_version": "86ae8a1d16a1873c",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479454.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479454.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479454.png",
@@ -1227,7 +1227,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479454/4cb7f3b2a37a3261.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479454/86ae8a1d16a1873c.png",
           "kind": "generated"
         },
         {
@@ -1325,7 +1325,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 3-комнатная квартира 88,4 кв.м. в новостройке у парка Революции. Дом сдан.<br><br>Планировка<br>– свободная планировка – создайте свое индивидуальное пространство<br>– юго-восточная сторона<br>– 3 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "21923200",
+        "Price": "17680000",
         "Square": "88.4",
         "Decoration": "Без отделки",
         "Floor": "3",
@@ -1350,10 +1350,10 @@
       "area": "89.2",
       "floor": "2",
       "floors": "17",
-      "price": "20516000",
+      "price": "17840000",
       "decoration": "Без отделки",
       "plan_id": "plan-4a207bb71294",
-      "card_version": "3cea2ad580d22be2",
+      "card_version": "53dcdc2b08cd1d92",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479448.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479448.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479448.png",
@@ -1413,7 +1413,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479448/3cea2ad580d22be2.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479448/53dcdc2b08cd1d92.png",
           "kind": "generated"
         },
         {
@@ -1510,7 +1510,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 3-комнатная квартира 89,2 кв.м. в новостройке у парка Революции. Дом сдан.<br><br>Планировка<br>– свободная планировка – создайте свое индивидуальное пространство<br>– увеличенное остекление<br>– юго-восточная сторона<br>– 2 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br><br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br><br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Подземный паркинг<br>• Впечатляющие стильные холлы<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "20516000",
+        "Price": "17840000",
         "Square": "89.2",
         "Decoration": "Без отделки",
         "Floor": "2",
@@ -1535,10 +1535,10 @@
       "area": "89.4",
       "floor": "10",
       "floors": "17",
-      "price": "24138000",
+      "price": "18774000",
       "decoration": "Без отделки",
       "plan_id": "plan-ed875b5467e4",
-      "card_version": "6a165601e9a27488",
+      "card_version": "9fd336466e1add54",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479496.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479496.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479496.png",
@@ -1598,7 +1598,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479496/6a165601e9a27488.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479496/9fd336466e1add54.png",
           "kind": "generated"
         },
         {
@@ -1696,7 +1696,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 3-комнатная квартира 89,4 кв.м. в новостройке у парка Революции. Дом сдан.<br><br>Планировка<br>– свободная планировка – создайте свое индивидуальное пространство<br>– панорамные окна<br>– юго-восточная сторона<br>– 10 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "24138000",
+        "Price": "18774000",
         "Square": "89.4",
         "Decoration": "Без отделки",
         "Floor": "10",
@@ -1721,10 +1721,10 @@
       "area": "89.6",
       "floor": "4",
       "floors": "17",
-      "price": "22220800",
+      "price": "17920000",
       "decoration": "Без отделки",
       "plan_id": "plan-cfe44fa590d5",
-      "card_version": "f3a15f3b159b4d39",
+      "card_version": "5d96d4c59bd993ee",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479460.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479460.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479460.png",
@@ -1784,7 +1784,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479460/f3a15f3b159b4d39.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479460/5d96d4c59bd993ee.png",
           "kind": "generated"
         },
         {
@@ -1882,7 +1882,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 3-комнатная квартира 89,6 кв.м. в новостройке у парка Революции. Дом сдан.<br><br>Планировка<br>– свободная планировка – создайте свое индивидуальное пространство<br>– панорамные окна<br>– юго-восточная сторона<br>– 4 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "22220800",
+        "Price": "17920000",
         "Square": "89.6",
         "Decoration": "Без отделки",
         "Floor": "4",
@@ -1907,10 +1907,10 @@
       "area": "89.6",
       "floor": "7",
       "floors": "17",
-      "price": "23744000",
+      "price": "18816000",
       "decoration": "Без отделки",
       "plan_id": "plan-cfe44fa590d5",
-      "card_version": "afd75421d033b0fb",
+      "card_version": "451a1bec7bc513f0",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479478.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479478.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479478.png",
@@ -1970,7 +1970,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479478/afd75421d033b0fb.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479478/451a1bec7bc513f0.png",
           "kind": "generated"
         },
         {
@@ -2067,7 +2067,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Продается просторная 3-комнатная квартира 89,6 кв.м. в новостройке у парка Революции. Дом сдан. Осталось всего 30 квартир!<br><br><br>Планировка<br>– 3 изолированные комнаты<br>– кухня 13,7 кв.м.<br>– 2 санузла<br>– увеличенное остекление<br>– прихожая с большим гардеробом 3 кв.м.<br>– юго-восточная сторона<br>– 7 этаж<br><br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "23744000",
+        "Price": "18816000",
         "Square": "89.6",
         "Decoration": "Без отделки",
         "Floor": "7",
@@ -2092,10 +2092,10 @@
       "area": "106",
       "floor": "3",
       "floors": "17",
-      "price": "23320000",
+      "price": "21200000",
       "decoration": "Без отделки",
       "plan_id": "plan-351c669efcb9",
-      "card_version": "7e62f1737eb41125",
+      "card_version": "7c13fe21f3aea5d3",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479549.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479549.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479549.png",
@@ -2155,7 +2155,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479549/7e62f1737eb41125.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479549/7c13fe21f3aea5d3.png",
           "kind": "generated"
         },
         {
@@ -2253,7 +2253,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная светлая 3-комнатная квартира 106 кв.м. в новостройке у парка Революции. Дом сдан.<br><br>Планировка<br>– 3 изолированные комнаты<br>– мастер-спальня (со своим с/у)<br>– 2 санузла<br>– 3 лоджии по 5 кв.м.<br>– 3 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "23320000",
+        "Price": "21200000",
         "Square": "106",
         "Decoration": "Без отделки",
         "Floor": "3",
@@ -2461,10 +2461,10 @@
       "area": "130.2",
       "floor": "8",
       "floors": "17",
-      "price": "28644000",
+      "price": "26040000",
       "decoration": "Без отделки",
       "plan_id": "plan-f17472d331ac",
-      "card_version": "cc906fea9f1dd25f",
+      "card_version": "416f8e268ab790c2",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479480.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479480.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479480.png",
@@ -2524,7 +2524,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479480/cc906fea9f1dd25f.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479480/416f8e268ab790c2.png",
           "kind": "generated"
         },
         {
@@ -2622,7 +2622,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 4-комнатная квартира 130,2 кв.м. в новом ЖК у парка Революции. Дом сдан.<br><br>Планировка<br>– 4 изолированные светлые комнаты<br>– большая кухня-гостиная 26,3 кв.м.<br>– 3 санузла<br>– панорамные окна<br>– 2 лоджии по 6,3 кв.м.<br>– 8 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "28644000",
+        "Price": "26040000",
         "Square": "130.2",
         "Decoration": "Без отделки",
         "Floor": "8",
@@ -2647,10 +2647,10 @@
       "area": "130.3",
       "floor": "5",
       "floors": "17",
-      "price": "28666000",
+      "price": "26060000",
       "decoration": "Без отделки",
       "plan_id": "plan-074b209776f7",
-      "card_version": "cca6e9aef51391a2",
+      "card_version": "70ffb6f93af39cd1",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479462.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479462.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479462.png",
@@ -2710,7 +2710,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479462/cca6e9aef51391a2.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479462/70ffb6f93af39cd1.png",
           "kind": "generated"
         },
         {
@@ -2808,7 +2808,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 4-комнатная квартира 130,3 кв.м. в новом ЖК у парка Революции. Дом сдан.<br><br>Планировка<br>– 4 изолированные светлые комнаты<br>– большая кухня-гостиная 26,3 кв.м.<br>– 3 санузла<br>– панорамные окна<br>– 2 лоджии по 6,3 кв.м.<br>– 5 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "28666000",
+        "Price": "26060000",
         "Square": "130.3",
         "Decoration": "Без отделки",
         "Floor": "5",
@@ -2833,10 +2833,10 @@
       "area": "130.3",
       "floor": "10",
       "floors": "17",
-      "price": "29317500",
+      "price": "27363000",
       "decoration": "Без отделки",
       "plan_id": "plan-074b209776f7",
-      "card_version": "4aeaff9e5083ed03",
+      "card_version": "f9a008a46be121b4",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479492.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479492.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479492.png",
@@ -2896,7 +2896,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479492/4aeaff9e5083ed03.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479492/f9a008a46be121b4.png",
           "kind": "generated"
         },
         {
@@ -2994,7 +2994,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 4-комнатная квартира 130,3 кв.м. в новом ЖК у парка Революции. Дом сдан.<br><br>Планировка<br>– 4 изолированные светлые комнаты<br>– большая кухня-гостиная 26,3 кв.м.<br>– 3 санузла<br>– панорамные окна<br>– 2 лоджии по 6,3 кв.м.<br>– 10 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "29317500",
+        "Price": "27363000",
         "Square": "130.3",
         "Decoration": "Без отделки",
         "Floor": "10",
@@ -3019,10 +3019,10 @@
       "area": "130.5",
       "floor": "6",
       "floors": "17",
-      "price": "28710000",
+      "price": "26100000",
       "decoration": "Без отделки",
       "plan_id": "plan-3bff3bd90114",
-      "card_version": "d988de41015fca45",
+      "card_version": "8b4864fe65f08a4d",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479468.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479468.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479468.png",
@@ -3082,7 +3082,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479468/d988de41015fca45.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479468/8b4864fe65f08a4d.png",
           "kind": "generated"
         },
         {
@@ -3180,7 +3180,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 4-комнатная квартира 130,5 кв.м. в новом ЖК у парка Революции. Дом сдан. <br><br>Планировка<br>– 4 изолированные светлые комнаты<br>– большая кухня-гостиная 26,3 кв.м.<br>– 3 санузла<br>– панорамные окна<br>– 2 лоджии по 6,3 кв.м.<br>– 6 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "28710000",
+        "Price": "26100000",
         "Square": "130.5",
         "Decoration": "Без отделки",
         "Floor": "6",
@@ -3205,10 +3205,10 @@
       "area": "130.5",
       "floor": "7",
       "floors": "17",
-      "price": "28710000",
+      "price": "26100000",
       "decoration": "Без отделки",
       "plan_id": "plan-3bff3bd90114",
-      "card_version": "b6558693f8f4f1d3",
+      "card_version": "99ab4f01b0067cd7",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479474.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479474.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479474.png",
@@ -3268,7 +3268,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479474/b6558693f8f4f1d3.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479474/99ab4f01b0067cd7.png",
           "kind": "generated"
         },
         {
@@ -3366,7 +3366,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 4-комнатная квартира 130,5 кв.м. в новом ЖК у парка Революции. Дом сдан.<br><br>Планировка<br>– 4 изолированные светлые комнаты<br>– большая кухня-гостиная 26,3 кв.м.<br>– 3 санузла<br>– увеличенное остекление<br>– 2 лоджии по 6,3 кв.м.<br>– 7 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "28710000",
+        "Price": "26100000",
         "Square": "130.5",
         "Decoration": "Без отделки",
         "Floor": "7",
@@ -3391,10 +3391,10 @@
       "area": "130.6",
       "floor": "12",
       "floors": "17",
-      "price": "29385000",
+      "price": "27426000",
       "decoration": "Без отделки",
       "plan_id": "plan-f8fbc0c790ae",
-      "card_version": "0350c924608a0bef",
+      "card_version": "ea77f962b384ce5a",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479504.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479504.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479504.png",
@@ -3454,7 +3454,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479504/0350c924608a0bef.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479504/ea77f962b384ce5a.png",
           "kind": "generated"
         },
         {
@@ -3552,7 +3552,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 4-комнатная квартира 130,6 кв.м. в новом ЖК у парка Революции. Дом сдан. <br><br>Планировка<br>– 4 изолированные светлые комнаты<br>– большая кухня-гостиная 26,3 кв.м.<br>– 3 санузла<br>– панорамные окна<br>– 2 лоджии по 6,3 кв.м.<br>– 12 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "29385000",
+        "Price": "27426000",
         "Square": "130.6",
         "Decoration": "Без отделки",
         "Floor": "12",
@@ -3577,10 +3577,10 @@
       "area": "130.6",
       "floor": "13",
       "floors": "17",
-      "price": "29385000",
+      "price": "27426000",
       "decoration": "Без отделки",
       "plan_id": "plan-f8fbc0c790ae",
-      "card_version": "3ae4fc9f38f7abae",
+      "card_version": "ffe7beab2326038f",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479510.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479510.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479510.png",
@@ -3640,7 +3640,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479510/3ae4fc9f38f7abae.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479510/ffe7beab2326038f.png",
           "kind": "generated"
         },
         {
@@ -3738,7 +3738,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 4-комнатная квартира 130,6 кв.м. в новом ЖК у парка Революции. Дом сдан. <br><br>Планировка<br>– 4 изолированные светлые комнаты<br>– большая кухня-гостиная 26,3 кв.м.<br>– 3 санузла<br>– панорамные окна<br>– 2 лоджии по 6,3 кв.м.<br>– 13 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "29385000",
+        "Price": "27426000",
         "Square": "130.6",
         "Decoration": "Без отделки",
         "Floor": "13",
@@ -3763,10 +3763,10 @@
       "area": "131.6",
       "floor": "3",
       "floors": "17",
-      "price": "28952000",
+      "price": "25004000",
       "decoration": "Без отделки",
       "plan_id": "plan-98fb4304458d",
-      "card_version": "53bc4c5c63180414",
+      "card_version": "fa5bef5a30f14eb2",
       "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479450.webp",
       "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479450.webp",
       "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479450.png",
@@ -3826,7 +3826,7 @@
       "feed_images": [
         {
           "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479450/53bc4c5c63180414.png",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479450/fa5bef5a30f14eb2.png",
           "kind": "generated"
         },
         {
@@ -3924,7 +3924,7 @@
         "Latitude": "47.232951",
         "Longitude": "39.742723",
         "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 4-комнатная квартира 131,6 кв.м. в новом ЖК у парка Революции. Дом сдан. <br><br>Планировка<br>– 4 изолированные светлые комнаты<br>– большая кухня-гостиная 26,3 кв.м.<br>– 3 санузла<br>– 2 лоджии по 6,3 кв.м.<br>– 3 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "28952000",
+        "Price": "25004000",
         "Square": "131.6",
         "Decoration": "Без отделки",
         "Floor": "3",

@@ -1,11 +1,11 @@
 {
   "slug": "novyy-gorizont",
   "project": "ЖК Новый Горизонт",
-  "checked_at": "2026-12-17T00:19:26+03:00",
-  "source_ads": 183,
-  "full_ads": 183,
+  "checked_at": "2026-12-18T00:19:26+03:00",
+  "source_ads": 182,
+  "full_ads": 182,
   "excluded_ads": 0,
-  "unique_plans": 9,
+  "unique_plans": 8,
   "active_promotions": 0,
   "publish_ready": false,
   "mode": "full-demo"
