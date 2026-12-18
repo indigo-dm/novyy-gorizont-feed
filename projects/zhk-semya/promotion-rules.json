@@ -8,5 +8,11 @@
   "parameter_settings": {
     "lot_values": {},
     "bulk_rules": []
+  },
+  "card_settings": {
+    "show_key_render": true,
+    "show_house_badge": false,
+    "show_logo_panel": false,
+    "show_decoration": true
   }
 }
