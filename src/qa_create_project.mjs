@@ -32,8 +32,14 @@ const git = {'projects.json':JSON.stringify({projects:[old]}),
   'projects/test/config.json':'{"project":"Тест","brand":{}}',
   'projects/test/promotion-rules.json':'{"version":2,"rules":[]}'};
 let pending;
+let sourceReply=()=>new Response('<Ads><Ad><Id>1</Id></Ad></Ads>');
 globalThis.fetch = async (url,options={})=>{
   const u=new URL(url);
+  if (u.host==='feed.example') {
+    assert.equal(options.redirect,'manual');
+    assert.equal(new Headers(options.headers).has('Authorization'),false);
+    return sourceReply(u);
+  }
   assert.equal(u.host,'api.github.com');
   const path=u.pathname.replace('/repos/local/repo','');
   calls.push(path);
@@ -93,6 +99,32 @@ if(!process.argv[2]){
   assert.equal((await request('/data/projects/zhk-semya/avito.xml')).status,200);
   assert.equal((await request('/source-feed',{project:'zhk-semya',url:'https://feed.example/private'})).status,200);
   assert(!JSON.stringify(git).includes('feed.example'));
+  const key='private/source-feeds/zhk-semya.json';
+  const before=db.get(key);
+  assert.ok(before);
+  const save=()=>request('/source-feed',{project:'zhk-semya',url:'https://feed.example/avito.xml?token=hidden'});
+  for(const [xml,expected] of [
+    ['<?xml version="1.0"?><!-- <Ads/> --><feed><feed_version>2</feed_version><object/></feed>',/Циан/],
+    ['<realty-feed xmlns="urn:realty"><offer/></realty-feed>',/Яндекс/],
+    ['<complexes><complex/></complexes>',/Домклик/],
+    ['<Ads/>',/нет объявлений/],['<Ads><Ad></Ads>',/некорректный/],
+    ['<Ads><Foo><Ad/></Foo></Ads>',/определить/],['<!DOCTYPE html><html>',/веб-страниц/],
+    ['<rss/>',/определить/],['<yml_catalog/>',/YML/],
+    [()=>new Response('',{status:403}),/403/],
+    [()=>Response.redirect('http://feed.example/test'),/HTTPS/],
+    [()=>{throw Error('hidden')},/загрузить/]
+  ]){
+    sourceReply=typeof xml==='function'?xml:()=>new Response(xml);
+    const response=await save();
+    assert.equal(response.status,422);
+    const {error}=await response.json();
+    assert.match(error,expected);
+    assert(!error.includes('hidden'));
+    assert.equal(db.get(key),before);
+  }
+  sourceReply=()=>new Response('<!--ok--><Ads target="Avito.ru"><Ad><Description>'+'я'.repeat(9000)+'</Description></Ad></Ads>');
+  assert.equal((await save()).status,200);
+  assert.notEqual(db.get(key),before);
   assert(!calls.some(path=>path.includes('issues')));
   console.log('Creation, isolation, credentials, retry, setup and source OK');
 }else{
@@ -147,6 +179,12 @@ if(!process.argv[2]){
       await page.reload();
       await page.locator('#source-feed-url').waitFor();
       assert.equal(await page.inputValue('#project-select'),'zhk-semya');
+      sourceReply=()=>new Response('<feed><feed_version>2</feed_version><object/></feed>');
+      await page.fill('#source-feed-url','https://feed.example/avito.xml');
+      await page.click('#save-source-feed');
+      await page.locator('#source-feed-detail').filter({hasText:'Циан'}).waitFor();
+      assert.equal(await page.inputValue('#source-feed-url'),'https://feed.example/avito.xml');
+      assert(!db.has('private/source-feeds/zhk-semya.json'));
       assert.equal(submissions,2);
       assert.equal(commits,1);
       assert.equal(page.context().pages().length,1);

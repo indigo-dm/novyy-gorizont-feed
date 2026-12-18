@@ -1,3 +1,4 @@
+import {inspectSource} from './source-format.js';
 import {createProject, withStudioProjects} from './create-project.js';
 import {domclick} from './domclick-feed.js';
 import {cian} from './cian-feed.js';
@@ -914,6 +915,8 @@ async function saveSourceFeed(request, env, origin) {
   if (parsed.protocol !== 'https:' || !parsed.hostname || parsed.username || parsed.password) {
     return json({ error: 'Допускается только HTTPS-ссылка без логина и пароля в адресе.' }, 400, origin, env);
   }
+  const issue = await inspectSource(parsed, project);
+  if (issue) return json(issue, 422, origin, env);
   const updatedAt = new Date().toISOString();
   await env.FEED_STORAGE.put(sourceFeedKey(project), JSON.stringify({
     version: 1,

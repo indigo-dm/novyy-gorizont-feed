@@ -138,6 +138,7 @@ let refreshDispatchInputs = null;
 let scheduledRefreshDispatchInputs = null;
 let refreshRequestId = '';
 globalThis.fetch = async (url, options = {}) => {
+  if (String(url).startsWith('https://profitbase.example/')) return new Response('<Ads><Ad><Id>1</Id></Ad></Ads>');
   const value = String(url);
   if (value.endsWith('/issues') && options.method === 'POST') {
     const payload = JSON.parse(options.body);
