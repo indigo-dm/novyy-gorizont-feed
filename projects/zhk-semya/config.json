@@ -2,6 +2,14 @@
   "project": "ЖК Семья",
   "source_feed_key": "zhk-semya",
   "public_image_base_url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/images",
+  "avito_sections": {
+    "development_id": "9543007",
+    "host": "developer.granidevelopment.ru",
+    "plans": {
+      "01a07826-edc5-7db1-9bf7-7594f70ea116": {"section": "1", "housing_id": "15152371"},
+      "01a07824-fbd9-7362-a5d1-88e8f17ccb2e": {"section": "2", "housing_id": "15152417"}
+    }
+  },
   "brand": {
     "green": "#054B7D",
     "background_color": "#222A30",

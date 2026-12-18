@@ -81,7 +81,7 @@ class ReportParser(HTMLParser):
                 self.rows.append({
                     "ad_id": self.row_ad_id,
                     "severity": severity,
-                    "message": text[:4000],
+                    "message": text,
                 })
 
     def handle_data(self, data: str) -> None:
@@ -95,6 +95,17 @@ class ReportParser(HTMLParser):
 
 def clean_text(value: str) -> str:
     return re.sub(r"\s+", " ", unescape(value)).strip()
+
+
+def housing_choices(text: str) -> tuple[str, dict[str, str]]:
+    """Avito returns an escaped HTML list inside the per-ad explanation."""
+    parent = re.search(r"Id новостройки:\s*(\d+)", text, re.I)
+    if not parent or "Не указан ID корпуса" not in text:
+        return "", {}
+    choices = {}
+    for name, code in re.findall(r"<li>\s*([^<>]+?)\s*[—–-]\s*(\d+)\s*</li>", clean_text(text), re.I):
+        choices[code] = name.strip()
+    return parent[1], choices
 
 
 def concise_issue_messages(value: str) -> list[str]:
@@ -115,6 +126,12 @@ def concise_issue_messages(value: str) -> list[str]:
     address_missing = address_error and "Введите значение параметра" in text
     address_format = address_error and "Неверный формат" in text
 
+    parent, choices = housing_choices(text)
+    if parent:
+        add(f"Для ЖК {parent} укажите ID корпуса в NewDevelopmentId." +
+            ("" if choices else " Список корпусов смотрите в отчёте Авито."))
+        for issue in re.findall(r"Неправильно заполнен обязательный параметр — [^.]+\.", text):
+            add(issue)
     if missing_development:
         add("Не заполнен NewDevelopmentId (ID новостройки).")
     if address_missing and address_format:
@@ -153,7 +170,11 @@ def parse_report(source: str) -> dict[str, object]:
     accepted_match = re.search(r"Файл принят\s*(\d{1,2}\.\d{1,2}\.\d{4}\s+\d{1,2}:\d{2}:\d{2})", text, flags=re.IGNORECASE)
     errors = sum(1 for row in parser.rows if row["severity"] == "error")
     warnings = len(parser.rows) - errors
+    housing_options: dict[str, dict[str, str]] = {}
     for row in parser.rows:
+        parent, choices = housing_choices(str(row["message"]))
+        if choices:
+            housing_options.setdefault(parent, {}).update(choices)
         messages = concise_issue_messages(str(row["message"]))
         row["messages"] = messages
         row["message"] = " ".join(messages)
@@ -166,6 +187,7 @@ def parse_report(source: str) -> dict[str, object]:
         "errors": errors,
         "warnings": warnings,
         "issues": parser.rows[:1000],
+        "housing_options": housing_options,
     }
 
 

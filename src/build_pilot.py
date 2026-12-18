@@ -11,7 +11,7 @@ from datetime import datetime, timedelta, timezone
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.parse import urlparse, urlunparse
+from urllib.parse import unquote, urlparse, urlunparse
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 
@@ -376,8 +376,29 @@ def output_images(
     return images
 
 
+def avito_section(urls: list[str], house_id: str, config: dict) -> dict:
+    """Match original floor plans before image rules. Never infer from flat numbers."""
+    mapping = config.get("avito_sections")
+    if not mapping or house_id not in ("", mapping["development_id"]):
+        return {}
+    matches = {}
+    for url in urls:
+        parsed = urlparse(url)
+        path = unquote(parsed.path)
+        if parsed.hostname != mapping["host"] or "/section_floor/" not in path:
+            continue
+        plan = re.fullmatch(r"/media/section_floor/([^/_]+)_\d+/([^/]+)", path)
+        entry = mapping["plans"].get(plan[1]) if plan else None
+        if not entry or set(re.findall(r"_(\d+)_сек(?:ция)?(?=[_.]|$)", plan[2], re.I)) != {entry["section"]}:
+            return {}
+        matches[plan[1]] = entry
+    return next(iter(matches.values())) if len(matches) == 1 else {}
+
+
 def output_parameters(item: dict[str, object], parameter_config: dict[str, object]) -> dict[str, object]:
     values: dict[str, object] = {}
+    if item.get("avito_section"):
+        values["NewDevelopmentId"] = item["avito_section"]["housing_id"]
     for rule in parameter_config.get("bulk_rules", []):
         if rule.get("enabled") and rule_matches(item, rule):
             values.update(rule.get("values", {}))
@@ -492,6 +513,7 @@ def main() -> None:
             "plan_file": plan_file,
             "output_file": f"images/{ad_id}.png",
             "source_images": urls,
+            "avito_section": avito_section(urls, house_id, config),
             "source_tags": sorted(child.tag for child in ad if child.tag != "Images"),
             "source_values": values,
             "source_description": values.get("Description", values.get("description", "")),

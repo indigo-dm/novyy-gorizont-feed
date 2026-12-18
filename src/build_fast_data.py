@@ -80,6 +80,7 @@ for item in manifest["items"]:
         "source_images": item.get("source_image_items", []),
         "feed_images": item.get("feed_images", []),
         "feed_parameters": item.get("feed_parameters", {}),
+        "avito_section": item.get("avito_section", {}),
         "source_tags": item.get("source_tags", []),
         "source_values": item.get("source_values", {}),
         "source_description": item.get("source_description", ""),

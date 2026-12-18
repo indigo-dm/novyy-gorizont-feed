@@ -4,7 +4,7 @@ from unittest.mock import patch
 from urllib.error import URLError
 from xml.etree import ElementTree as ET
 
-from build_pilot import output_parameters, write_feed
+from build_pilot import avito_section, output_parameters, write_feed
 from validate_avito import parse_report, request
 
 
@@ -100,6 +100,29 @@ def main() -> None:
     assert (status, content_type, body) == (200, "application/json", b"{}")
     assert mocked_urlopen.call_count == 2
     mocked_sleep.assert_called_once_with(1)
+
+    housing = parse_report("""
+    <table><tr class="error"><td><a name="ad_12"></a>Id новостройки: 9543007
+    Не указан ID корпуса новостройки.<br>
+    &lt;li&gt;Секция 1&amp;nbsp;&amp;mdash;&amp;nbsp;15152371&lt;/li&gt;
+    &lt;li&gt;Секция 2 — 15152417&lt;/li&gt;</td></tr></table>""")
+    assert housing["housing_options"] == {"9543007": {"15152371": "Секция 1", "15152417": "Секция 2"}}
+    assert "9543007" in housing["issues"][0]["message"]
+    mapping = {"avito_sections": {"host": "example.org", "development_id": "10", "plans": {
+        "one": {"section": "1", "housing_id": "11"}, "two": {"section": "2", "housing_id": "12"}}}}
+    one = "https://example.org/media/section_floor/one_1/abc_1_секция_1.jpg"
+    two = "https://example.org/media/section_floor/two_12/abc_2_сек.jpg"
+    assert avito_section([one], "10", mapping)["housing_id"] == "11"
+    assert not avito_section([one], "11", mapping)
+    assert not avito_section([one], "", {})
+    for urls in ([], [one, two], [one.replace("one_", "two_")], [one.replace("one_", "other_")]):
+        assert not avito_section(urls, "", mapping)
+    lot = {"id": "42", "area": "50", "avito_section": avito_section([two], "", mapping)}
+    assert output_parameters(lot, {})["NewDevelopmentId"] == "12"
+    settings = {"bulk_rules": [{"enabled": True, "values": {"NewDevelopmentId": "13"}}]}
+    assert output_parameters(lot, settings)["NewDevelopmentId"] == "13"
+    settings["lot_values"] = {"42": {"NewDevelopmentId": "14"}}
+    assert output_parameters(lot, settings)["NewDevelopmentId"] == "14"
 
     outgoing = output_parameters(
         {"id": "1", "house_id": "", "source_values": {}},
