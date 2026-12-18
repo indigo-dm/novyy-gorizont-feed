@@ -74,6 +74,15 @@ def main() -> None:
     assert warnings["issues"][0]["ad_id"] == "408036106"
     assert "Не заполнено поле" in warnings["issues"][0]["message"]
 
+    # Real reports contain unclosed checkbox inputs as well as XHTML-style breaks.
+    controls = '<label><input type="checkbox">Подробнее...</label><br/><br>'
+    detailed = parse_report(DUPLICATE_ERRORS.replace("</td></tr>", controls * 3 + "</td></tr>"))
+    assert detailed["errors"] == 1
+    assert detailed["issues"][0]["ad_id"] == "408036106"
+    assert detailed["issues"][0]["messages"] == parse_report(DUPLICATE_ERRORS)["issues"][0]["messages"]
+    mixed = parse_report(WARNINGS.replace("</td></tr>", controls + "</td></tr>"))
+    assert mixed["warnings"] == 1 and mixed["errors"] == 0
+
     duplicate_errors = parse_report(DUPLICATE_ERRORS)
     assert duplicate_errors["errors"] == 1
     assert duplicate_errors["warnings"] == 0

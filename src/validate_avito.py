@@ -17,6 +17,11 @@ SUBMIT_URL = "https://autoload.avito.ru/api/v2/public/xml_checker/upload/"
 RESULT_URL = "https://autoload.avito.ru/api/v2/public/xml_checker/result/{validation_id}/"
 
 
+# HTML void elements, including the checkboxes in Avito’s «Подробнее» labels,
+# have no closing tag and must not increase the nesting depth.
+VOID_TAGS = frozenset("area base br col embed hr img input link meta param source track wbr".split())
+
+
 class ReportParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
@@ -34,6 +39,10 @@ class ReportParser(HTMLParser):
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         attributes = {key: value or "" for key, value in attrs}
         classes = {part for part in attributes.get("class", "").split() if part}
+        if tag in VOID_TAGS:
+            if self.row_depth:
+                self.row_html_classes.update(classes)
+            return
         if not self.status_locked and not self.status_depth and any(part.startswith("status_") for part in classes):
             self.status_depth += 1
             self.status_classes.update(classes)
@@ -53,6 +62,8 @@ class ReportParser(HTMLParser):
                 self.row_ad_id = match.group(1)
 
     def handle_endtag(self, tag: str) -> None:
+        if tag in VOID_TAGS:
+            return
         if self.status_depth:
             self.status_depth -= 1
             if self.status_depth == 0:
