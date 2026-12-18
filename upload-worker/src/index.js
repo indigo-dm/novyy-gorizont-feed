@@ -1,3 +1,4 @@
+import {createProject, withStudioProjects} from './create-project.js';
 import {domclick} from './domclick-feed.js';
 import {cian} from './cian-feed.js';
 import {realtyApi, publicRealty, cleanupRealty} from './yandex-realty.js';
@@ -1083,6 +1084,7 @@ function collectReferencedUploads(settings, referenced) {
 
 async function cleanupServiceRecords(env) {
   if (!r2Available(env)) return { markerScanned: 0, markerDeleted: 0, validationScanned: 0, validationDeleted: 0 };
+  env = await withStudioProjects(env);
   const retentionDays = Math.max(1, Number(env.OPERATION_RETENTION_DAYS || env.ORPHAN_RETENTION_DAYS || 7));
   const cutoff = Date.now() - retentionDays * 86400000;
   let markerScanned = 0;
@@ -1455,6 +1457,8 @@ function publicDataTarget(path, env) {
 }
 
 async function publicData(request, env, path) {
+  const requested = path.split('/')[3];
+  if (requested && !validProject(requested, env)) env = await withStudioProjects(env);
   const xml = path.match(/^\/data\/projects\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(domclick|cian|yandex-realty)\.xml$/);
   if (xml) return (xml[2]==='domclick'?domclick.publicFeed:xml[2]==='cian'?cian.publicFeed:publicRealty)(request,env,{r2Available,objectResponse},xml[1]);
   const yandex = path.match(/^\/data\/projects\/([a-z0-9]+(?:-[a-z0-9]+)*)\/yandex\.csv$/);
@@ -1579,6 +1583,10 @@ export default {
     }
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: corsHeaders(origin, env.ALLOWED_ORIGIN) });
     try {
+      if (request.method === 'POST' && path === '/project/create') {
+        return await createProject(request, env, origin, {authorize, json, github, githubRaw});
+      }
+      if (request.headers.has('Authorization')) env = await withStudioProjects(env);
       if (path === '/domclick-feed' && ['GET','POST'].includes(request.method)) {
         return await domclick.api(request,env,origin,{authorize,json,r2Available,publicBase});
       }
