@@ -81,6 +81,7 @@ for item in manifest["items"]:
         "feed_images": item.get("feed_images", []),
         "feed_parameters": item.get("feed_parameters", {}),
         "avito_section": item.get("avito_section", {}),
+        "housing_group": item.get("housing_group", {}),
         "source_tags": item.get("source_tags", []),
         "source_values": item.get("source_values", {}),
         "source_description": item.get("source_description", ""),

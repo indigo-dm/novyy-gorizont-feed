@@ -402,7 +402,21 @@ def parameter_settings(value: object, allowed_houses: set[str]) -> dict[str, obj
         if not re.fullmatch(r"[A-Za-z0-9_-]+", str(rule["id"])):
             raise ValueError(f"Parameter rule {index} has an invalid id")
         rules.append(rule)
-    return {"lot_values": lots, "bulk_rules": rules}
+    result = {"lot_values": lots, "bulk_rules": rules}
+    mappings = source.get("housing_map", {})
+    if not isinstance(mappings, dict):
+        raise ValueError("Invalid Avito housing map")
+    confirmed = {}
+    for key, entry in mappings.items():
+        if not re.fullmatch(r"[a-f0-9]{64}", str(key)) or not isinstance(entry, dict):
+            raise ValueError("Invalid Avito housing group")
+        ids = {field: str(entry.get(field, "")) for field in ("development_id", "housing_id")}
+        if any(not re.fullmatch(r"[1-9][0-9]{0,17}", code) for code in ids.values()):
+            raise ValueError("Invalid Avito development or housing id")
+        confirmed[key] = ids
+    if confirmed:
+        result["housing_map"] = confirmed
+    return result
 
 
 def pending_upload_deletions(value: object, project_slug: str) -> list[dict[str, str]]:

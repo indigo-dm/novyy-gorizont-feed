@@ -376,6 +376,52 @@ def output_images(
     return images
 
 
+def housing_group(values: dict[str, str], urls: list[str]) -> dict:
+    """Identify a repeatable source group, never by flat number, area or floor."""
+    def norm(value):
+        return " ".join(value.casefold().replace("ё", "е").split())
+
+    markers = {}
+    for kind, tags in {
+        "section": ("Section", "SectionNumber", "SectionName"),
+        "entrance": ("Entrance", "EntranceNumber"),
+        "building": ("BuildingNumber", "Building", "BuildingName", "Corpus", "Korpus", "Block", "Housing", "Liter"),
+        "stage": ("Stage", "ConstructionStage", "Phase"),
+    }.items():
+        for tag in tags:
+            if values.get(tag):
+                marker = re.sub(r"^(?:корпус|секция|подъезд|этап|литер|дом)\s*№?\s*", "", norm(values[tag]))
+                if marker:
+                    markers.setdefault(kind, set()).add(marker)
+
+    address = norm(values.get("Address", ""))
+    plans = set()
+    for url in urls:
+        path = unquote(urlparse(url).path)
+        plan = re.search(r"/section_floor/([^/_]+)_\d+/([^/]+)$", path)
+        if plan:
+            plans.add((urlparse(url).hostname or "") + "/" + plan[1])
+            for number in re.findall(r"_(\d+)_сек(?:ция)?(?=[_.]|$)", plan[2], re.I):
+                markers.setdefault("section", set()).add(number)
+    for kind, pattern in {
+        "section": r"секц(?:ия)?",
+        "entrance": r"подъезд",
+        "building": r"(?:корп(?:ус)?|лит(?:ер|ера)?|строение)",
+        "stage": r"(?:этап|очередь)",
+    }.items():
+        for number in re.findall(r"\b" + pattern + r"\b[.\s№-]*(\d+(?:[.,]\d+)?[а-яa-z]?)\b", address):
+            markers.setdefault(kind, set()).add(number)
+    if len(plans) > 1 or any(len(options) > 1 for options in markers.values()):
+        return {"conflict": True}
+    signals = {kind: next(iter(options)) for kind, options in markers.items()}
+    if plans:
+        signals["plan"] = next(iter(plans))
+    location = [norm(values.get(k, "")) for k in ("Region", "City", "Address", "CompanyName", "Developer")]
+    identity = [location, values.get("NewDevelopmentId", ""), signals]
+    key = hashlib.sha256(json.dumps(identity, sort_keys=True).encode()).hexdigest()
+    return {"key": key, **signals}
+
+
 def avito_section(urls: list[str], house_id: str, config: dict) -> dict:
     """Match original floor plans before image rules. Never infer from flat numbers."""
     mapping = config.get("avito_sections")
@@ -399,6 +445,10 @@ def output_parameters(item: dict[str, object], parameter_config: dict[str, objec
     values: dict[str, object] = {}
     if item.get("avito_section"):
         values["NewDevelopmentId"] = item["avito_section"]["housing_id"]
+    group_key = item.get("housing_group", {}).get("key")
+    confirmed = parameter_config.get("housing_map", {}).get(group_key)
+    if confirmed and (not item.get("house_id") or item["house_id"] == confirmed["development_id"]):
+        values["NewDevelopmentId"] = confirmed["housing_id"]
     for rule in parameter_config.get("bulk_rules", []):
         if rule.get("enabled") and rule_matches(item, rule):
             values.update(rule.get("values", {}))
@@ -514,6 +564,7 @@ def main() -> None:
             "output_file": f"images/{ad_id}.png",
             "source_images": urls,
             "avito_section": avito_section(urls, house_id, config),
+            "housing_group": housing_group(values, urls),
             "source_tags": sorted(child.tag for child in ad if child.tag != "Images"),
             "source_values": values,
             "source_description": values.get("Description", values.get("description", "")),

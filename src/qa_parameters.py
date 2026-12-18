@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from apply_issue_settings import card_parameter_values, parameter_settings, parameter_value
-from build_pilot import output_parameters, sort_key, write_feed
+from build_pilot import housing_group, output_parameters, sort_key, write_feed
 from parameter_catalog import PARAMETER_CATALOG
 
 
@@ -14,6 +14,39 @@ lots = [dict(house_id="1", rooms=r, area="25.1", floor="2", id=str(i))
 assert [lot["rooms"] for lot in sorted(lots, key=sort_key)] == ["Студия", "1", "2", "10", "Другое"]
 assert sort_key(dict(lots[1], rooms=" СТУДИЯ ")) == sort_key(dict(lots[1], rooms="0"))
 
+
+def test_housing_mapping():
+    addr = {"City": "Азов", "Address": "Ленина, 279", "Section": "Секция 2"}
+    group = housing_group(addr, [])
+    assert group["section"] == "2"
+    assert housing_group(dict(addr, Floor="9", Id="123", ApartmentNumber="1"), []) == group
+    assert housing_group(dict(addr, Section="3"), []) != group
+    assert housing_group(dict(addr, City="Другой"), []) != group
+    assert housing_group(dict(addr, SectionNumber="1"), []) == {"conflict": True}
+    assert housing_group({"Address": "ул. Пушкина, корпус 3, секция 4"}, [])["building"] == "3"
+    assert housing_group({"Address": "ул. Пушкина, корпус 3, секция 4"}, [])["section"] == "4"
+    assert housing_group(addr, ["https://example.org/section_floor/a_2/a_1_сек.jpg"]) == {"conflict": True}
+    lot = {"id": "42", "area": "38", "house_id": "", "housing_group": group}
+    assert not output_parameters(lot, {})
+    entry = {"development_id": "9543007", "housing_id": "15152417"}
+    settings = parameter_settings({"housing_map": {group["key"]: entry}}, set())
+    assert output_parameters(dict(lot, id="43"), settings)["NewDevelopmentId"] == "15152417"
+    assert not output_parameters(dict(lot, house_id="123"), settings)
+    assert not output_parameters(dict(lot, housing_group={"conflict": True}), settings)
+    assert output_parameters(dict(lot, house_id="9543007"), settings)["NewDevelopmentId"] == "15152417"
+    settings["bulk_rules"] = [{"enabled": True, "values": {"NewDevelopmentId": "123"}}]
+    assert output_parameters(lot, settings)["NewDevelopmentId"] == "123"
+    settings["lot_values"]["42"] = {"NewDevelopmentId": "456"}
+    assert output_parameters(lot, settings)["NewDevelopmentId"] == "456"
+    for bad in ([], {"bad": entry}, {group["key"]: dict(entry, housing_id="bad")}):
+        try:
+            parameter_settings({"housing_map": bad}, set())
+        except ValueError:
+            continue
+        raise AssertionError("Invalid housing map accepted")
+
+
+test_housing_mapping()
 
 catalog = {item["tag"]: item for item in PARAMETER_CATALOG}
 
