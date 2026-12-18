@@ -36,6 +36,14 @@
       "status": "setup",
       "source_feed_key": "orion",
       "compatibility_root": false
+    },
+    {
+      "slug": "zhk-semya",
+      "name": "ЖК Семья",
+      "status": "setup",
+      "source_feed_key": "zhk-semya",
+      "compatibility_root": false,
+      "studio_created": true
     }
   ]
 }
