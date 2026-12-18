@@ -1,7 +1,14 @@
 from __future__ import annotations
 
 from apply_issue_settings import parameter_value
+from build_pilot import sort_key
 from parameter_catalog import PARAMETER_CATALOG
+
+
+lots = [dict(house_id="1", rooms=r, area="25.1", floor="2", id=str(i))
+        for i, r in enumerate(["10", "Студия", "2", "1", "Другое"])]
+assert [lot["rooms"] for lot in sorted(lots, key=sort_key)] == ["Студия", "1", "2", "10", "Другое"]
+assert sort_key(dict(lots[1], rooms=" СТУДИЯ ")) == sort_key(dict(lots[1], rooms="0"))
 
 
 catalog = {item["tag"]: item for item in PARAMETER_CATALOG}

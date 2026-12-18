@@ -402,9 +402,14 @@ def set_parameter(ad: ET.Element, tag: str, value: object) -> None:
 
 
 def sort_key(item: dict[str, object]) -> tuple[object, ...]:
+    rooms = str(item["rooms"] or 0).strip()
+    # Keep the original label in XML, filters and cards. Only sort studios as zero.
+    if rooms.casefold() == "студия":
+        rooms = "0"
+    room_key = (0, int(rooms)) if rooms.isdecimal() else (1, rooms.casefold())
     return (
         str(item["house_id"]),
-        int(str(item["rooms"] or 0)),
+        room_key,
         float(str(item["area"] or 0)),
         int(str(item["floor"] or 0)),
         str(item["id"]),
