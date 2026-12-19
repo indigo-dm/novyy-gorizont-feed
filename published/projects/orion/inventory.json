@@ -1,7 +1,7 @@
 {
   "slug": "orion",
   "project": "ЖК Орион",
-  "checked_at": "2026-12-18T00:20:31+03:00",
+  "checked_at": "2026-12-19T00:20:02+03:00",
   "source_ads": 158,
   "full_ads": 158,
   "excluded_ads": 0,
@@ -177,6 +177,24 @@
         "Изолированные",
         "Смежные"
       ],
+      "supported": true
+    },
+    {
+      "tag": "Decoration",
+      "name": "Отделка",
+      "kind": "select",
+      "values": [
+        "Без отделки",
+        "Предчистовая",
+        "Чистовая"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "ContactPhone",
+      "name": "Контактный телефон",
+      "kind": "text",
+      "max": 40,
       "supported": true
     },
     {
@@ -514,6 +532,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -858,6 +880,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1200,6 +1226,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -1544,6 +1574,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1886,6 +1920,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -2230,6 +2268,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2572,6 +2614,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -2916,6 +2962,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3258,6 +3308,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -3602,6 +3656,10 @@
         "LivingSpace": "18.44",
         "KitchenSpace": "10.93"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3941,6 +3999,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -4282,6 +4344,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -4621,6 +4687,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -4962,6 +5032,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -5301,6 +5375,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "23.91",
         "KitchenSpace": "8.91"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -5642,6 +5720,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -5981,6 +6063,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -6322,6 +6408,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -6661,6 +6751,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -7002,6 +7096,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -7341,6 +7439,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "18.6",
         "KitchenSpace": "10.57"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -7685,6 +7787,10 @@
         "LivingSpace": "25.49",
         "KitchenSpace": "8.92"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -8027,6 +8133,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -8371,6 +8481,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -8713,6 +8827,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -9057,6 +9175,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -9399,6 +9521,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -9743,6 +9869,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -10085,6 +10215,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -10429,6 +10563,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -10771,6 +10909,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -11115,6 +11257,10 @@
         "LivingSpace": "19.19",
         "KitchenSpace": "11.83"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -11457,6 +11603,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "19.2",
         "KitchenSpace": "11.84"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -11801,6 +11951,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -12143,6 +12297,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -12487,6 +12645,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -12828,6 +12990,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -13172,6 +13338,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -13515,6 +13685,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -13854,6 +14028,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -14195,6 +14373,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -14534,6 +14716,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -14875,6 +15061,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -15215,6 +15405,10 @@
         "LivingSpace": "24.75",
         "KitchenSpace": "9.92"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -15554,6 +15748,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "26.8",
         "KitchenSpace": "7.86"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -15898,6 +16096,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -16240,6 +16442,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -16584,6 +16790,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -16926,6 +17136,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -17270,6 +17484,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -17609,6 +17827,10 @@
         ],
         "LivingSpace": "36.15",
         "KitchenSpace": "8.5"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -17950,6 +18172,10 @@
         "LivingSpace": "41.54",
         "KitchenSpace": "5.56"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -18289,6 +18515,10 @@
         ],
         "LivingSpace": "41.79",
         "KitchenSpace": "5.6"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -18630,6 +18860,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -18969,6 +19203,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -19310,6 +19548,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -19650,6 +19892,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -19989,6 +20235,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "42.99",
         "KitchenSpace": "8.51"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -20334,6 +20584,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -20677,6 +20931,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -21022,6 +21280,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -21366,6 +21628,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -21705,6 +21971,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -22046,6 +22316,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -22385,6 +22659,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -22730,6 +23008,10 @@
         "LivingSpace": "42.73",
         "KitchenSpace": "8.47"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -23069,6 +23351,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "43.28",
         "KitchenSpace": "8.62"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -23414,6 +23700,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -23757,6 +24047,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -24102,6 +24396,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -24445,6 +24743,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -24790,6 +25092,10 @@
         "LivingSpace": "42.89",
         "KitchenSpace": "8.58"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -25134,6 +25440,10 @@
         "LivingSpace": "42.95",
         "KitchenSpace": "8.58"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -25464,6 +25774,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -25809,6 +26123,10 @@
         "LivingSpace": "43.53",
         "KitchenSpace": "9.06"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -26152,6 +26470,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -26497,6 +26819,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -26840,6 +27166,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -27185,6 +27515,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -27528,6 +27862,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -27873,6 +28211,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -28216,6 +28558,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
       },
       "source_tags": [
         "AdStatus",
@@ -28561,6 +28907,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -28905,6 +29255,10 @@
         "LivingSpace": "45.26",
         "KitchenSpace": "9.08"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "11741f7004f980b8f0b529aae7bd99ef58cb5dac9fd01b7ed5f59ec83285d16f"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -29244,6 +29598,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -29587,6 +29945,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -29928,6 +30290,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -30271,6 +30637,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -30612,6 +30982,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "15.98",
         "KitchenSpace": "10.65"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -30955,6 +31329,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "KitchenSpace": "10.1"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -31296,6 +31674,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "16.6",
         "KitchenSpace": "10.26"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -31639,6 +32021,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "KitchenSpace": "10.21"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -31980,6 +32366,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "16.58",
         "KitchenSpace": "10.38"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -32323,6 +32713,10 @@
         "LivingSpace": "16.6",
         "KitchenSpace": "10.38"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -32664,6 +33058,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -33007,6 +33405,10 @@
         "LivingSpace": "24.71",
         "KitchenSpace": "8.14"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -33348,6 +33750,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -33691,6 +34097,10 @@
         "LivingSpace": "25.59",
         "KitchenSpace": "8.9"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -34032,6 +34442,10 @@
         "Description": "<p><strong>Продается светлая евро 2-комнатная квартира 43.98 кв. м в доме бизнес-класса у парка «Сказка».</strong> Центр Западного: все рядом — школы, детские сады, магазины, парки. Удобный выезд на пр. Стачки, до центра города — 15 минут.<br><br><strong>🏠 О квартире:</strong><br>• Просторная кухня-гостиная 22 кв. м<br>• Спальня с выходом на лоджию<br>• Совмещенный санузел<br>• Прихожая с нишей под гардероб<br>• 12 этаж<br>• Улучшенная черновая отделка: выполнена стяжка пола, установлены межкомнатные перегородки и остеклен балкон.<br><br><strong>🏢 О жилом комплексе:</strong><br>• Бизнес-класс: панорамное остекление, окна Рехау, потолки до 3 м, фасады с подсветкой<br>• Камерный проект: 411 квартир, секции от 6 этажей — приватность и тишина<br>• Закрытая территория с охраной, видеонаблюдением, «умный дом»<br>• Ландшафтный дизайн с автополивом, безопасные детские и спортплощадки<br>• Премиальные холлы, колясочные, скоростные лифты до паркинга<br>• Подземный паркинг с зарядками и гостевая парковка<br>• Современные планировки с просторными комнатами<br><br><strong>📍 Расположение:</strong><br>• «Концепция 5-минутного города» — все для жизни рядом: до ТЦ, МФЦ, кинотеатра и спортклуба — не более 5 минут.<br>• До школ и садика меньше 2 минут пешком, рядом поликлиника и Южный Федеральный университет.<br>• 3 зеленых парка в пешей доступности — «Сказка», «Плевен», «Аллея Роз».<br>• Обжитой зеленый район — нет плотной высотной застройки, приятно гулять и дышать.<br>• Удобный выезд на проспект Стачки, до центра Ростова — 15 минут.<br><br><strong>📞 Позвоните нам — менеджер отправит буклет ЖК «Орион» и каталог планировок!</strong></p>",
         "LivingSpace": "25.59",
         "KitchenSpace": "8.9"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -34375,6 +34789,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -34716,6 +35134,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -35059,6 +35481,10 @@
         "LivingSpace": "23.74",
         "KitchenSpace": "7.93"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -35400,6 +35826,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "23.74",
         "KitchenSpace": "7.93"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -35743,6 +36173,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "32.56"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -36084,6 +36518,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "32.03"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -36427,6 +36865,10 @@
         "LivingSpace": "32.19",
         "KitchenSpace": "4.86"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -36768,6 +37210,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "32.19"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -37111,6 +37557,10 @@
         "LivingSpace": "30.89",
         "KitchenSpace": "8.79"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -37453,6 +37903,10 @@
         "LivingSpace": "30.72",
         "KitchenSpace": "8.74"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -37789,6 +38243,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "Description": "<p><strong>Продается светлая 2-комнатная квартира 53.28 кв. м в доме бизнес-класса у парка «Сказка».</strong> Центр Западного: все рядом — школы, детские сады, магазины, парки. Удобный выезд на пр. Стачки, до центра города — 15 минут.<br><br><strong>🏠 О квартире:</strong><br>• Кухня правильной формы<br>• 2 изолированные комнаты<br>• Спальня с выходом на лоджию<br>• Совмещенный санузел<br>• Прихожая с нишей под гардероб<br>• 13 этаж<br>• Улучшенная черновая отделка: выполнена стяжка пола, установлены межкомнатные перегородки и остеклен балкон.<br><br><strong>🏢 О жилом комплексе:</strong><br>• Бизнес-класс: панорамное остекление, окна Рехау, потолки до 3 м, фасады с подсветкой<br>• Камерный проект: 411 квартир, секции от 6 этажей — приватность и тишина<br>• Закрытая территория с охраной, видеонаблюдением, «умный дом»<br>• Ландшафтный дизайн с автополивом, безопасные детские и спортплощадки<br>• Премиальные холлы, колясочные, скоростные лифты до паркинга<br>• Подземный паркинг с зарядками и гостевая парковка<br>• Современные планировки с просторными комнатами<br><br><strong>📍 Расположение:</strong><br>• «Концепция 5-минутного города» — все для жизни рядом: до ТЦ, МФЦ, кинотеатра и спортклуба — не более 5 минут.<br>• До школ и садика меньше 2 минут пешком, рядом поликлиника и Южный Федеральный университет.<br>• 3 зеленых парка в пешей доступности — «Сказка», «Плевен», «Аллея Роз».<br>• Обжитой зеленый район — нет плотной высотной застройки, приятно гулять и дышать.<br>• Удобный выезд на проспект Стачки, до центра Ростова — 15 минут.<br><br><strong>📞 Позвоните нам — менеджер отправит буклет ЖК «Орион» и каталог планировок!</strong></p>"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -38132,6 +38590,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -38473,6 +38935,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -38816,6 +39282,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -39157,6 +39627,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -39500,6 +39974,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -39841,6 +40319,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -40184,6 +40666,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -40525,6 +41011,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -40868,6 +41358,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -41210,6 +41704,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -41541,6 +42039,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -41884,6 +42386,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -42225,6 +42731,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -42568,6 +43078,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -42909,6 +43423,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -43252,6 +43770,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -43593,6 +44115,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "34.19",
         "KitchenSpace": "14.52"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -43936,6 +44462,10 @@
         "LivingSpace": "33.8",
         "KitchenSpace": "15.13"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -44277,6 +44807,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -44620,6 +45154,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -44961,6 +45499,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -45304,6 +45846,10 @@
         "LivingSpace": "35.77",
         "KitchenSpace": "15.69"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -45645,6 +46191,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "Description": "<p><strong>Продается светлая 2-комнатная квартира 70.1 кв. м в доме бизнес-класса у парка «Сказка».</strong> Центр Западного: все рядом — школы, детские сады, магазины, парки. Удобный выезд на пр. Стачки, до центра города — 15 минут.<br><br><strong>🏠 О квартире:</strong><br>• Кухня с выходом на лоджию<br>• 2 изолированные комнаты<br>• 2 санузла<br>• Прихожая с нишей под гардероб<br>• 7 этаж<br>• Улучшенная черновая отделка: выполнена стяжка пола, установлены межкомнатные перегородки и остеклен балкон.<br><br><strong>🏢 О жилом комплексе:</strong><br>• Бизнес-класс: панорамное остекление, окна Рехау, потолки до 3 м, фасады с подсветкой<br>• Камерный проект: 411 квартир, секции от 6 этажей — приватность и тишина<br>• Закрытая территория с охраной, видеонаблюдением, «умный дом»<br>• Ландшафтный дизайн с автополивом, безопасные детские и спортплощадки<br>• Премиальные холлы, колясочные, скоростные лифты до паркинга<br>• Подземный паркинг с зарядками и гостевая парковка<br>• Современные планировки с просторными комнатами<br><br><strong>📍 Расположение:</strong><br>• «Концепция 5-минутного города» — все для жизни рядом: до ТЦ, МФЦ, кинотеатра и спортклуба — не более 5 минут.<br>• До школ и садика меньше 2 минут пешком, рядом поликлиника и Южный Федеральный университет.<br>• 3 зеленых парка в пешей доступности — «Сказка», «Плевен», «Аллея Роз».<br>• Обжитой зеленый район — нет плотной высотной застройки, приятно гулять и дышать.<br>• Удобный выезд на проспект Стачки, до центра Ростова — 15 минут.<br><br><strong>📞 Позвоните нам — менеджер отправит буклет ЖК «Орион» и каталог планировок!</strong></p>"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -45988,6 +46538,10 @@
         "LivingSpace": "41.69",
         "KitchenSpace": "8.73"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -46329,6 +46883,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "41.69",
         "KitchenSpace": "8.73"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -46672,6 +47230,10 @@
         "LivingSpace": "41.69",
         "KitchenSpace": "8.73"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -47013,6 +47575,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "41.71",
         "KitchenSpace": "8.77"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -47356,6 +47922,10 @@
         "LivingSpace": "42.61",
         "KitchenSpace": "8.6"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -47697,6 +48267,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "42.94",
         "KitchenSpace": "8.59"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -48040,6 +48614,10 @@
         "LivingSpace": "44.34",
         "KitchenSpace": "8.96"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -48381,6 +48959,10 @@
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/",
         "LivingSpace": "45.05",
         "KitchenSpace": "9.33"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -48724,6 +49306,10 @@
         "LivingSpace": "45.26",
         "KitchenSpace": "9.1"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -49065,6 +49651,10 @@
         "Description": "<p><strong>Продается светлая евро 3-комнатная квартира 74.9 кв. м в доме бизнес-класса у парка «Сказка».</strong> Центр Западного: все рядом — школы, детские сады, магазины, парки. Удобный выезд на пр. Стачки, до центра города — 15 минут.<br><br><strong>🏠 О квартире:</strong><br>• Кухня-гостиная 20 кв. м с выходом на лоджию<br>• Планировка «бабочка»<br>• 2 отдельные спальни<br>• 2 санузла<br>• Прихожая с местом под гардероб<br>• 12 этаж<br>• Улучшенная черновая отделка: выполнена стяжка пола, установлены межкомнатные перегородки и остеклен балкон.<br><br><strong>🏢 О жилом комплексе:</strong><br>• Бизнес-класс: панорамное остекление, окна Рехау, потолки до 3 м, фасады с подсветкой<br>• Камерный проект: 411 квартир, секции от 6 этажей — приватность и тишина<br>• Закрытая территория с охраной, видеонаблюдением, «умный дом»<br>• Ландшафтный дизайн с автополивом, безопасные детские и спортплощадки<br>• Премиальные холлы, колясочные, скоростные лифты до паркинга<br>• Подземный паркинг с зарядками и гостевая парковка<br>• Современные планировки с просторными комнатами<br><br><strong>📍 Расположение:</strong><br>• «Концепция 5-минутного города» — все для жизни рядом: до ТЦ, МФЦ, кинотеатра и спортклуба — не более 5 минут.<br>• До школ и садика меньше 2 минут пешком, рядом поликлиника и Южный Федеральный университет.<br>• 3 зеленых парка в пешей доступности — «Сказка», «Плевен», «Аллея Роз».<br>• Обжитой зеленый район — нет плотной высотной застройки, приятно гулять и дышать.<br>• Удобный выезд на проспект Стачки, до центра Ростова — 15 минут.<br><br><strong>📞 Позвоните нам — менеджер отправит буклет ЖК «Орион» и каталог планировок!</strong></p>",
         "LivingSpace": "45.26",
         "KitchenSpace": "9.1"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -49408,6 +49998,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -49749,6 +50343,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -50092,6 +50690,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -50433,6 +51035,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -50776,6 +51382,10 @@
         "LivingSpace": "45.75",
         "KitchenSpace": "18.2"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -51117,6 +51727,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -51460,6 +52074,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -51801,6 +52419,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -52144,6 +52766,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -52485,6 +53111,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -52828,6 +53458,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -53169,6 +53803,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",
@@ -53512,6 +54150,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -53854,6 +54496,10 @@
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
       },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -54195,6 +54841,10 @@
         ],
         "ContactMethod": "По телефону и в сообщениях",
         "VideoURL": "https://rutube.ru/shorts/6eb93920d73f3fda6d3c7c5a6c340db1/"
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "50c69bb35d62396ca4731cb7aae5c05d5ebe2f3376d20f79907b651b36bbbd9a"
       },
       "source_tags": [
         "AdStatus",

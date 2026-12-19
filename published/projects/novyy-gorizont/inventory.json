@@ -1,7 +1,7 @@
 {
   "slug": "novyy-gorizont",
   "project": "ЖК Новый Горизонт",
-  "checked_at": "2026-12-18T00:19:26+03:00",
+  "checked_at": "2026-12-19T00:18:55+03:00",
   "source_ads": 182,
   "full_ads": 182,
   "excluded_ads": 0,
@@ -185,6 +185,24 @@
       "supported": true
     },
     {
+      "tag": "Decoration",
+      "name": "Отделка",
+      "kind": "select",
+      "values": [
+        "Без отделки",
+        "Предчистовая",
+        "Чистовая"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "ContactPhone",
+      "name": "Контактный телефон",
+      "kind": "text",
+      "max": 40,
+      "supported": true
+    },
+    {
       "tag": "ContactMethod",
       "name": "Способ связи",
       "kind": "select",
@@ -340,6 +358,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "f3aa5157fd98b407acbe6b1555972bb3138199f0fb2754b1ffd73d589de73327"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -513,6 +535,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -684,6 +710,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -855,6 +885,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1026,6 +1060,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1197,6 +1235,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1368,6 +1410,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1539,6 +1585,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1710,6 +1760,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1881,6 +1935,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2052,6 +2110,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2223,6 +2285,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2394,6 +2460,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2565,6 +2635,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2736,6 +2810,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2907,6 +2985,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3078,6 +3160,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3249,6 +3335,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3420,6 +3510,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3591,6 +3685,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3762,6 +3860,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3933,6 +4035,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -4104,6 +4210,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -4275,6 +4385,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -4446,6 +4560,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -4617,6 +4735,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -4788,6 +4910,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -4959,6 +5085,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -5130,6 +5260,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -5301,6 +5435,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -5472,6 +5610,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -5643,6 +5785,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -5814,6 +5960,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -5985,6 +6135,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -6156,6 +6310,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -6327,6 +6485,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -6498,6 +6660,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -6669,6 +6835,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -6840,6 +7010,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -7011,6 +7185,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -7182,6 +7360,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -7353,6 +7535,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -7524,6 +7710,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -7695,6 +7885,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -7866,6 +8060,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -8037,6 +8235,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -8208,6 +8410,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -8379,6 +8585,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -8550,6 +8760,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -8721,6 +8935,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -8892,6 +9110,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -9063,6 +9285,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -9234,6 +9460,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -9405,6 +9635,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -9576,6 +9810,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -9747,6 +9985,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -9918,6 +10160,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -10089,6 +10335,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -10260,6 +10510,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -10431,6 +10685,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -10602,6 +10860,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -10773,6 +11035,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -10944,6 +11210,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -11115,6 +11385,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -11286,6 +11560,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -11457,6 +11735,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -11628,6 +11910,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -11799,6 +12085,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -11970,6 +12260,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -12141,6 +12435,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -12312,6 +12610,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -12483,6 +12785,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -12654,6 +12960,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -12825,6 +13135,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -12996,6 +13310,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -13167,6 +13485,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -13338,6 +13660,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -13509,6 +13835,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -13680,6 +14010,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -13851,6 +14185,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -14022,6 +14360,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -14193,6 +14535,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -14364,6 +14710,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -14535,6 +14885,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -14706,6 +15060,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -14877,6 +15235,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -15048,6 +15410,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -15219,6 +15585,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -15390,6 +15760,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -15561,6 +15935,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -15732,6 +16110,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -15903,6 +16285,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -16074,6 +16460,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -16245,6 +16635,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -16416,6 +16810,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -16587,6 +16985,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -16758,6 +17160,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -16929,6 +17335,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -17100,6 +17510,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -17271,6 +17685,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -17442,6 +17860,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -17613,6 +18035,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -17784,6 +18210,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -17955,6 +18385,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -18126,6 +18560,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -18297,6 +18735,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -18468,6 +18910,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -18639,6 +19085,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -18810,6 +19260,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -18981,6 +19435,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -19152,6 +19610,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -19323,6 +19785,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -19494,6 +19960,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -19665,6 +20135,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -19836,6 +20310,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -20007,6 +20485,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -20178,6 +20660,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -20349,6 +20835,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -20520,6 +21010,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -20691,6 +21185,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -20862,6 +21360,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -21033,6 +21535,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -21204,6 +21710,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -21375,6 +21885,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -21546,6 +22060,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -21717,6 +22235,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -21888,6 +22410,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -22059,6 +22585,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -22230,6 +22760,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -22401,6 +22935,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -22572,6 +23110,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -22743,6 +23285,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -22914,6 +23460,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -23085,6 +23635,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -23256,6 +23810,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -23427,6 +23985,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -23598,6 +24160,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -23769,6 +24335,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -23940,6 +24510,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -24111,6 +24685,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -24282,6 +24860,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -24453,6 +25035,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -24624,6 +25210,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -24795,6 +25385,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -24966,6 +25560,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -25137,6 +25735,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -25308,6 +25910,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -25479,6 +26085,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -25650,6 +26260,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -25821,6 +26435,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -25992,6 +26610,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -26163,6 +26785,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -26334,6 +26960,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -26505,6 +27135,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -26676,6 +27310,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -26847,6 +27485,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -27018,6 +27660,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -27189,6 +27835,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -27360,6 +28010,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -27531,6 +28185,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -27702,6 +28360,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -27873,6 +28535,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -28044,6 +28710,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -28215,6 +28885,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -28386,6 +29060,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -28557,6 +29235,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -28728,6 +29410,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -28899,6 +29585,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -29070,6 +29760,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -29241,6 +29935,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -29412,6 +30110,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -29583,6 +30285,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -29754,6 +30460,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -29925,6 +30635,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -30096,6 +30810,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -30267,6 +30985,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -30438,6 +31160,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -30609,6 +31335,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -30780,6 +31510,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -30951,6 +31685,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -31122,6 +31860,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -31293,6 +32035,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
+      },
       "source_tags": [
         "AdStatus",
         "Address",

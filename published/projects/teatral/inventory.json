@@ -1,7 +1,7 @@
 {
   "slug": "teatral",
   "project": "ЖК Театрал",
-  "checked_at": "2026-12-18T00:19:33+03:00",
+  "checked_at": "2026-12-19T00:19:02+03:00",
   "source_ads": 20,
   "full_ads": 20,
   "excluded_ads": 0,
@@ -188,6 +188,24 @@
       "supported": true
     },
     {
+      "tag": "Decoration",
+      "name": "Отделка",
+      "kind": "select",
+      "values": [
+        "Без отделки",
+        "Предчистовая",
+        "Чистовая"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "ContactPhone",
+      "name": "Контактный телефон",
+      "kind": "text",
+      "max": 40,
+      "supported": true
+    },
+    {
       "tag": "ContactMethod",
       "name": "Способ связи",
       "kind": "select",
@@ -353,6 +371,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -538,6 +560,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -724,6 +750,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -910,6 +940,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1096,6 +1130,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1282,6 +1320,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1468,6 +1510,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1653,6 +1699,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -1839,6 +1889,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2025,6 +2079,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2210,6 +2268,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2396,6 +2458,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2579,6 +2645,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2765,6 +2835,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -2951,6 +3025,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3137,6 +3215,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3323,6 +3405,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3509,6 +3595,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3695,6 +3785,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
@@ -3881,6 +3975,10 @@
         }
       ],
       "feed_parameters": {},
+      "avito_section": {},
+      "housing_group": {
+        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
+      },
       "source_tags": [
         "AdStatus",
         "Address",
