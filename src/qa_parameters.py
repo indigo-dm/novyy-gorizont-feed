@@ -48,6 +48,20 @@ def test_housing_mapping():
 
 test_housing_mapping()
 
+price_lot = {"id": "51", "area": "40", "source_values": {"Price": "5000000"}}
+price_settings = {"bulk_rules": [{"enabled": True, "values": {"Price": "4200000"}}]}
+assert parameter_value("Price", "4 200 000", "Price") == "4200000"
+for bad_price in ("", "0", "-1", "0.5", "1e10", "нет"):
+    try:
+        parameter_value("Price", bad_price, "Price")
+    except ValueError:
+        continue
+    raise AssertionError("Invalid price accepted")
+assert card_parameter_values(price_lot, {})[-1] == "5000000"
+assert card_parameter_values(price_lot, price_settings)[-1] == "4200000"
+price_settings["lot_values"] = {"51": {"Price": "4100000", "Description": "{{Price}} / {{price}}"}}
+assert card_parameter_values(price_lot, price_settings)[-1] == "4100000"
+assert output_parameters(price_lot, price_settings)["Description"] == "4100000 / 4100000"
 catalog = {item["tag"]: item for item in PARAMETER_CATALOG}
 
 assert catalog["KitchenSpace"] == {
@@ -119,8 +133,8 @@ for i in ("1", "2", "3"):
     lot = dict(id=i, rooms="1", area="45", feed_images=[])
     lot["feed_parameters"] = output_parameters(lot, settings)
     items.append(lot)
-assert card_parameter_values(items[0], settings) == ("1", "Предчистовая")
-assert card_parameter_values(items[1], settings) == ("1", "Чистовая")
+assert card_parameter_values(items[0], settings) == ("1", "Предчистовая", "")
+assert card_parameter_values(items[1], settings) == ("1", "Чистовая", "")
 assert card_parameter_values(items[2], settings) == card_parameter_values(items[2], {})
 with tempfile.TemporaryDirectory() as tmp:
     path = Path(tmp) / "avito.xml"

@@ -270,7 +270,7 @@ def render_description(
         "area": item.get("area", ""),
         "floor": item.get("floor", ""),
         "floors": item.get("floors", ""),
-        "price": item.get("price", ""),
+        "price": effective_values.get("Price", item.get("price", "")),
         "decoration": effective_values.get("Decoration", item.get("decoration", "")),
     }
     values.update({key: str(value) for key, value in aliases.items()})
@@ -590,6 +590,7 @@ def main() -> None:
         item["promotion"] = active_promotion(item, rules, today)
         item["source_image_items"] = resolved_source_images(item["source_images"], config)
         item["feed_parameters"] = output_parameters(item, parameter_config)
+        item["price"] = item["feed_parameters"].get("Price", item["price"])
         item["decoration"] = item["feed_parameters"].get("Decoration", item["decoration"])
         item["card_version"] = card_version(item, current_renderer_digest)
         item["feed_images"] = output_images(item, image_config, public_base)

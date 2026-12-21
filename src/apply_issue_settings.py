@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MAX_SETTINGS_JSON_CHARS = 2_000_000
 ALLOWED_ROOMS = {"Студия", *{str(value) for value in range(1, 21)}}
 ALLOWED_PARAMETERS = {
+    "Price",
     "Description",
     "Rooms",
     "NewDevelopmentId",
@@ -209,6 +210,11 @@ def parameter_value(tag: str, value: object, name: str) -> object:
         raise ValueError(f"{name} contains an unsupported parameter: {tag}")
     if tag == "Description":
         return description_template(value, name)
+    if tag == "Price":
+        amount = re.sub(r"[ \u00a0\u202f]", "", str(value).strip())
+        if not re.fullmatch(r"[1-9][0-9]*", amount) or int(amount) > 9007199254740991:
+            raise ValueError(f"{name}: укажите цену в целых рублях больше нуля")
+        return amount
     if tag == "Rooms":
         if str(value).strip().casefold() == "студия":
             return "Студия"
@@ -606,7 +612,8 @@ def promotion_render_ids(
     ]
 
 
-def card_parameter_values(item: dict[str, object], settings: object) -> tuple[str, str]:
+def card_parameter_values(item: dict[str, object], settings: object) -> tuple[str, str, str]:
+    price = str((item.get("source_values") or {}).get("Price", ""))
     source = settings if isinstance(settings, dict) else {}
     value = str(item.get("rooms") or "")
     decoration = str(item.get("decoration") or "Без отделки")
@@ -642,12 +649,13 @@ def card_parameter_values(item: dict[str, object], settings: object) -> tuple[st
         values = rule.get("values") if isinstance(rule.get("values"), dict) else {}
         if "Rooms" in values:
             value = str(values["Rooms"])
+        price = str(values.get("Price", price))
         decoration = str(values.get("Decoration", decoration))
     lot_values = source.get("lot_values") if isinstance(source.get("lot_values"), dict) else {}
     individual = lot_values.get(item_id) if isinstance(lot_values.get(item_id), dict) else {}
     if "Rooms" in individual:
         value = str(individual["Rooms"])
-    return value, str(individual.get("Decoration", decoration))
+    return value, str(individual.get("Decoration", decoration)), str(individual.get("Price", price))
 
 
 def card_parameter_render_ids(

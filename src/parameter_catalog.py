@@ -1,4 +1,5 @@
 PARAMETER_CATALOG = [
+    {"tag": "Price", "name": "Цена", "kind": "text", "supported": True},
     {
         "tag": "Description",
         "name": "Описание",
