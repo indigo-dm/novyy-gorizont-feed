@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from apply_issue_settings import card_parameter_values, parameter_settings, parameter_value
-from build_pilot import housing_group, output_parameters, sort_key, write_feed
+from build_pilot import housing_group, output_parameters, price_watch, sort_key, write_feed
 from parameter_catalog import PARAMETER_CATALOG
 
 
@@ -62,6 +62,25 @@ assert card_parameter_values(price_lot, price_settings)[-1] == "4200000"
 price_settings["lot_values"] = {"51": {"Price": "4100000", "Description": "{{Price}} / {{price}}"}}
 assert card_parameter_values(price_lot, price_settings)[-1] == "4100000"
 assert output_parameters(price_lot, price_settings)["Description"] == "4100000 / 4100000"
+# A rule can cover lots which were absent when the manager created it.
+watch_settings = parameter_settings({
+    "lot_values": {"51": {"Price": "4100000"}},
+    "price_baselines": {"51": "4500000"},
+    "bulk_rules": [{"id": "test", "enabled": True, "values": {"Price": "4200000"},
+                    "price_baselines": {"51": "4400000"}}],
+}, set())
+assert price_watch(price_lot, watch_settings, {}) == {"lot:4100000": "4500000", "rule-test:4200000": "4400000"}
+new_lot = dict(price_lot, id="52")
+first = price_watch(new_lot, watch_settings, {})
+assert first == {"rule-test:4200000": "5000000"}
+new_lot["source_values"] = {"Price": "5500000"}
+prior = {"52": (first, "4200000", "5000000")}
+assert price_watch(new_lot, watch_settings, prior) == first
+assert price_watch(new_lot, watch_settings, {"52": ({}, "4200000", "5000000")}) == first
+assert price_watch(new_lot, {}, prior) == {}
+watch_settings["bulk_rules"][0]["price_baselines"]["52"] = "5500000"
+assert price_watch(new_lot, watch_settings, prior) == {"rule-test:4200000": "5500000"}
+assert "price_baselines" not in parameter_settings({"price_baselines": {"51": "4500000"}}, set())
 catalog = {item["tag"]: item for item in PARAMETER_CATALOG}
 
 assert catalog["KitchenSpace"] == {

@@ -380,6 +380,18 @@ def image_settings(value: object, allowed_houses: set[str], project_slug: str) -
     return {"lot_overrides": overrides, "bulk_rules": rules}
 
 
+def price_baselines(source: dict) -> dict[str, str]:
+    prices = source.get("price_baselines", {})
+    if not isinstance(prices, dict):
+        raise ValueError("Invalid source price history")
+    result = {}
+    for key, amount in prices.items():
+        if not str(key).isdigit() or not re.fullmatch(r"[0-9]+(?:\.[0-9]+)?", str(amount)):
+            raise ValueError("Invalid source price record")
+        result[str(key)] = str(amount)
+    return result
+
+
 def parameter_settings(value: object, allowed_houses: set[str]) -> dict[str, object]:
     source = value if isinstance(value, dict) else {}
     raw_lots = source.get("lot_values", {})
@@ -407,8 +419,13 @@ def parameter_settings(value: object, allowed_houses: set[str]) -> dict[str, obj
         }
         if not re.fullmatch(r"[A-Za-z0-9_-]+", str(rule["id"])):
             raise ValueError(f"Parameter rule {index} has an invalid id")
+        if "Price" in rule["values"] and raw.get("price_baselines"):
+            rule["price_baselines"] = price_baselines(raw)
         rules.append(rule)
     result = {"lot_values": lots, "bulk_rules": rules}
+    baselines = {key: price for key, price in price_baselines(source).items() if "Price" in lots.get(key, {})}
+    if baselines:
+        result["price_baselines"] = baselines
     mappings = source.get("housing_map", {})
     if not isinstance(mappings, dict):
         raise ValueError("Invalid Avito housing map")

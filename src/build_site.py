@@ -68,6 +68,7 @@ for item in manifest["items"]:
         "floor": str(item["floor"]),
         "floors": str(item["floors"]),
         "price": str(item["price"]),
+        **({"price_watch": item["price_watch"]} if item.get("price_watch") else {}),
         "decoration": item["source_values"].get("Decoration", "Без отделки"),
         "plan_id": item["plan_id"],
         "card_version": str(item.get("card_version") or ""),

@@ -441,6 +441,43 @@ def avito_section(urls: list[str], house_id: str, config: dict) -> dict:
     return next(iter(matches.values())) if len(matches) == 1 else {}
 
 
+def previous_prices() -> dict:
+    root = os.environ.get("PUBLISHED_DATA_DIR") or os.environ.get("PUBLISHED_INVENTORY_ROOT")
+    if not root:
+        return {}
+    path = Path(root) / "projects" / PROJECT_SLUG / "inventory.json"
+    if not path.is_file():
+        return {}
+    records = json.loads(path.read_text(encoding="utf-8")).get("items", [])
+    return {str(row["id"]): (row.get("price_watch", {}), row.get("feed_parameters", {}).get("Price"),
+                             row.get("source_values", {}).get("Price")) for row in records}
+
+
+def price_watch(item, settings, previous):
+    """Keep the original source price across refreshes, including future bulk matches."""
+    lot = str(item["id"])
+    current = item.get("source_values", {}).get("Price")
+    history, previous_override, previous_source = previous.get(lot, ({}, None, None))
+    result = {}
+
+    def record(key, holder, amount):
+        token = f"{key}:{amount}"
+        baseline = holder.get("price_baselines", {}).get(lot) or history.get(token)
+        if not baseline and not history and previous_override == amount:
+            baseline = previous_source
+        if baseline or current:
+            result[token] = baseline or current
+
+    for rule in settings.get("bulk_rules", []):
+        amount = rule.get("values", {}).get("Price")
+        if amount and rule.get("enabled") and rule_matches(item, rule):
+            record("rule-" + rule["id"], rule, amount)
+    amount = settings.get("lot_values", {}).get(lot, {}).get("Price")
+    if amount:
+        record("lot", settings, amount)
+    return result
+
+
 def output_parameters(item: dict[str, object], parameter_config: dict[str, object]) -> dict[str, object]:
     values: dict[str, object] = {}
     if item.get("avito_section"):
@@ -595,7 +632,16 @@ def main() -> None:
         item["card_version"] = card_version(item, current_renderer_digest)
         item["feed_images"] = output_images(item, image_config, public_base)
 
+    price_settings = {
+        "bulk_rules": [r for r in parameter_config.get("bulk_rules", []) if r.get("values", {}).get("Price")],
+        "lot_values": {k: v for k, v in parameter_config.get("lot_values", {}).items() if v.get("Price")},
+        "price_baselines": parameter_config.get("price_baselines", {}),
+    }
+    watching = price_settings["bulk_rules"] or price_settings["lot_values"]
+    previous = previous_prices() if watching else {}
     for item in items:
+        if watching:
+            item["price_watch"] = price_watch(item, price_settings, previous)
         decorate_item(item)
     promotions_by_id = {str(item["id"]): item.get("promotion") for item in items}
     for item in pilot_items:
