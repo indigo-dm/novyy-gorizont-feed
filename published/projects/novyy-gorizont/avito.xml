@@ -1851,49 +1851,6 @@
     <AdStatus>Free</AdStatus>
   </Ad>
   <Ad>
-    <Id>11924335</Id>
-    <ContactMethod>По телефону и в сообщениях</ContactMethod>
-    <ManagerName>Отдел продаж</ManagerName>
-    <ContactPhone>+7 (999) 449-90-80</ContactPhone>
-    <Category>Квартиры</Category>
-    <OperationType>Продам</OperationType>
-    <PropertyRights>Застройщик</PropertyRights>
-    <Address>Ростов-на-Дону, Ростовская область, Тибетская</Address>
-    <Description>ЖК Новый Горизонт 4 дом! &lt;br&gt; &lt;br&gt;&lt;br&gt;&lt;br&gt;▪️ Приятные цены  &lt;br&gt;&lt;br&gt;▪️ 5 квартир на этаже  &lt;br&gt;&lt;br&gt;▪️ Комфортные планировки  &lt;br&gt;&lt;br&gt;▪️ 2 комн. квартиры с прекрасными видовыми характеристиками  &lt;br&gt;&lt;br&gt;▪️ Абсолютное отсутствие студий  &lt;br&gt;&lt;br&gt;▪️ Размещение инфраструктуры на 1ом этаже</Description>
-    <Price>5332500</Price>
-    <Square>42.66</Square>
-    <Decoration>Без отделки</Decoration>
-    <Floor>21</Floor>
-    <Status>Квартира</Status>
-    <MarketType>Новостройка</MarketType>
-    <NewDevelopmentId>3379674</NewDevelopmentId>
-    <Rooms>1</Rooms>
-    <BuiltYear>2027</BuiltYear>
-    <KitchenSpace>10.86</KitchenSpace>
-    <LivingSpace>17.4</LivingSpace>
-    <Floors>22</Floors>
-    <HouseType>Монолитно-кирпичный</HouseType>
-    <BalconyOrLoggiaMulti>
-      <Option>Лоджия</Option>
-    </BalconyOrLoggiaMulti>
-    <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/novyy-gorizont/images/11924335/ec8f8389ba63dbd5.png" />
-      <Image url="https://pb12296.profitbase.ru/uploads/preset/12296/62fba704c88b5.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/house/12296/8bf751f9628c096422e760e3a00ad483.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/6287752b5bdc6.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/6287756b661fa.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/6287758230bab.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/6287759bb0c47.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc0878060.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc2aeaab2.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/layout/12296/6450cdea235cb.jpg" />
-    </Images>
-    <RoomType>
-      <Option>Изолированные</Option>
-    </RoomType>
-    <AdStatus>Free</AdStatus>
-  </Ad>
-  <Ad>
     <Id>11923858</Id>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <ManagerName>Отдел продаж</ManagerName>

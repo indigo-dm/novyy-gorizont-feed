@@ -1,38 +1,38 @@
 {
   "slug": "novyy-gorizont",
   "project": "ЖК Новый Горизонт",
-  "checked_at": "2026-12-20T00:19:21+03:00",
-  "source_ads": 182,
-  "full_ads": 182,
+  "checked_at": "2026-12-21T00:18:58+03:00",
+  "source_ads": 181,
+  "full_ads": 181,
   "excluded_ads": 0,
   "unique_plans": 8,
   "source_tag_counts": {
-    "AdStatus": 182,
-    "Address": 182,
-    "BalconyOrLoggiaMulti": 182,
-    "BuiltYear": 182,
-    "Category": 182,
-    "ContactMethod": 182,
-    "ContactPhone": 182,
+    "AdStatus": 181,
+    "Address": 181,
+    "BalconyOrLoggiaMulti": 181,
+    "BuiltYear": 181,
+    "Category": 181,
+    "ContactMethod": 181,
+    "ContactPhone": 181,
     "DealType": 1,
-    "Decoration": 182,
-    "Description": 182,
-    "Floor": 182,
-    "Floors": 182,
-    "HouseType": 182,
-    "Id": 182,
-    "KitchenSpace": 182,
-    "LivingSpace": 182,
-    "ManagerName": 182,
-    "MarketType": 182,
-    "NewDevelopmentId": 182,
-    "OperationType": 182,
-    "Price": 182,
-    "PropertyRights": 182,
-    "RoomType": 182,
-    "Rooms": 182,
-    "Square": 182,
-    "Status": 182
+    "Decoration": 181,
+    "Description": 181,
+    "Floor": 181,
+    "Floors": 181,
+    "HouseType": 181,
+    "Id": 181,
+    "KitchenSpace": 181,
+    "LivingSpace": 181,
+    "ManagerName": 181,
+    "MarketType": 181,
+    "NewDevelopmentId": 181,
+    "OperationType": 181,
+    "Price": 181,
+    "PropertyRights": 181,
+    "RoomType": 181,
+    "Rooms": 181,
+    "Square": 181,
+    "Status": 181
   },
   "parameter_catalog": [
     {
@@ -7755,181 +7755,6 @@
         "Square": "42.66",
         "Decoration": "Без отделки",
         "Floor": "20",
-        "Status": "Квартира",
-        "MarketType": "Новостройка",
-        "NewDevelopmentId": "3379674",
-        "Rooms": "1",
-        "BuiltYear": "2027",
-        "KitchenSpace": "10.86",
-        "LivingSpace": "17.4",
-        "Floors": "22",
-        "HouseType": "Монолитно-кирпичный",
-        "AdStatus": "Free"
-      },
-      "source_description": "ЖК Новый Горизонт 4 дом! <br> <br><br><br>▪️ Приятные цены  <br><br>▪️ 5 квартир на этаже  <br><br>▪️ Комфортные планировки  <br><br>▪️ 2 комн. квартиры с прекрасными видовыми характеристиками  <br><br>▪️ Абсолютное отсутствие студий  <br><br>▪️ Размещение инфраструктуры на 1ом этаже",
-      "excluded_from_feed": false
-    },
-    {
-      "id": "11924335",
-      "house_id": "3379674",
-      "house": "Дом 4",
-      "rooms": "1",
-      "area": "42.66",
-      "floor": "21",
-      "floors": "22",
-      "price": "5332500",
-      "decoration": "Без отделки",
-      "plan_id": "plan-7b193023d85a",
-      "card_version": "ec8f8389ba63dbd5",
-      "image": "https://feed-api.indigo-dm.ru/media/projects/novyy-gorizont/previews/11924335.webp",
-      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/novyy-gorizont/thumbnails/11924335.webp",
-      "final_image": "https://feed-api.indigo-dm.ru/media/projects/novyy-gorizont/images/11924335.png",
-      "promotion": null,
-      "source_images": [
-        {
-          "id": "src-edf1bde12a37",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/62fba704c88b5.jpg",
-          "position": 1
-        },
-        {
-          "id": "src-9a6d563e8b80",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/8bf751f9628c096422e760e3a00ad483.jpg",
-          "position": 2
-        },
-        {
-          "id": "src-789df0983ac5",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287752b5bdc6.jpg",
-          "position": 3
-        },
-        {
-          "id": "src-c171c42b470d",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287756b661fa.jpg",
-          "position": 4
-        },
-        {
-          "id": "src-c0e35a50e7a8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287758230bab.jpg",
-          "position": 5
-        },
-        {
-          "id": "src-f3dab7ff7fd7",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287759bb0c47.jpg",
-          "position": 6
-        },
-        {
-          "id": "src-88f1dd8da582",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc0878060.jpg",
-          "position": 7
-        },
-        {
-          "id": "src-48ba4aab152e",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc2aeaab2.jpg",
-          "position": 8
-        },
-        {
-          "id": "src-c3f2cb3b6179",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/6450cdea235cb.jpg",
-          "position": 9
-        }
-      ],
-      "feed_images": [
-        {
-          "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/novyy-gorizont/images/11924335/ec8f8389ba63dbd5.png",
-          "kind": "generated"
-        },
-        {
-          "id": "src-edf1bde12a37",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/62fba704c88b5.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-9a6d563e8b80",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/8bf751f9628c096422e760e3a00ad483.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-789df0983ac5",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287752b5bdc6.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-c171c42b470d",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287756b661fa.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-c0e35a50e7a8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287758230bab.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-f3dab7ff7fd7",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6287759bb0c47.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-88f1dd8da582",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc0878060.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-48ba4aab152e",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/6385cc2aeaab2.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-c3f2cb3b6179",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/6450cdea235cb.jpg",
-          "kind": "source"
-        }
-      ],
-      "feed_parameters": {},
-      "avito_section": {},
-      "housing_group": {
-        "key": "d08cc6a1176b3aead3eeaab9a24e48cbb6c69a03b3b28a1352068df566e77f20"
-      },
-      "source_tags": [
-        "AdStatus",
-        "Address",
-        "BalconyOrLoggiaMulti",
-        "BuiltYear",
-        "Category",
-        "ContactMethod",
-        "ContactPhone",
-        "Decoration",
-        "Description",
-        "Floor",
-        "Floors",
-        "HouseType",
-        "Id",
-        "KitchenSpace",
-        "LivingSpace",
-        "ManagerName",
-        "MarketType",
-        "NewDevelopmentId",
-        "OperationType",
-        "Price",
-        "PropertyRights",
-        "RoomType",
-        "Rooms",
-        "Square",
-        "Status"
-      ],
-      "source_values": {
-        "Id": "11924335",
-        "ContactMethod": "По телефону и в сообщениях",
-        "ManagerName": "Отдел продаж",
-        "ContactPhone": "+7 (999) 449-90-80",
-        "Category": "Квартиры",
-        "OperationType": "Продам",
-        "PropertyRights": "Застройщик",
-        "Address": "Ростов-на-Дону, Ростовская область, Тибетская",
-        "Description": "ЖК Новый Горизонт 4 дом! <br> <br><br><br>▪️ Приятные цены  <br><br>▪️ 5 квартир на этаже  <br><br>▪️ Комфортные планировки  <br><br>▪️ 2 комн. квартиры с прекрасными видовыми характеристиками  <br><br>▪️ Абсолютное отсутствие студий  <br><br>▪️ Размещение инфраструктуры на 1ом этаже",
-        "Price": "5332500",
-        "Square": "42.66",
-        "Decoration": "Без отделки",
-        "Floor": "21",
         "Status": "Квартира",
         "MarketType": "Новостройка",
         "NewDevelopmentId": "3379674",
