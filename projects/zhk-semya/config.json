@@ -33,7 +33,7 @@
     "background_render": "render-facade.webp",
     "show_key_render": true,
     "show_house_badge": false,
-    "show_decoration": true,
+    "show_decoration": false,
     "show_logo_panel": false,
     "palette": [
       {
