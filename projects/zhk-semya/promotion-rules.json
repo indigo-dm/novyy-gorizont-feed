@@ -69,7 +69,110 @@
   },
   "parameter_settings": {
     "lot_values": {},
-    "bulk_rules": []
+    "bulk_rules": [
+      {
+        "id": "parameter-rule-1797942277937",
+        "name": "Отделка",
+        "enabled": true,
+        "values": {
+          "Decoration": "Предчистовая"
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
+      },
+      {
+        "id": "parameter-rule-1797942295004",
+        "name": "Двор",
+        "enabled": true,
+        "values": {
+          "Courtyard": [
+            "Закрытая территория",
+            "Детская площадка",
+            "Спортивная площадка"
+          ]
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
+      },
+      {
+        "id": "parameter-rule-1797942349228",
+        "name": "Пассажирские лифты",
+        "enabled": true,
+        "values": {
+          "PassengerElevator": "1"
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
+      },
+      {
+        "id": "parameter-rule-1797942351740",
+        "name": "Грузовые лифты",
+        "enabled": true,
+        "values": {
+          "FreightElevator": "1"
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
+      },
+      {
+        "id": "parameter-rule-1797942418025",
+        "name": "Этажность",
+        "enabled": true,
+        "values": {
+          "Floors": "19"
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
+      },
+      {
+        "id": "parameter-rule-1797943172994",
+        "name": "Парковка",
+        "enabled": true,
+        "values": {
+          "Parking": [
+            "Открытая во дворе"
+          ]
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
+      }
+    ]
   },
   "material_settings": {
     "logo": "logo.svg",
