@@ -162,6 +162,23 @@ jobs:
           FEED_ASSET_PUBLIC_ROOT: https://feed-api.indigo-dm.ru/media
         run: python src/build_all.py
 
+      - name: Commit Orion publication on SpaceWeb through VPS
+        id: primary
+        if: steps.build.outputs.skip_publish != 'true' && (inputs.project == 'orion' || github.event.client_payload.project == 'orion' || (!inputs.project && !github.event.client_payload.project && hashFiles('site/projects/orion/avito.xml') != ''))
+        continue-on-error: true
+        env:
+          AWS_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
+          AWS_ACCESS_KEY_ID: ${{ secrets.ORION_SPACEWEB_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.ORION_SPACEWEB_SECRET_ACCESS_KEY }}
+          ORION_DELIVERY_MAC: ${{ secrets.ORION_DELIVERY_MAC }}
+        run: |
+          python -m pip install --quiet boto3==1.45.2
+          python src/orion_primary.py
+
+      - name: Report degraded publication
+        if: steps.primary.outcome == 'failure'
+        run: echo "::warning::Orion primary unavailable. Publishing via Cloudflare backup."
+
       - name: Publish changed project files to Cloudflare R2
         if: steps.build.outputs.skip_publish != 'true'
         env:
