@@ -322,8 +322,8 @@ def main():
             for label, field in (("Актуальные данные", "active_bytes"), ("Старые версии", "inactive_bytes")):
                 summary.write(f"- {label} — {report[field] / 1048576:.2f} МиБ\n")
             summary.write(f"- Весь бакет — {report['bucket_bytes']/1048576:.2f} МиБ.\n")
-    if report["bucket_bytes"] >= 800_000_000:
-        print("::warning::SpaceWeb bucket exceeds 800 MB. Check the test bucket quota.")
+    if report["bucket_bytes"] >= 16_000_000_000:
+        print("::warning::SpaceWeb bucket usage has reached 16 GB. Check the 20 GB bucket quota.")
 
 
 if __name__ == "__main__":
