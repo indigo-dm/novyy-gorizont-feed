@@ -28,16 +28,23 @@ def publish(mirror):
             name = prefix.split("-")[0]
             paths["/data/projects/orion/"+("yandex-realty" if name=="realty" else name)+"."+ext] = meta[ext+"_key"]
     existing = index(client,bucket,PREFIX)
+    # A previous verified copy can be reused only with its original size and ETag.
+    state_key = "delivery/v1/state-orion.json"
+    previous = {}
+    if index(client,bucket,state_key).get(state_key):
+        previous = json.loads(get(client,bucket,state_key)[0])
     now = int(time.time())
 
     def stage(sha):
         entry = distinct[sha]
         key = PREFIX+sha
-        if key not in existing or existing[key][1] != entry["source"][1]:
+        reused = key in existing and existing[key] == previous.get("verified",{}).get(sha)
+        reused = reused and existing[key][1] == entry["source"][1]
+        if key not in existing or existing[key][1] != entry["source"][1] or (not reused and sha in previous.get("verified",{})):
             body = mirror.restore(entry)[0]
             client.put_object(Bucket=bucket, Key=key, Body=body, ContentType="application/octet-stream", CacheControl="private, no-store")
         # Verify the serving copy independently of encryption and provider ETags.
-        if digest(get(client,bucket,key)[0]) != sha:
+        if (not reused or os.environ.get("FULL_AUDIT")=="true") and digest(get(client,bucket,key)[0]) != sha:
             raise ValueError("Invalid serving copy")
         return client.generate_presigned_url("get_object",Params={"Bucket":bucket,"Key":key},ExpiresIn=TTL)
 
@@ -65,4 +72,22 @@ def publish(mirror):
             if attempt==2:
                 raise
             time.sleep(3)
+    stored = index(client,bucket,PREFIX)
+    retired = {}
+    for key, meta in stored.items():
+        sha = key[len(PREFIX):]
+        if sha in distinct or not re.fullmatch("[0-9a-f]{64}",sha):
+            continue
+        mark = previous.get("retired",{}).get(sha)
+        if not mark or mark["meta"] != meta:
+            mark = {"meta":meta,"since":now}
+        # Only disposable serving copies, never user uploads or encrypted backups.
+        if now-mark["since"] > TTL+86400 and os.environ.get("CLEANUP_SHADOW")=="true":
+            if mirror.current()[1] != revision or digest(get(client,bucket,key)[0]) != sha:
+                raise ValueError("Serving generation changed")
+            client.delete_object(Bucket=bucket,Key=key)
+        else:
+            retired[sha] = mark
+    state = {"verified":{sha:stored[PREFIX+sha] for sha in distinct},"retired":retired}
+    client.put_object(Bucket=bucket,Key=state_key,Body=json.dumps(state).encode())
     print("Orion delivery verified",len(rows),"paths",len(distinct),"objects",len(payload),"index bytes")
