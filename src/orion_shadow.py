@@ -304,16 +304,17 @@ def main():
 
     source = client("R2", "https://a9cba5f7aab40d0c2af7d11c14d59811.r2.cloudflarestorage.com", "auto")
     target = client("SPACEWEB", "https://s3.regru.cloud", "us-east-1")
-    mirror = Mirror(source, target, "indigo-orion-test-261217", secret)
+    mirror = Mirror(source, target, "indigo-feed-studio", secret)
     started = time.monotonic()
     report = mirror.sync(audit=env.get("FULL_AUDIT") == "true",
                          cleanup=env.get("CLEANUP_SHADOW") == "true")
+    report["bucket"] = mirror.target[1]
     report["bucket_bytes"] = sum(row[1] for row in index(*mirror.target, "").values())
     report["seconds"] = round(time.monotonic()-started, 1)
     print(json.dumps(report))
     if "GITHUB_STEP_SUMMARY" in env:
         with open(env["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
-            summary.write(f"### {PROJECT} · копия в SpaceWeb\n\n")
+            summary.write(f"### {PROJECT} · SpaceWeb · {report['bucket']}\n\n")
             summary.write(f"Каналов — {report['channels']}. Файлов — {report['files']}. "
                           f"Повторно использовано — {report['reused']}. "
                           f"Новых объектов — {report['uploaded']}. Время — {report['seconds']} с.\n\n")

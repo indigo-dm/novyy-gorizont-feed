@@ -40,7 +40,7 @@ jobs:
           python-version: "3.12"
       - name: Install shadow dependencies
         run: python -m pip install boto3==1.45.2 cryptography==51.0.1
-      - name: Copy project and verify encrypted objects
+      - name: Sync indigo-feed-studio and verify encrypted objects
         env:
           AWS_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
           ORION_SHADOW_ENABLED: ${{ vars.ORION_SHADOW_ENABLED }}
