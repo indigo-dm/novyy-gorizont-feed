@@ -1,3 +1,5 @@
+HOUSE_TYPES = ["Кирпичный", "Панельный", "Блочный", "Монолитный", "Монолитно-кирпичный"]
+
 PARAMETER_CATALOG = [
     {"tag": "Floors", "name": "Этажность", "kind": "text", "supported": True},
     {"tag": "Price", "name": "Цена", "kind": "text", "supported": True},
@@ -109,6 +111,13 @@ PARAMETER_CATALOG = [
         "name": "Тип комнат",
         "kind": "multi",
         "values": ["Изолированные", "Смежные"],
+        "supported": True,
+    },
+    {
+        "tag": "HouseType",
+        "name": "Тип дома",
+        "kind": "select",
+        "values": HOUSE_TYPES,
         "supported": True,
     },
     {

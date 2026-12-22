@@ -149,9 +149,12 @@ for value in ("https://example.com/video/123", "http://vkvideo.ru/video-123_456"
     else:
         raise AssertionError(f"VideoURL accepted an unsupported URL: {value}")
 
+assert catalog["HouseType"]["values"] == ["Кирпичный", "Панельный", "Блочный", "Монолитный", "Монолитно-кирпичный"]
+for house_type in catalog["HouseType"]["values"]:
+    assert parameter_value("HouseType", house_type, "HouseType") == house_type
 assert catalog["Decoration"]["values"] == ["Без отделки", "Предчистовая", "Чистовая"]
 assert catalog["ContactPhone"]["kind"] == "text"
-for tag, bad in [("Decoration", "Другое"), ("ContactPhone", ""), ("ContactPhone", "телефон")]:
+for tag, bad in [("HouseType", ""), ("HouseType", "Другой"), ("HouseType", ["Блочный"]), ("Decoration", "Другое"), ("ContactPhone", ""), ("ContactPhone", "телефон")]:
     try:
         parameter_value(tag, bad, tag)
     except ValueError:
@@ -161,14 +164,16 @@ for tag, bad in [("Decoration", "Другое"), ("ContactPhone", ""), ("Contact
 
 settings = parameter_settings({
     "bulk_rules": [{"id": "test", "include_ids": ["1", "2"], "values": {
-        "Decoration": "Предчистовая", "ContactPhone": "+7 (900) 000-00-01",
+        "HouseType": "Монолитно-кирпичный", "Decoration": "Предчистовая", "ContactPhone": "+7 (900) 000-00-01",
         "Description": "{{Decoration}} {{decoration}} {{ContactPhone}}",
     }}],
-    "lot_values": {"2": {"Decoration": "Чистовая", "ContactPhone": "89000000002"}},
+    "lot_values": {"2": {"HouseType": "Блочный", "Decoration": "Чистовая", "ContactPhone": "89000000002"}},
 }, set())
 source = ET.fromstring("<Ads>" + "".join(
     f"<Ad><Id>{i}</Id><ContactPhone>89000000000</ContactPhone><Decoration>Без отделки</Decoration></Ad>"
     for i in range(1, 4)) + "</Ads>")
+for ad in list(source)[1:]:
+    ET.SubElement(ad, "HouseType").text = "Панельный"
 items = []
 for i in ("1", "2", "3"):
     lot = dict(id=i, rooms="1", area="45", feed_images=[])
@@ -182,8 +187,9 @@ with tempfile.TemporaryDirectory() as tmp:
     write_feed(source, {a.findtext("Id"): a for a in source}, items, path)
     ads = ET.parse(path).findall("Ad")
     assert [a.findtext("ContactPhone") for a in ads] == ["+7 (900) 000-00-01", "89000000002", "89000000000"]
+    assert [a.findtext("HouseType") for a in ads] == ["Монолитно-кирпичный", "Блочный", "Панельный"]
     assert [a.findtext("Decoration") for a in ads] == ["Предчистовая", "Чистовая", "Без отделки"]
     assert ads[1].findtext("Description") == "Чистовая Чистовая 89000000002"
-    assert all(len(a.findall(tag)) == 1 for a in ads for tag in ("ContactPhone", "Decoration"))
+    assert all(len(a.findall(tag)) == 1 for a in ads for tag in ("ContactPhone", "Decoration", "HouseType"))
 
 print({"parameter_catalog": True, "parameter_validation": True})

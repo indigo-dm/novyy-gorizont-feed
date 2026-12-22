@@ -11,6 +11,8 @@ from datetime import date
 from pathlib import Path
 from urllib.parse import urlparse
 
+from parameter_catalog import HOUSE_TYPES
+
 
 ROOT = Path(__file__).resolve().parents[1]
 MAX_SETTINGS_JSON_CHARS = 2_000_000
@@ -32,6 +34,7 @@ ALLOWED_PARAMETERS = {
     "KitchenSpace",
     "LivingSpace",
     "RoomType",
+    "HouseType",
     "Decoration",
     "ContactPhone",
     "ContactMethod",
@@ -252,6 +255,11 @@ def parameter_value(tag: str, value: object, name: str) -> object:
         if not re.fullmatch(r"\+?[0-9 ()-]+", phone) or not 7 <= sum(c.isdigit() for c in phone) <= 15:
             raise ValueError(f"{name}: проверьте контактный телефон")
         return phone
+    if tag == "HouseType":
+        result = str(value).strip()
+        if result not in HOUSE_TYPES:
+            raise ValueError(f"{name}: выберите тип дома из списка")
+        return result
     if tag == "Decoration":
         result = str(value).strip()
         if result not in {"Без отделки", "Предчистовая", "Чистовая"}:
