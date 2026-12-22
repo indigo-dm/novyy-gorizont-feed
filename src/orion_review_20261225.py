@@ -23,7 +23,7 @@ def fetch(path):
 
 def result(run):
     jobs = json.loads(fetch(f"runs/{run['id']}/jobs"))["jobs"]
-    job = next(j for j in jobs if j["name"] == "mirror")
+    job = next(j for j in jobs if j["name"] in ("mirror", "mirror (orion)"))
     for line in reversed(fetch(f"jobs/{job['id']}/logs").decode("utf8", "replace").splitlines()):
         start = line.find('{"project": "orion"')
         if start >= 0:

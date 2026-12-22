@@ -10,7 +10,7 @@ from unittest.mock import patch
 import uuid
 
 from cryptography.exceptions import InvalidTag
-from orion_shadow import (Mirror, CHANNELS, DATA, MEDIA, MANIFEST, ROOT, PROJECT_FILES,
+from orion_shadow import (PROJECT, RETENTION, BLOB, Mirror, CHANNELS, DATA, MEDIA, MANIFEST, ROOT, PROJECT_FILES,
                           ClientError, main)
 
 FIXTURE = Path(sys.argv.pop(1)) if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else None
@@ -44,6 +44,13 @@ class Memory:
         self.reads.append(Key)
         return {**self.head_object(Bucket, Key), "Body": io.BytesIO(self.items[Key])}
 
+    def delete_objects(self, Bucket, Delete):
+        assert Bucket == "sandbox"
+        for row in Delete["Objects"]:
+            assert row["Key"].startswith(BLOB)
+            del self.items[row["Key"]]
+        return {}
+
     def put_object(self, Bucket, Key, Body, IfMatch=None, IfNoneMatch=None, **kw):
         assert Key.startswith(ROOT)
         if self.before_put:
@@ -67,7 +74,7 @@ class ShadowTests(unittest.TestCase):
         f[MEDIA[1]+"library/unassigned.jpg"] = b"user-upload"
         f["uploads/other/private.jpg"] = b"other object"
         f["published/projects/orion-other/avito.xml"] = b"other object"
-        f["platform-maps/orion.json"] = b"{}"
+        f[f"platform-maps/{PROJECT}.json"] = b"{}"
         if FIXTURE:
             f[DATA+"avito.xml"] = (FIXTURE/"stage4-output/avito.xml").read_bytes()
             for path in (FIXTURE/"full3/work/orion/output").glob("*/*"):
@@ -76,7 +83,7 @@ class ShadowTests(unittest.TestCase):
                 f[MEDIA[1]+"library/"+path.name] = path.read_bytes()
         for (ptr, (prefix, ext)), name in zip(CHANNELS.items(), ("direct", "yrl", "cian", "domclick")):
             key = prefix + str(uuid.uuid4()) + "." + ext
-            f[ptr] = json.dumps({"project": "orion", "source_etag": self.src.tag(DATA+"avito.xml"),
+            f[ptr] = json.dumps({"project": PROJECT, "source_etag": self.src.tag(DATA+"avito.xml"),
                                  ext+"_key": key}).encode()
             f[key] = (FIXTURE/"stage4-output"/(name+"."+ext)).read_bytes() if FIXTURE else name.encode()
 
@@ -155,7 +162,7 @@ class ShadowTests(unittest.TestCase):
     def test_refuse_foreign_channel_and_stale_feed(self):
         ptr = next(iter(CHANNELS))
         item = json.loads(self.files[ptr])
-        item["csv_key"] = item["csv_key"].replace("orion/", "other/")
+        item["csv_key"] = item["csv_key"].replace(PROJECT + "/", "other/")
         self.files[ptr] = json.dumps(item).encode()
         with self.assertRaises(ValueError):
             self.m.sync()
@@ -164,6 +171,73 @@ class ShadowTests(unittest.TestCase):
         self.files[DATA+"avito.xml"] = b"replacement"
         with self.assertRaises(ValueError):
             self.m.sync()
+
+    def test_retention_and_uploads(self):
+        self.m.sync()
+        files, _ = self.m.current()
+        card = MEDIA[0]+"images/1.png"
+        upload = MEDIA[1]+"library/unassigned.jpg"
+        obsolete = BLOB + files[card]["sha256"]
+        protected = BLOB + files[upload]["sha256"]
+        self.files[card] = b"changed"
+        del self.files[upload]
+        self.dst.items[BLOB+"not-a-blob"] = b"keep"
+        self.dst.items["shadow/v1/other/blobs/"+"a"*64] = b"other"
+        before = self.files.copy()
+        with patch("orion_shadow.time.time", return_value=100):
+            assert self.m.sync(cleanup=True)["stale_count"] == 1
+        with patch("orion_shadow.time.time", return_value=99+RETENTION):
+            assert not self.m.sync(cleanup=True)["deleted"]
+        with patch("orion_shadow.time.time", return_value=101+RETENTION):
+            assert self.m.sync()["eligible"] == 1
+            keep = set(self.dst.items) - {obsolete}
+            report = self.m.sync(cleanup=True)
+            assert report["deleted"] == 1 and report["inactive_bytes"] > 0
+            assert set(self.dst.items) == keep and protected in keep
+            assert self.files == before
+            assert not self.m.sync(cleanup=True)["deleted"]
+
+    def test_reactivated_and_shared_blob(self):
+        self.m.sync()
+        card = MEDIA[0]+"images/1.png"
+        copy = MEDIA[0]+"images/2.png"
+        self.files[copy] = self.files[card]
+        self.files[card] = b"changed"
+        assert not self.m.sync(cleanup=True)["stale_count"]
+        del self.files[copy]
+        with patch("orion_shadow.time.time", return_value=10):
+            assert self.m.sync(cleanup=True)["stale_count"] == 1
+        self.files[card] = b"old"
+        assert not self.m.sync(cleanup=True)["deleted"]
+        self.files[card] = b"changed"
+        assert not self.m.sync(cleanup=True)["deleted"]
+
+    def test_cleanup_rejects_races_and_partial_failure(self):
+        self.m.sync()
+        self.files[DATA+"settings.json"] = b"new"
+        with patch("orion_shadow.time.time", return_value=10):
+            self.m.sync(cleanup=True)
+        doc, etag = self.m.manifest()
+        candidates = {sha: row["meta"] for sha, row in doc["retired"].items()}
+        before = self.dst.items.copy()
+        with self.assertRaises(ValueError):
+            self.m.collect(candidates, "wrong-revision")
+        with self.assertRaises(ValueError):
+            self.m.collect({"../other": []}, etag)
+        with patch.object(self.dst, "delete_objects", return_value={"Errors": [{"Code": "Denied"}]}):
+            with self.assertRaises(ValueError):
+                self.m.sync(cleanup=True)
+        assert before == self.dst.items
+        assert self.m.sync(cleanup=True)["deleted"] == 1
+
+    def test_cleanup_refuses_unknown_payload(self):
+        blob = BLOB + "a"*64
+        self.dst.items[blob] = b"foreign payload"*4
+        with patch("orion_shadow.time.time", return_value=10):
+            self.m.sync(cleanup=True)
+        with self.assertRaises(InvalidTag):
+            self.m.sync(cleanup=True)
+        self.assertIn(blob, self.dst.items)
 
     def test_default_off(self):
         with patch.dict(os.environ, {}, clear=True), patch("orion_shadow.boto3.client") as client:

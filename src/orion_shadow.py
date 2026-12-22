@@ -25,6 +25,8 @@ DATA = f"published/projects/{PROJECT}/"
 MEDIA = (f"media/projects/{PROJECT}/", f"uploads/{PROJECT}/", f"projects/{PROJECT}/assets/")
 ROOT = f"shadow/v1/{PROJECT}/"
 MANIFEST = ROOT + "current.enc"
+RETENTION = 24 * 60 * 60
+BLOB = ROOT + "blobs/"
 CHANNELS = {
     DATA + "yandex-feed.json": (f"yandex-feeds/{PROJECT}/files/", "csv"),
     **{f"{name}-feeds/{PROJECT}/current.json": (f"{name}-feeds/{PROJECT}/files/", "xml")
@@ -113,17 +115,62 @@ class Mirror:
         client.put_object(Bucket=bucket, Key=key, Body=payload, ContentType="application/octet-stream",
                           CacheControl="no-store", **condition)
 
-    def current(self):
+    def manifest(self):
         try:
             raw, etag, _ = get(*self.target, MANIFEST)
         except ClientError as error:
             if error.response["Error"]["Code"] != "NoSuchKey":
                 raise
-            return {}, None
+            return {"files": {}}, None
         doc = json.loads(self.decode(MANIFEST, raw))
         if doc["project"] != PROJECT or doc["version"] != 1:
             raise ValueError("Unknown manifest")
+        return doc, etag
+
+    def current(self):
+        doc, etag = self.manifest()
         return doc["files"], etag
+
+    def collect(self, candidates, revision):
+        # The Actions concurrency group is the sole writer for this prefix.
+        # Fail closed on any change to the committed generation or stale blobs.
+        client, bucket = self.target
+        def authenticate(sha):
+            key = BLOB + sha
+            raw, etag, _ = get(client, bucket, key)
+            if [etag, len(raw)] != candidates[sha] or digest(self.decode(key, raw)) != sha:
+                raise ValueError("Unrecognised shadow object")
+
+        keys = sorted(candidates)
+        for pos in range(0, len(keys), 100):
+            batch = keys[pos:pos + 100]
+            stored = index(client, bucket, BLOB)
+            doc, current = self.manifest()
+            if not revision or current != revision:
+                raise ValueError("Manifest changed before cleanup")
+            live = {entry["sha256"] for entry in doc["files"].values()}
+            for sha in batch:
+                if (not re.fullmatch("[0-9a-f]{64}", sha) or sha in live
+                        or sha in doc["protected"] or stored.get(BLOB + sha) != candidates[sha]
+                        or doc["retired"][sha]["meta"] != candidates[sha]
+                        or time.time() - doc["retired"][sha]["since"] < RETENTION):
+                    raise ValueError("Unsafe cleanup candidate")
+            if any(stored.get(BLOB + e["sha256"]) != e["target"] for e in doc["files"].values()):
+                raise ValueError("Missing live object before cleanup")
+            with ThreadPoolExecutor(max_workers=5) as pool:
+                list(pool.map(authenticate, batch))
+            if self.manifest()[1] != revision:
+                raise ValueError("Manifest changed during verification")
+            response = client.delete_objects(Bucket=bucket, Delete={
+                "Objects": [{"Key": BLOB + sha} for sha in batch], "Quiet": True})
+            if response.get("Errors"):
+                raise ValueError("SpaceWeb declined cleanup")
+        remaining = index(client, bucket, BLOB)
+        if any(BLOB + sha in remaining for sha in candidates):
+            raise ValueError("SpaceWeb cleanup incomplete")
+        if self.manifest()[1] != revision:
+            raise ValueError("Manifest changed during cleanup")
+        return remaining
 
     def restore(self, entry):
         key = ROOT + "blobs/" + entry["sha256"]
@@ -133,8 +180,9 @@ class Mirror:
             raise ValueError("Shadow checksum mismatch")
         return data, [etag, len(raw)]
 
-    def sync(self, audit=False):
-        old, revision = self.current()
+    def sync(self, audit=False, cleanup=False):
+        prior, revision = self.manifest()
+        old = prior["files"]
         files = inventory(*self.source)
         blobs = index(*self.target, ROOT + "blobs/")
         result, changes = {}, {}
@@ -190,15 +238,44 @@ class Mirror:
             raise ValueError("Shadow objects changed before commit")
         if inventory(*self.source) != files:
             raise ValueError("Project changed during copy; repeat sync")
-        if result != old:
-            doc = {"version": 1, "project": PROJECT, "files": result}
+        active = {BLOB + e["sha256"] for e in result.values()}
+        # Keep uploads and project assets even if a later source listing omits them.
+        protected = set(prior.get("protected", []))
+        for entries in (old, result):
+            protected.update(e["sha256"] for k, e in entries.items()
+                             if k.startswith((MEDIA[1], MEDIA[2], MEDIA[0] + "assets/")))
+        retired, candidates = {}, {}
+        now = int(time.time())
+        for key, meta in stored.items():
+            if key in active or not key.startswith(BLOB):
+                continue
+            sha = key[len(BLOB):]
+            if sha in protected or not re.fullmatch("[0-9a-f]{64}", sha):
+                continue
+            mark = prior.get("retired", {}).get(sha)
+            if not mark or mark["meta"] != meta:
+                mark = {"since": now, "meta": meta}
+            elif now - mark["since"] >= RETENTION:
+                candidates[sha] = meta
+            retired[sha] = mark
+        doc = {"version": 1, "project": PROJECT, "files": result,
+               "protected": sorted(protected), "retired": retired}
+        if doc != prior:
             self.put(MANIFEST, json.dumps(doc, sort_keys=True).encode(), revision)
-        if self.current()[0] != result:
+        verified, committed = self.manifest()
+        if verified != doc:
             raise ValueError("Manifest verification failed")
-        active = {ROOT + "blobs/" + e["sha256"] for e in result.values()}
-        stale = {key: meta for key, meta in stored.items()
-                 if key not in active and re.fullmatch(re.escape(ROOT + "blobs/") + "[0-9a-f]{64}", key)}
-        return dict(project=PROJECT, stale_count=len(stale), files=len(result), reused=len(files)-len(pending),
+        removed = {}
+        if cleanup and candidates:
+            if inventory(*self.source) != files:
+                raise ValueError("Publication changed before cleanup")
+            stored = self.collect(candidates, committed)
+            if any(stored.get(BLOB + e["sha256"]) != e["target"] for e in result.values()):
+                raise ValueError("Incomplete copy after cleanup")
+            removed = candidates
+        return dict(project=PROJECT, files=len(result), reused=len(files)-len(pending),
+                    stale_count=len(retired)-len(removed), eligible=len(candidates),
+                    deleted=len(removed), freed_bytes=sum(meta[1] for meta in removed.values()),
                     active_bytes=sum(stored[key][1] for key in active),
                     inactive_bytes=sum(row[1] for key, row in stored.items()
                                        if key.startswith(ROOT + "blobs/") and key not in active),
@@ -229,7 +306,9 @@ def main():
     target = client("SPACEWEB", "https://s3.regru.cloud", "us-east-1")
     mirror = Mirror(source, target, "indigo-orion-test-261217", secret)
     started = time.monotonic()
-    report = mirror.sync(audit=env.get("FULL_AUDIT") == "true")
+    report = mirror.sync(audit=env.get("FULL_AUDIT") == "true",
+                         cleanup=env.get("CLEANUP_SHADOW") == "true")
+    report["bucket_bytes"] = sum(row[1] for row in index(*mirror.target, "").values())
     report["seconds"] = round(time.monotonic()-started, 1)
     print(json.dumps(report))
     if "GITHUB_STEP_SUMMARY" in env:
@@ -238,10 +317,13 @@ def main():
             summary.write(f"Каналов — {report['channels']}. Файлов — {report['files']}. "
                           f"Повторно использовано — {report['reused']}. "
                           f"Новых объектов — {report['uploaded']}. Время — {report['seconds']} с.\n\n")
+            summary.write(f"Ожидают очистки через 24 ч — {report['stale_count']}. Удалено — {report['deleted']}. "
+                          f"Освобождено — {report['freed_bytes']/1048576:.2f} МиБ.\n\n")
             for label, field in (("Актуальные данные", "active_bytes"), ("Старые версии", "inactive_bytes")):
                 summary.write(f"- {label} — {report[field] / 1048576:.2f} МиБ\n")
-    if report["active_bytes"] + report["inactive_bytes"] >= 800_000_000:
-        print("::warning::Project shadow exceeds 800 MB. Check the test bucket quota.")
+            summary.write(f"- Весь бакет — {report['bucket_bytes']/1048576:.2f} МиБ.\n")
+    if report["bucket_bytes"] >= 800_000_000:
+        print("::warning::SpaceWeb bucket exceeds 800 MB. Check the test bucket quota.")
 
 
 if __name__ == "__main__":
