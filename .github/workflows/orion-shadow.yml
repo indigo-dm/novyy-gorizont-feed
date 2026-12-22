@@ -49,6 +49,7 @@ jobs:
           SPACEWEB_ACCESS_KEY_ID: ${{ secrets.ORION_SPACEWEB_ACCESS_KEY_ID }}
           SPACEWEB_SECRET_ACCESS_KEY: ${{ secrets.ORION_SPACEWEB_SECRET_ACCESS_KEY }}
           ORION_SHADOW_KEY: ${{ secrets.ORION_SHADOW_KEY }}
+          ORION_DELIVERY_MAC: ${{ matrix.project == 'orion' && secrets.ORION_DELIVERY_MAC || '' }}
           CLEANUP_SHADOW: 'true'
           SHADOW_PROJECT: ${{ matrix.project }}
           FULL_AUDIT: ${{ inputs.audit }}

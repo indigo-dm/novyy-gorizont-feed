@@ -308,6 +308,9 @@ def main():
     started = time.monotonic()
     report = mirror.sync(audit=env.get("FULL_AUDIT") == "true",
                          cleanup=env.get("CLEANUP_SHADOW") == "true")
+    if PROJECT == "orion" and env.get("ORION_DELIVERY_MAC"):
+        from orion_delivery import publish
+        publish(mirror)
     report["bucket"] = mirror.target[1]
     report["bucket_bytes"] = sum(row[1] for row in index(*mirror.target, "").values())
     report["seconds"] = round(time.monotonic()-started, 1)
