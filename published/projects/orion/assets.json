@@ -5,19 +5,6 @@
   "upload_service_url": "https://feed-api.indigo-dm.ru",
   "items": [
     {
-      "key": "asset-1f87bc35b802",
-      "name": "Ключевой рендер",
-      "description": "Главное изображение проекта в левой части макета.",
-      "filename": "key-render.jpg",
-      "required": true,
-      "exists": true,
-      "url": "https://feed-api.indigo-dm.ru/media/projects/orion/assets/key-render.jpg",
-      "active_for": [
-        "key_render"
-      ],
-      "uploaded": false
-    },
-    {
       "key": "asset-543c056bebe6",
       "name": "Логотип",
       "description": "Основной логотип объекта для брендированных карточек.",
@@ -29,6 +16,30 @@
         "logo"
       ],
       "uploaded": true
+    },
+    {
+      "key": "asset-07ca79db6688",
+      "name": "Ключевой рендер",
+      "description": "Главное изображение проекта в левой части макета.",
+      "filename": "uploads/mat-mxwuqvms-1e7d50a863-orion-winter.png",
+      "required": true,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/orion/assets/uploads/mat-mxwuqvms-1e7d50a863-orion-winter.png",
+      "active_for": [
+        "key_render"
+      ],
+      "uploaded": true
+    },
+    {
+      "key": "asset-1f87bc35b802",
+      "name": "Key Render",
+      "description": "Загруженный фирменный материал объекта.",
+      "filename": "key-render.jpg",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/orion/assets/key-render.jpg",
+      "active_for": [],
+      "uploaded": false
     },
     {
       "key": "asset-329bd8bf7d98",
@@ -99,7 +110,7 @@
   ],
   "current": {
     "logo": "uploads/mat-mv98xebb-5355b70af7-mask-group.png",
-    "key_render": "key-render.jpg",
+    "key_render": "uploads/mat-mxwuqvms-1e7d50a863-orion-winter.png",
     "background_render": ""
   },
   "brand": {
