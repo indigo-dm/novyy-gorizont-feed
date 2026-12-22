@@ -1,0 +1,27 @@
+name: Verify SpaceWeb bucket transfer
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/spaceweb-transfer.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: spaceweb-bucket-transfer
+jobs:
+  transfer:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python -m pip install boto3==1.45.2
+      - name: Transfer and verify
+        env:
+          AWS_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
+          OLD_ID: ${{ secrets.ORION_SPACEWEB_ACCESS_KEY_ID }}
+          OLD_SECRET: ${{ secrets.ORION_SPACEWEB_SECRET_ACCESS_KEY }}
+          NEW_ID: ${{ secrets.FEED_SPACEWEB_ACCESS_KEY_ID }}
+          NEW_SECRET: ${{ secrets.FEED_SPACEWEB_SECRET_ACCESS_KEY }}
+        run: python src/spaceweb_transfer.py
