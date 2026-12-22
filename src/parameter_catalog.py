@@ -1,4 +1,5 @@
 PARAMETER_CATALOG = [
+    {"tag": "Floors", "name": "Этажность", "kind": "text", "supported": True},
     {"tag": "Price", "name": "Цена", "kind": "text", "supported": True},
     {
         "tag": "Description",

@@ -48,6 +48,28 @@ def test_housing_mapping():
 
 test_housing_mapping()
 
+floor_lot = dict(lots[0], floor="9", source_values={"Floors": "12"})
+assert parameter_value("Floors", " 19 ", "Floors") == "19"
+for bad in ("", "0", "-1", "2.5", "1 9", "19 этажей"):
+    try:
+        parameter_value("Floors", bad, "Floors")
+    except ValueError:
+        continue
+    raise AssertionError(bad)
+assert card_parameter_values(floor_lot, {})[2] == "12"
+floor_settings = {"bulk_rules": [{"enabled": True, "values": {"Floors": "19"}}]}
+assert card_parameter_values(floor_lot, floor_settings)[2] == "19"
+assert output_parameters(dict(floor_lot, source_values={}), floor_settings)["Floors"] == "19"
+floor_settings["lot_values"] = {"0": {"Floors": "20", "Description": "{{Floors}} / {{floors}}"}}
+assert card_parameter_values(floor_lot, floor_settings)[2] == "20"
+assert output_parameters(floor_lot, floor_settings)["Description"] == "20 / 20"
+try:
+    output_parameters(floor_lot, {"lot_values": {"0": {"Floors": "8"}}})
+except ValueError:
+    pass
+else:
+    raise AssertionError("Floors < Floor")
+
 price_lot = {"id": "51", "area": "40", "source_values": {"Price": "5000000"}}
 price_settings = {"bulk_rules": [{"enabled": True, "values": {"Price": "4200000"}}]}
 assert parameter_value("Price", "4 200 000", "Price") == "4200000"
@@ -152,8 +174,8 @@ for i in ("1", "2", "3"):
     lot = dict(id=i, rooms="1", area="45", feed_images=[])
     lot["feed_parameters"] = output_parameters(lot, settings)
     items.append(lot)
-assert card_parameter_values(items[0], settings) == ("1", "Предчистовая", "")
-assert card_parameter_values(items[1], settings) == ("1", "Чистовая", "")
+assert card_parameter_values(items[0], settings) == ("1", "Предчистовая", "", "")
+assert card_parameter_values(items[1], settings) == ("1", "Чистовая", "", "")
 assert card_parameter_values(items[2], settings) == card_parameter_values(items[2], {})
 with tempfile.TemporaryDirectory() as tmp:
     path = Path(tmp) / "avito.xml"

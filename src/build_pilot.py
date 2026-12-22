@@ -269,7 +269,7 @@ def render_description(
         "rooms": effective_values.get("Rooms", item.get("rooms", "")),
         "area": item.get("area", ""),
         "floor": item.get("floor", ""),
-        "floors": item.get("floors", ""),
+        "floors": effective_values.get("Floors", item.get("floors", "")),
         "price": effective_values.get("Price", item.get("price", "")),
         "decoration": effective_values.get("Decoration", item.get("decoration", "")),
     }
@@ -490,6 +490,9 @@ def output_parameters(item: dict[str, object], parameter_config: dict[str, objec
         if rule.get("enabled") and rule_matches(item, rule):
             values.update(rule.get("values", {}))
     values.update(parameter_config.get("lot_values", {}).get(str(item["id"]), {}))
+    floor = str(item.get("floor", "")).strip()
+    if "Floors" in values and floor.isdecimal() and int(values["Floors"]) < int(floor):
+        raise ValueError(f'Лот {item["id"]}: этажность дома меньше этажа квартиры ({floor})')
     if "Description" in values:
         values["Description"] = render_description(values["Description"], item, values)
     return values
@@ -627,6 +630,7 @@ def main() -> None:
         item["promotion"] = active_promotion(item, rules, today)
         item["source_image_items"] = resolved_source_images(item["source_images"], config)
         item["feed_parameters"] = output_parameters(item, parameter_config)
+        item["floors"] = item["feed_parameters"].get("Floors", item["floors"])
         item["price"] = item["feed_parameters"].get("Price", item["price"])
         item["decoration"] = item["feed_parameters"].get("Decoration", item["decoration"])
         item["card_version"] = card_version(item, current_renderer_digest)
