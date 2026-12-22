@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from apply_issue_settings import image_settings
-from build_pilot import output_images
+from build_pilot import MEDIA_PUBLIC_ROOT, output_images
 
 
 ITEM = {
@@ -110,7 +110,7 @@ direct_media_rule = {
 }
 direct_media_urls = urls(image_settings({"lot_overrides": {}, "bulk_rules": [direct_media_rule]}, set(), "orion"))
 assert direct_media_urls[-1] == (
-    "https://indigo-feed-studio-gateway.pages.dev/media/uploads/orion/library/"
+    f"{MEDIA_PUBLIC_ROOT}/uploads/orion/library/"
     "lib-0123456789abcdefabcd.jpg"
 )
 

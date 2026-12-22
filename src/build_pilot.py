@@ -24,7 +24,8 @@ PILOT_XML_PATH = OUTPUT_DIR / "pilot-avito.xml"
 FULL_XML_PATH = OUTPUT_DIR / "avito.xml"
 MEDIA_PUBLIC_ROOT = os.environ.get(
     "FEED_MEDIA_PUBLIC_ROOT",
-    "https://indigo-feed-studio-gateway.pages.dev/media",
+    "https://feed-api.indigo-dm.ru/media" if PROJECT_SLUG == "orion"
+    else "https://indigo-feed-studio-gateway.pages.dev/media",
 ).rstrip("/")
 
 
@@ -158,12 +159,7 @@ def source_image_id(url: str) -> str:
 
 
 def canonical_media_url(value: object) -> str:
-    """Use the direct Cloudflare Pages endpoint for public feed media.
-
-    The branded feed used to point at feed-api.indigo-dm.ru, where requests pass
-    through an additional external proxy before reaching Pages, the Worker and
-    R2. Avito downloads do not need that compatibility hostname.
-    """
+    """Use the project delivery host for managed media only."""
     url = str(value or "").strip()
     parsed = urlparse(url)
     if parsed.scheme not in {"http", "https"} or parsed.path != "/media" and not parsed.path.startswith("/media/"):
