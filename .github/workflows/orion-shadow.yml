@@ -1,8 +1,15 @@
-name: Verify Orion shadow on SpaceWeb
-run-name: Orion shadow from R2
+name: Verify project copies on SpaceWeb
+run-name: SpaceWeb mirror · ${{ inputs.project || 'all six' }}
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/orion-shadow.yml']
   workflow_dispatch:
     inputs:
+      project:
+        description: Project slug (empty copies all six)
+        type: string
+        default: ""
       audit:
         description: Read back and verify unchanged objects as well
         default: false
@@ -11,12 +18,16 @@ on:
 permissions:
   contents: read
 
-concurrency:
-  group: spaceweb-shadow-orion
-  cancel-in-progress: false
-
 jobs:
   mirror:
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        project: ${{ inputs.project && fromJSON(format('["{0}"]', inputs.project)) || fromJSON('["orion","novyy-gorizont","vishnevyy-sad","truda-12-3","teatral","zhk-semya"]') }}
+    concurrency:
+      group: spaceweb-shadow-${{ matrix.project }}
+      cancel-in-progress: false
     if: github.ref == 'refs/heads/main' && vars.ORION_SHADOW_ENABLED == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -29,7 +40,7 @@ jobs:
           python-version: "3.12"
       - name: Install shadow dependencies
         run: python -m pip install boto3==1.45.2 cryptography==51.0.1
-      - name: Copy Orion and verify encrypted objects
+      - name: Copy project and verify encrypted objects
         env:
           AWS_CA_BUNDLE: /etc/ssl/certs/ca-certificates.crt
           ORION_SHADOW_ENABLED: ${{ vars.ORION_SHADOW_ENABLED }}
@@ -38,5 +49,6 @@ jobs:
           SPACEWEB_ACCESS_KEY_ID: ${{ secrets.ORION_SPACEWEB_ACCESS_KEY_ID }}
           SPACEWEB_SECRET_ACCESS_KEY: ${{ secrets.ORION_SPACEWEB_SECRET_ACCESS_KEY }}
           ORION_SHADOW_KEY: ${{ secrets.ORION_SHADOW_KEY }}
+          SHADOW_PROJECT: ${{ matrix.project }}
           FULL_AUDIT: ${{ inputs.audit }}
         run: python src/orion_shadow.py

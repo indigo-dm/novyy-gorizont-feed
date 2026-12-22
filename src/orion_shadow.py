@@ -1,4 +1,4 @@
-"""Read the current Orion publication from R2. Never write to the source."""
+"""Read the current project publication from R2. Never write to the source."""
 import base64
 import hashlib
 import json
@@ -16,13 +16,18 @@ from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
 from publish_r2 import PROJECT_FILES
 
-DATA = "published/projects/orion/"
-MEDIA = ("media/projects/orion/", "uploads/orion/", "projects/orion/assets/")
-ROOT = "shadow/v1/orion/"
+PROJECTS = ["orion","novyy-gorizont","vishnevyy-sad","truda-12-3","teatral","zhk-semya"]
+PROJECT = os.environ.get("SHADOW_PROJECT", "orion")
+if PROJECT not in PROJECTS:
+    raise ValueError("Invalid shadow project")
+
+DATA = f"published/projects/{PROJECT}/"
+MEDIA = (f"media/projects/{PROJECT}/", f"uploads/{PROJECT}/", f"projects/{PROJECT}/assets/")
+ROOT = f"shadow/v1/{PROJECT}/"
 MANIFEST = ROOT + "current.enc"
 CHANNELS = {
-    DATA + "yandex-feed.json": ("yandex-feeds/orion/files/", "csv"),
-    **{f"{name}-feeds/orion/current.json": (f"{name}-feeds/orion/files/", "xml")
+    DATA + "yandex-feed.json": (f"yandex-feeds/{PROJECT}/files/", "csv"),
+    **{f"{name}-feeds/{PROJECT}/current.json": (f"{name}-feeds/{PROJECT}/files/", "xml")
        for name in ("realty", "cian", "domclick")},
 }
 
@@ -55,12 +60,12 @@ def get(client, bucket, key):
 def inventory(client, bucket):
     files = index(client, bucket, DATA)
     if any(not files.get(DATA + name, [None, 0])[1] for name in PROJECT_FILES):
-        raise ValueError("Incomplete Orion publication")
+        raise ValueError("Incomplete Project publication")
     for prefix in MEDIA:
         files.update(index(client, bucket, prefix))
     if not any(k.startswith(MEDIA[0] + "images/") for k in files):
-        raise ValueError("No Orion cards")
-    mapping = "platform-maps/orion.json"
+        raise ValueError("No Project cards")
+    mapping = f"platform-maps/{PROJECT}.json"
     optional = [mapping, *CHANNELS]
     for key in optional:
         if key.startswith(DATA):
@@ -73,9 +78,9 @@ def inventory(client, bucket):
             continue
         raw, etag, _ = get(client, bucket, pointer)
         info = json.loads(raw)
-        if (info["project"] != "orion" or etag != files[pointer][0]
+        if (info["project"] != PROJECT or etag != files[pointer][0]
                 or info["source_etag"].strip('"') != files[DATA + "avito.xml"][0].strip('"')):
-            raise ValueError("Channel does not match the Orion source")
+            raise ValueError("Channel does not match the Project source")
         if info.get("inventory_etag") and info["inventory_etag"].strip('"') != files[DATA + "inventory.json"][0].strip('"'):
             raise ValueError("Channel inventory changed")
         for field in (ext + "_key", "previous_" + ext + "_key"):
@@ -116,7 +121,7 @@ class Mirror:
                 raise
             return {}, None
         doc = json.loads(self.decode(MANIFEST, raw))
-        if doc["project"] != "orion" or doc["version"] != 1:
+        if doc["project"] != PROJECT or doc["version"] != 1:
             raise ValueError("Unknown manifest")
         return doc["files"], etag
 
@@ -184,14 +189,16 @@ class Mirror:
         if any(stored.get(ROOT + "blobs/" + e["sha256"]) != e["target"] for e in result.values()):
             raise ValueError("Shadow objects changed before commit")
         if inventory(*self.source) != files:
-            raise ValueError("Orion changed during copy; repeat sync")
+            raise ValueError("Project changed during copy; repeat sync")
         if result != old:
-            doc = {"version": 1, "project": "orion", "files": result}
+            doc = {"version": 1, "project": PROJECT, "files": result}
             self.put(MANIFEST, json.dumps(doc, sort_keys=True).encode(), revision)
         if self.current()[0] != result:
             raise ValueError("Manifest verification failed")
         active = {ROOT + "blobs/" + e["sha256"] for e in result.values()}
-        return dict(project="orion", files=len(result), reused=len(files)-len(pending),
+        stale = {key: meta for key, meta in stored.items()
+                 if key not in active and re.fullmatch(re.escape(ROOT + "blobs/") + "[0-9a-f]{64}", key)}
+        return dict(project=PROJECT, stale_count=len(stale), files=len(result), reused=len(files)-len(pending),
                     active_bytes=sum(stored[key][1] for key in active),
                     inactive_bytes=sum(row[1] for key, row in stored.items()
                                        if key.startswith(ROOT + "blobs/") and key not in active),
@@ -202,7 +209,7 @@ class Mirror:
 def main():
     env = os.environ
     if env.get("ORION_SHADOW_ENABLED") != "true":
-        print("Orion shadow disabled")
+        print("Project shadow disabled")
         return
     secret = base64.b64decode(env["ORION_SHADOW_KEY"], validate=True)
     if len(secret) != 32:
@@ -227,14 +234,14 @@ def main():
     print(json.dumps(report))
     if "GITHUB_STEP_SUMMARY" in env:
         with open(env["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as summary:
-            summary.write("### Орион · копия в SpaceWeb\n\n")
+            summary.write(f"### {PROJECT} · копия в SpaceWeb\n\n")
             summary.write(f"Каналов — {report['channels']}. Файлов — {report['files']}. "
                           f"Повторно использовано — {report['reused']}. "
                           f"Новых объектов — {report['uploaded']}. Время — {report['seconds']} с.\n\n")
             for label, field in (("Актуальные данные", "active_bytes"), ("Старые версии", "inactive_bytes")):
                 summary.write(f"- {label} — {report[field] / 1048576:.2f} МиБ\n")
     if report["active_bytes"] + report["inactive_bytes"] >= 800_000_000:
-        print("::warning::Orion shadow exceeds 800 MB. Check the test bucket quota.")
+        print("::warning::Project shadow exceeds 800 MB. Check the test bucket quota.")
 
 
 if __name__ == "__main__":
@@ -245,5 +252,5 @@ if __name__ == "__main__":
         detail = type(exc).__name__
         if isinstance(exc, ClientError):
             detail += " " + exc.operation_name + " " + str(exc.response["ResponseMetadata"]["HTTPStatusCode"])
-        print(f"::error::Orion shadow sync failed ({detail}, lines {','.join(lines)})", file=sys.stderr)
+        print(f"::error::Project shadow sync failed ({detail}, lines {','.join(lines)})", file=sys.stderr)
         sys.exit(1)

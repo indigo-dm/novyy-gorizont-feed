@@ -179,24 +179,24 @@ jobs:
           if [ "$FINALIZE" != "true" ]; then args+=(--skip-registry); fi
           python src/publish_r2.py "${args[@]}"
 
-      - name: Queue independent SpaceWeb shadow for Orion
-        if: >-
-          vars.ORION_SHADOW_ENABLED == 'true' &&
-          steps.build.outputs.skip_publish != 'true' &&
-          (inputs.project || github.event.client_payload.project || 'orion') == 'orion'
+      - name: Queue independent SpaceWeb copy
+        if: vars.ORION_SHADOW_ENABLED == 'true' && steps.build.outputs.skip_publish != 'true'
         continue-on-error: true
         timeout-minutes: 1
         uses: actions/github-script@v8
+        env:
+          PROJECT_SLUG: ${{ inputs.project || github.event.client_payload.project || '' }}
         with:
           script: |
-            const registry = JSON.parse(require('fs').readFileSync('site/projects.json', 'utf8'));
-            if (!registry.projects.some(p => p.slug === 'orion' && p.available)) return;
+            const project = process.env.PROJECT_SLUG;
+            const enabled = ["orion","novyy-gorizont","vishnevyy-sad","truda-12-3","teatral","zhk-semya"];
+            if (project && !enabled.includes(project)) return;
             try {
               await github.rest.actions.createWorkflowDispatch({
-                ...context.repo, workflow_id: 'orion-shadow.yml', ref: 'main'
+                ...context.repo, workflow_id: 'orion-shadow.yml', ref: 'main', inputs: {project}
               });
             } catch (error) {
-              core.warning('Orion shadow was not queued. Check Actions permissions and workflow availability.');
+              core.warning('SpaceWeb copy was not queued. Check Actions permissions and workflow availability.');
             }
 
       - name: Preserve project data for registry finalization
