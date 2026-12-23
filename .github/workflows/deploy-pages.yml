@@ -59,7 +59,34 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  orion-vps:
+    if: inputs.project == 'orion'
+    runs-on: ubuntu-latest
+    timeout-minutes: 32
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Request Orion build and wait for confirmation
+        env:
+          ORION_DELIVERY_MAC: ${{ secrets.ORION_DELIVERY_MAC }}
+        run: python3 src/orion_vps.py
+      - name: Read Orion registry marker
+        if: ${{ !inputs.finalize }}
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: aws s3 cp s3://indigo-feed-studio/published/projects/orion/inventory.json inventory.json --endpoint-url https://a9cba5f7aab40d0c2af7d11c14d59811.r2.cloudflarestorage.com --only-show-errors
+      - uses: actions/upload-artifact@v6
+        if: ${{ !inputs.finalize }}
+        with:
+          name: feed-project-orion
+          path: inventory.json
+          retention-days: 1
+          if-no-files-found: error
   build:
+    if: inputs.project != 'orion'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

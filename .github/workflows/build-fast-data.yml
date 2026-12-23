@@ -17,6 +17,7 @@ on:
         default: ""
 
 env:
+  ORION_VPS_SCHEDULE: ${{ (github.event_name == 'schedule' || github.event.action == 'scheduled-profitbase-refresh') && '1' || '0' }}
   AWS_REGION: auto
   AWS_DEFAULT_REGION: auto
   AWS_EC2_METADATA_DISABLED: "true"

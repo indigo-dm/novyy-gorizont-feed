@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import shutil
 from datetime import datetime, timezone
 from pathlib import Path
@@ -57,6 +58,8 @@ def main() -> None:
         for project in configured.get("projects", [])
         if project.get("source_feed_key") or project.get("source_feed_secret")
     }
+    if os.getenv("ORION_VPS_SCHEDULE") == "1" and previous_by_slug.get("orion", {}).get("available"):
+        expected.discard("orion")
     missing = sorted(expected - set(built) - set(skipped))
     if missing:
         raise RuntimeError("Build artifacts are missing for projects: " + ", ".join(missing))

@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -57,6 +58,20 @@ with tempfile.TemporaryDirectory() as temporary:
         {path.name for path in (source / "projects" / slug).iterdir()} == set(PROJECT_FILES)
         for slug in expected
     )
+
+    # Scheduled builds retain the VPS-managed entry without requiring its artifact.
+    scheduled = dict(os.environ, ORION_VPS_SCHEDULE="1")
+    selected = json.loads(subprocess.check_output([PYTHON, "src/project_matrix.py"], env=scheduled))
+    assert selected == [slug for slug in expected if slug != "orion"]
+    isolated = root / "scheduled"
+    for slug in selected:
+        target = isolated / "artifacts" / f"feed-project-{slug}"
+        target.mkdir(parents=True)
+        (target / "inventory.json").write_text("{}")
+    subprocess.run([PYTHON, "src/finalize_project_registry.py", "--source", str(isolated),
+                    "--published", str(published), "--registry", "projects.json"], env=scheduled, check=True)
+    retained = json.loads((isolated / "projects.json").read_text(encoding="utf-8"))
+    assert [row["slug"] for row in retained["projects"] if row["available"]] == expected
 
     # An empty source retains old files and their checked_at rather than pretending to rebuild.
     for slug in expected:
