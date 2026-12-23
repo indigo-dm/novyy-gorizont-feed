@@ -1,7 +1,7 @@
 {
   "slug": "truda-12-3",
   "project": "ЖК Труда 12/3",
-  "checked_at": "2026-12-22T00:18:57+03:00",
+  "checked_at": "2026-12-23T00:19:10+03:00",
   "source_ads": 16,
   "full_ads": 16,
   "excluded_ads": 0,
@@ -31,6 +31,12 @@
     "Status": 16
   },
   "parameter_catalog": [
+    {
+      "tag": "Floors",
+      "name": "Этажность",
+      "kind": "text",
+      "supported": true
+    },
     {
       "tag": "Price",
       "name": "Цена",
@@ -183,6 +189,19 @@
       "values": [
         "Изолированные",
         "Смежные"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "HouseType",
+      "name": "Тип дома",
+      "kind": "select",
+      "values": [
+        "Кирпичный",
+        "Панельный",
+        "Блочный",
+        "Монолитный",
+        "Монолитно-кирпичный"
       ],
       "supported": true
     },

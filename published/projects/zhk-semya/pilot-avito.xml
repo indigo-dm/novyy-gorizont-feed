@@ -5,7 +5,7 @@
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается светлая студия в ЖК «Семья» на ул. Ленина в Азове. Ипотека без первого взноса!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Удобная широкая комната 20,4 кв. м с возможностью зонирования.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• Просторный совмещенный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 11 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>4144000</Price>
@@ -20,18 +20,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6611/a77592e71396d4ef.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6611/e352a4e66ae9133d.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3f0-a0f7-7851-8bdf-bb6d5c4f1000/01a0c3f0-a13a-7c4b-b7c0-0e6b5fc9bc7a_29.6-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_11/01a0c405-713c-795a-8c66-b2f6755dc815_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_11-19_2_%D1%81%D0%B5%D0%BA.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6551</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается светлая студия в ЖК «Семья» на ул. Ленина в Азове. Ипотека без первого взноса!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Удобная широкая комната 20,4 кв. м с возможностью зонирования.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• Просторный совмещенный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 5 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>4172000</Price>
@@ -46,11 +66,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6551/8278a723220349d0.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6551/2293fecb40a69d76.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3ca-3125-7ecb-803b-0ff16a70b78d/01a0c3ca-315d-7ad0-a256-d99f5049acf2_29.8-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_5/01a0c403-a356-7aca-9963-67d7218c4f26_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_2_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6713</Id>
@@ -72,18 +112,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6713/53de748300e0e2d9.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6713/fa15ddb006b703ba.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c417-fbc9-7bb4-a53a-243d11d81917/01a0c417-fc06-7e7e-b3b4-28ad249f79e7_29.9-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_2/01a0c43a-1ab0-712d-9385-6d03e25b45a7_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6511</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается светлая студия в ЖК «Семья» на ул. Ленина в Азове. Ипотека без первого взноса!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Удобная широкая комната 20,4 кв. м с возможностью зонирования.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• Просторный совмещенный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 1 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>4200000</Price>
@@ -98,11 +158,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6511/d4661b0b83cd9c0f.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6511/890e67ef4e7098a2.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c397-b626-7006-a968-93d9a58f96d9/01a0c397-b660-7557-8587-e66efb4fe2d8_30.0-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_1/01a0c309-cb95-71b4-b56f-548568257dc4_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6703</Id>
@@ -124,18 +204,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6703/60e4af33d5b20a90.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6703/68a8c2aa2ec1a3d4.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c40f-29e3-7956-b7ca-c1455698d14e/01a0c40f-2a23-7a3d-9833-63b807be3e6e_30.1-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_1/01a0c439-20cc-7572-8eb1-09a909618214_1_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6614</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается уютная 1-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;br&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;/strong&gt;&lt;br&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Кухня с выходом на лоджию, много места под рабочую поверхность&lt;br&gt;• Отдельная гардеробная комната в прихожей.&lt;br&gt;• Светлая спальня 13 кв. м.&lt;br&gt;• Совмещенный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 11 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;br&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;br&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;br&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>4873500</Price>
@@ -150,18 +250,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6614/eb89a64ea5148549.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6614/1bcad79b710b8bd8.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3f2-a02c-7e54-ad62-ea57d88ae5f2/01a0c3f2-a075-7ce8-8abe-45442070ceaf_36.1-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_11/01a0c405-713c-795a-8c66-b2f6755dc815_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_11-19_2_%D1%81%D0%B5%D0%BA.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6604</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается уютная 1-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;br&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;/strong&gt;&lt;br&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Кухня с выходом на лоджию, много места под рабочую поверхность&lt;br&gt;• Отдельная гардеробная комната в прихожей.&lt;br&gt;• Светлая спальня 13 кв. м.&lt;br&gt;• Совмещенный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 10 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;br&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;br&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;br&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>4887000</Price>
@@ -176,11 +296,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6604/185432f7e0fc1f32.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6604/871973c846a668bc.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3e3-214d-7aef-9d0a-0ba0b47730b9/01a0c3e3-21a7-7eb4-954c-8a27f224cf60_36.2-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_10/01a0c404-88d5-70b4-9177-e01fa8d03fec_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_10_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6797</Id>
@@ -202,11 +342,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6797/76b3303c91afb02d.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6797/a2cc04e4767ec2bd.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c42c-501e-7f2b-a2b6-3322d5a5dc02/01a0c42c-5093-784d-ba82-b800a90025d2_36.3-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_11/01a0c43b-fd52-7a45-8199-8020bf3ba44b_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_11-19.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6612</Id>
@@ -228,11 +388,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6612/c513f2e7dab0bd5e.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6612/c2b4f62edc8a11c7.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3f1-5e1e-7169-b635-d4bf5c63d187/01a0c3f1-5e69-7419-8d19-60bcbdb3b142_36.4-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_11/01a0c405-713c-795a-8c66-b2f6755dc815_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_11-19_2_%D1%81%D0%B5%D0%BA.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6727</Id>
@@ -254,11 +434,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6727/c8327736db30c8b7.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6727/a67a33a3959f869f.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c412-af23-7193-b57e-5696bd73c137/01a0c412-af74-7be3-8762-73be43b4c344_36.5-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_4/01a0c43a-6ab8-7db9-820d-095781016610_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6791</Id>
@@ -280,11 +480,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6791/aec75a079d9de5b8.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6791/5658129235f1659b.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c427-05ac-77d6-8749-29f9dfb7de0f/01a0c427-0614-7b0f-b93c-a0b6af984e57_36.6-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_10/01a0c43b-0ed2-7f29-87c6-ff9b78b78984_1_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_10_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6522</Id>
@@ -306,11 +526,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6522/71e5f473221e052d.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6522/39e9baea8df8d63e.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3ca-ae08-79b9-9181-27964d26e743/01a0c3ca-ae4b-7c51-bd28-78064d493b72_36.7-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_2/01a0c403-4e50-7e1c-b089-cbebb2567d18_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_2_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6512</Id>
@@ -332,11 +572,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6512/71d21be81f628df8.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6512/a762d547059b2dbb.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c398-5162-731e-998f-63eb45f8ac42/01a0c398-519c-7ce9-a061-0aaef23b145f_37.1-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_1/01a0c309-cb95-71b4-b56f-548568257dc4_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6800</Id>
@@ -358,11 +618,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6800/bfffe5cdfda4e6ea.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6800/236c201f2b676185.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c42f-1c37-7a3e-950e-e0e193df6def/01a0c42f-1c76-7763-9f9f-684768ace817_38.0-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_11/01a0c43b-fd52-7a45-8199-8020bf3ba44b_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_11-19.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6710</Id>
@@ -384,11 +664,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6710/72632419c9c4e69b.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6710/6c7e3783086c84bf.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c415-15ed-76b7-8c78-6a093c68255b/01a0c415-163e-72c8-9535-539259ee4afd_38.1-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_2/01a0c43a-1ab0-712d-9385-6d03e25b45a7_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6700</Id>
@@ -410,18 +710,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6700/3722bf5a0912a558.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6700/8cd66613f95e3389.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c40c-dfaa-7e2d-b4f1-f8947d875623/01a0c40c-dfea-776d-b587-f8c6bd49c909_38.2-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_1/01a0c439-20cc-7572-8eb1-09a909618214_1_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6799</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается уютная евро 2-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;p&gt;&lt;strong&gt;&lt;br&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Просторная кухня-гостиная с выходом на лоджию.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• Отдельная светлая спальня.&lt;br&gt;• Совмещенный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 11 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;&lt;/p&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>5197500</Price>
@@ -436,18 +756,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6799/1d306beb50e39838.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6799/20341dfa19daf6fe.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c42e-5e99-7a1e-b2a2-72caec866445/01a0c42e-5edf-7b91-b2d7-a8c46c5f4592_38.5-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_11/01a0c43b-fd52-7a45-8199-8020bf3ba44b_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_11-19.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6709</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается уютная евро 2-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;p&gt;&lt;strong&gt;&lt;br&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Просторная кухня-гостиная с выходом на лоджию.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• Отдельная светлая спальня.&lt;br&gt;• Совмещенный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 2 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;&lt;/p&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>5224500</Price>
@@ -462,18 +802,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6709/421cacbcf41a0799.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6709/2d321e17fa71b69d.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c414-7752-7e9b-a319-251bf1fa56f7/01a0c414-778f-71a7-a8de-c436de918570_38.7-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_2/01a0c43a-1ab0-712d-9385-6d03e25b45a7_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6699</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается уютная евро 2-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;p&gt;&lt;strong&gt;&lt;br&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Просторная кухня-гостиная с выходом на лоджию.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• Отдельная светлая спальня.&lt;br&gt;• Совмещенный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 1 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;br&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;&lt;/p&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>5265000</Price>
@@ -488,11 +848,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6699/81f3b970d782621f.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6699/ff2bb495b5a28990.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c40b-2526-7aab-b8bb-961abe42f250/01a0c40b-2569-785e-a866-41f18e9d3c1c_39.0-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_1/01a0c439-20cc-7572-8eb1-09a909618214_1_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6613</Id>
@@ -514,11 +894,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6613/36b0ba7f010d3e15.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6613/7aa2fd5786447210.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3f1-e608-773b-b5ca-083a7cdf37e6/01a0c3f1-e652-7de3-b569-94fe96e2aa26_39.1-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_11/01a0c405-713c-795a-8c66-b2f6755dc815_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_11-19_2_%D1%81%D0%B5%D0%BA.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6603</Id>
@@ -540,11 +940,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6603/c93ea66fd78426c9.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6603/b8497d389986c6a6.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3e1-87c2-7763-af59-99254ebb46c0/01a0c3e1-8807-7032-8e19-111eca6bb8cb_39.3-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_10/01a0c404-88d5-70b4-9177-e01fa8d03fec_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_10_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6615</Id>
@@ -566,11 +986,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6615/9a84d4679fc97d10.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6615/fdfba8cb212df302.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3f3-1c4f-7d27-963e-0b1bd243a594/01a0c3f3-1c90-7f32-b273-925f5749db7c_39.8-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_11/01a0c405-713c-795a-8c66-b2f6755dc815_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_11-19_2_%D1%81%D0%B5%D0%BA.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6525</Id>
@@ -592,11 +1032,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6525/4ffaf00dff404659.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6525/9c346a8da6883611.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3cc-ae66-7b30-83be-d12e1948c777/01a0c3cc-aea2-7c5c-a925-6b03b2b9bd61_39.9-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_2/01a0c403-4e50-7e1c-b089-cbebb2567d18_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_2_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6515</Id>
@@ -618,11 +1078,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6515/9ffc6121bdac6d74.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6515/2defa6fc6c7c7159.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c39a-79f0-7ccd-a319-4fa52c684b96/01a0c39a-7a2c-7063-b0e6-b700f77b6bbe_40.2-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_1/01a0c309-cb95-71b4-b56f-548568257dc4_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6523</Id>
@@ -644,11 +1124,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6523/18aa527f9648b717.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6523/d96471f3ede92622.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3cb-aa2d-78d5-ae65-41f411173d74/01a0c3cb-aa6b-71d6-8a7f-425a0f64b75c_40.7-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_2/01a0c403-4e50-7e1c-b089-cbebb2567d18_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_2_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6513</Id>
@@ -670,18 +1170,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6513/2d8d5df3aae75771.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6513/69d9af27ad4570eb.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c399-3eff-7aff-a047-357d38045446/01a0c399-3f39-7811-9494-0050b9867f8c_40.9-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_1/01a0c309-cb95-71b4-b56f-548568257dc4_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6638</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается просторная 2-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Кухня правильной квадратной формы с выходом на лоджию.&lt;br&gt;• Прихожая с нишами под гардероб.&lt;br&gt;• 2 изолированные спальни с продуманными местами для хранения.&lt;br&gt;• Раздельный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 14 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>5940000</Price>
@@ -696,18 +1216,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6638/43a8a787dfb03b49.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6638/f052266a8dadb08b.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3e8-b76d-77a3-9f68-5989c1b355be/01a0c3e8-b7db-7162-8f13-7042274cca79_49.5-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_14/01a0c405-cb4a-7799-9d76-967292b1547e_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_11-19_2_%D1%81%D0%B5%D0%BA.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6508</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается просторная 2-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Кухня правильной квадратной формы с выходом на лоджию.&lt;br&gt;• Прихожая с нишами под гардероб.&lt;br&gt;• 2 изолированные спальни с продуманными местами для хранения.&lt;br&gt;• Раздельный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 1 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>6137700</Price>
@@ -722,11 +1262,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6508/14b9d92ff854f049.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6508/4aff3204039985a2.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c318-0185-7c12-b600-062c02cd762b/01a0c319-b8e1-73bb-985f-c1836f18ed16_49.9-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_1/01a0c309-cb95-71b4-b56f-548568257dc4_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6844</Id>
@@ -748,11 +1308,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6844/a05606d54c2a2315.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6844/ec0a5fdaf16ba895.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c435-b821-76bd-a515-b6e52d6bb703/01a0c435-b861-7ebc-ab73-ced70e89061a_51.1-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_15/01a0c43c-bc66-7c22-97e5-3397985feed1_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_11-19.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6629</Id>
@@ -774,18 +1354,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6629/f583d45a88930934.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6629/bb211c0d08d71879.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3ee-f8f6-7e6a-a53f-da4fa6be149d/01a0c3ee-f94f-7d96-a0ff-546ea3e09ce0_53.6-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_13/01a0c405-afc0-7447-b92b-a73d8463ca68_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_11-19_2_%D1%81%D0%B5%D0%BA.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6627</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается просторная евро 3-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Просторная кухня-гостиная с выходом на лоджию.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• 2 изолированные спальни правильной формы.&lt;br&gt;• Раздельный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 12 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>6575800</Price>
@@ -800,18 +1400,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6627/fc3fc614d9f73891.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6627/e753fb8e234f2044.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3f5-6b24-7da7-8d86-7598ef7c11ea/01a0c3f5-6b78-7ed4-9ae1-8e76eee2d913_53.9-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_12/01a0c405-98fc-7a69-8064-ce166579cb63_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_11-19_2_%D1%81%D0%B5%D0%BA.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6607</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается просторная евро 3-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Просторная кухня-гостиная с выходом на лоджию.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• 2 изолированные спальни правильной формы.&lt;br&gt;• Раздельный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 10 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>6762500</Price>
@@ -826,18 +1446,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6607/5641ed1b65729a75.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6607/77c22b98d0332cb3.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3e5-a185-7200-a61a-c2099262e5d7/01a0c3e5-a1df-77f8-b50e-6afdc687555a_54.1-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_10/01a0c404-88d5-70b4-9177-e01fa8d03fec_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_10_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6610</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается светлая евро 4-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Большая кухня-столовая 27 кв. м с выходом на лоджию. Комнату удобно разделить на зоны отдыха и приготовления пищи.&lt;br&gt;• Отдельная гардеробная комната в прихожей.&lt;br&gt;• 3 изолированные спальни правильной формы.&lt;br&gt;• Просторный раздельный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 11 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>8358300</Price>
@@ -852,18 +1492,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6610/15db5117c99a095d.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6610/e9401d54aa77d7c0.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3ef-cd46-7def-940f-9f646b1bb87e/01a0c3ef-cd89-7e76-8ed2-c5d3f5e45b21_75.3-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_11/01a0c405-713c-795a-8c66-b2f6755dc815_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_11-19_2_%D1%81%D0%B5%D0%BA.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6520</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается светлая евро 4-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Большая кухня-столовая 27 кв. м с выходом на лоджию. Комнату удобно разделить на зоны отдыха и приготовления пищи.&lt;br&gt;• Отдельная гардеробная комната в прихожей.&lt;br&gt;• 3 изолированные спальни правильной формы.&lt;br&gt;• Просторный раздельный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 2 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>8369400</Price>
@@ -878,18 +1538,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6520/8382e5d32b0bbba4.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6520/36efb8b6cfe6881a.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3c9-a2f4-7637-92a0-e3380aa5bd15/01a0c3c9-a340-7981-9e1f-81436db5c2d8_75.4-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_2/01a0c403-4e50-7e1c-b089-cbebb2567d18_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_2_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6510</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается светлая евро 4-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Большая кухня-столовая 27 кв. м с выходом на лоджию. Комнату удобно разделить на зоны отдыха и приготовления пищи.&lt;br&gt;• Отдельная гардеробная комната в прихожей.&lt;br&gt;• 3 изолированные спальни правильной формы.&lt;br&gt;• Просторный раздельный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 1 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>8402700</Price>
@@ -904,18 +1584,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6510/c4f7c50f3e8562d8.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6510/6f34f8fecb83aa4a.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c31d-6e2b-732f-916c-1036f878f54b/01a0c31d-6e70-7382-b372-9b02f795a6bf_75.7-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_1/01a0c309-cb95-71b4-b56f-548568257dc4_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6606</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается просторная евро 4-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Просторная кухня-столовая с выходом на лоджию.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• 3 изолированные спальни  с продуманными местами для хранения.&lt;br&gt;• Раздельный санузел.&lt;br&gt;• Планировка “бабочка”.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 10 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>8891100</Price>
@@ -930,18 +1630,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6606/ebecd2fab5d1ddcb.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6606/b8f83c2e8a62b95a.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3e4-c2cd-76f1-ae1f-672d4147e252/01a0c3e4-c32b-7321-a63e-d5c15191bb10_80.1-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_10/01a0c404-88d5-70b4-9177-e01fa8d03fec_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_10_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6526</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается просторная евро 4-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Просторная кухня-столовая с выходом на лоджию.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• 3 изолированные спальни  с продуманными местами для хранения.&lt;br&gt;• Раздельный санузел.&lt;br&gt;• Планировка “бабочка”.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 2 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>8902200</Price>
@@ -956,18 +1676,38 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6526/22b9288e88cde802.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6526/d8e17dcfaad587a6.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c3cd-4770-7407-88f6-ebeae9230bc7/01a0c3cd-47b1-79b2-82bd-e2717cf0b29a_80.2-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_2/01a0c403-4e50-7e1c-b089-cbebb2567d18_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_2_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6516</Id>
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается просторная евро 4-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Просторная кухня-столовая с выходом на лоджию.&lt;br&gt;• Прихожая с нишей под гардероб.&lt;br&gt;• 3 изолированные спальни  с продуманными местами для хранения.&lt;br&gt;• Раздельный санузел.&lt;br&gt;• Планировка “бабочка”.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 1 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;strong&gt;&lt;br&gt;&lt;/strong&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>8935500</Price>
@@ -982,11 +1722,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6516/e9875a4b28671c2d.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6516/2bdaf137a2013f96.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c39b-61f1-7b4a-a826-6ce150639d42/01a0c39b-6238-7f16-a155-523978cd4bd6_80.5-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07824-fbd9-7362-a5d1-88e8f17ccb2e_1/01a0c309-cb95-71b4-b56f-548568257dc4_2_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152417</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6805</Id>
@@ -1008,11 +1768,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6805/58aafa513b1111e1.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6805/6fe60f33ded0f79e.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c436-e7ae-7348-822a-d7a9cdd9ab3f/01a0c436-e830-76a0-9883-f63e5dd3c572_81.4-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_11/01a0c43b-fd52-7a45-8199-8020bf3ba44b_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_11-19.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6715</Id>
@@ -1034,11 +1814,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6715/5a34002971638502.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6715/dc4d9d60734caa84.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c419-0068-7afb-92b9-fd72809cffae/01a0c419-00ca-75e2-b2ed-c62c31c4c1da_81.5-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_2/01a0c43a-1ab0-712d-9385-6d03e25b45a7_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6705</Id>
@@ -1060,11 +1860,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6705/f93b1b7dd29a47cb.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6705/4dd76dbf2adfafb8.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c410-9cf4-7ee9-9d20-40adec888861/01a0c410-9d37-792c-9e4b-a17c3429108b_81.7-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_1/01a0c439-20cc-7572-8eb1-09a909618214_1_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6798</Id>
@@ -1086,11 +1906,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6798/4457553b8d4baff3.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6798/b2c908283e6d9e85.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c42d-bed7-7b37-a0da-06389e62467a/01a0c42d-bf25-73d4-98ea-3fc2b95a61a6_88.5-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_11/01a0c43b-fd52-7a45-8199-8020bf3ba44b_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_11-19.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6708</Id>
@@ -1112,11 +1952,31 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6708/ab04fec5a3b79a1f.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6708/f05d29340bbc8f06.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c413-c0ed-7858-a2e8-849216b934df/01a0c413-c131-70ad-ba51-d996d4b1a36e_88.6-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_2/01a0c43a-1ab0-712d-9385-6d03e25b45a7_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
   <Ad>
     <Id>6698</Id>
@@ -1138,10 +1998,30 @@
     <Latitude>47.090678</Latitude>
     <Longitude>39.451411</Longitude>
     <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6698/345c5fbe0b2b286f.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6698/602263da703c0890.png" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c40a-9009-72cc-88f6-cd740c70d4ea/01a0c40a-9054-709e-8458-6a3f730ba321_88.9-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_1/01a0c439-20cc-7572-8eb1-09a909618214_1_%D1%81%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_page-0001.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
+    <Decoration>Предчистовая</Decoration>
+    <Courtyard>
+      <Option>Закрытая территория</Option>
+      <Option>Детская площадка</Option>
+      <Option>Спортивная площадка</Option>
+    </Courtyard>
+    <PassengerElevator>1</PassengerElevator>
+    <FreightElevator>1</FreightElevator>
+    <Floors>19</Floors>
+    <Parking>
+      <Option>Открытая во дворе</Option>
+    </Parking>
+    <HouseType>Монолитный</HouseType>
   </Ad>
 </Ads>
