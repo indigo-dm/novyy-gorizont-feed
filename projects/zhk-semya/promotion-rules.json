@@ -3387,6 +3387,35 @@
           "6705"
         ],
         "exclude_ids": []
+      },
+      {
+        "id": "parameter-rule-1798098948645",
+        "name": "Цена",
+        "enabled": true,
+        "values": {
+          "Price": "5730500"
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [
+          "6737",
+          "6747",
+          "6757",
+          "6767",
+          "6777"
+        ],
+        "exclude_ids": [],
+        "price_baselines": {
+          "6737": "4927500",
+          "6747": "4927500",
+          "6757": "4927500",
+          "6767": "4927500",
+          "6777": "4927500"
+        }
       }
     ]
   },
