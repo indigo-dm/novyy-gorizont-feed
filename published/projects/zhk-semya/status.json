@@ -1,11 +1,11 @@
 {
   "slug": "zhk-semya",
   "project": "ЖК Семья",
-  "checked_at": "2026-12-23T00:20:16+03:00",
-  "source_ads": 274,
-  "full_ads": 274,
+  "checked_at": "2026-12-24T00:20:13+03:00",
+  "source_ads": 271,
+  "full_ads": 271,
   "excluded_ads": 0,
-  "unique_plans": 44,
+  "unique_plans": 43,
   "active_promotions": 0,
   "publish_ready": false,
   "mode": "full-demo"
