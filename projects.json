@@ -44,6 +44,14 @@
       "source_feed_key": "zhk-semya",
       "compatibility_root": false,
       "studio_created": true
+    },
+    {
+      "slug": "zhk-blizkiy",
+      "name": "ЖК Близкий",
+      "status": "setup",
+      "source_feed_key": "zhk-blizkiy",
+      "compatibility_root": false,
+      "studio_created": true
     }
   ]
 }

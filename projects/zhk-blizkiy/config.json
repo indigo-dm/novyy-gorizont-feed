@@ -1,0 +1,76 @@
+{
+  "project": "ЖК Близкий",
+  "source_feed_key": "zhk-blizkiy",
+  "public_image_base_url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images",
+  "brand": {
+    "green": "#004F7B",
+    "background_color": "#1B2C4C",
+    "green_dark": "#1B2C4C",
+    "gold": "#004F7B",
+    "gray": "#1B2C4C",
+    "white": "#FFFFFF",
+    "text_color": "#FFFFFF",
+    "subtitle_color": "#004F7B",
+    "promotion_frame_color": "#004F7B",
+    "promotion_text_color": "#FFFFFF",
+    "font": "Manrope",
+    "logo": "logo.svg",
+    "key_render": "key-render.webp",
+    "background_render": "render-facade.webp",
+    "show_key_render": true,
+    "show_house_badge": false,
+    "show_decoration": false,
+    "show_logo_panel": false,
+    "palette": [
+      {
+        "name": "Тёмно-синий",
+        "value": "#1B2C4C"
+      },
+      {
+        "name": "Синий",
+        "value": "#004F7B"
+      },
+      {
+        "name": "Кремовый",
+        "value": "#F3F1E6"
+      },
+      {
+        "name": "Белый",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "Графитовый",
+        "value": "#231F20"
+      }
+    ],
+    "additional_logos": [
+      {
+        "filename": "logo-blue.svg",
+        "name": "Близкий · синий"
+      },
+      {
+        "filename": "logo-dark.svg",
+        "name": "Близкий · тёмный"
+      },
+      {
+        "filename": "logo-rsk.svg",
+        "name": "РСК"
+      }
+    ],
+    "additional_renders": [
+      {
+        "filename": "render-side.webp",
+        "name": "Боковой фасад"
+      },
+      {
+        "filename": "render-street.webp",
+        "name": "Вид с улицы"
+      },
+      {
+        "filename": "render-evening.webp",
+        "name": "Вечерний фасад"
+      }
+    ]
+  },
+  "houses": {}
+}

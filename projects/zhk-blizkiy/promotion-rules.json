@@ -1,0 +1,77 @@
+{
+  "version": 2,
+  "rules": [],
+  "image_settings": {
+    "lot_overrides": {},
+    "bulk_rules": []
+  },
+  "parameter_settings": {
+    "lot_values": {},
+    "bulk_rules": [
+      {
+        "id": "parameter-rule-blizkiy-newdevelopmentid",
+        "name": "ID новостройки / корпуса Авито",
+        "enabled": true,
+        "values": {
+          "NewDevelopmentId": "15973683"
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
+      },
+      {
+        "id": "parameter-rule-blizkiy-floors",
+        "name": "Этажность",
+        "enabled": true,
+        "values": {
+          "Floors": "9"
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
+      },
+      {
+        "id": "parameter-rule-blizkiy-housetype",
+        "name": "Тип дома",
+        "enabled": true,
+        "values": {
+          "HouseType": "Монолитно-кирпичный"
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
+      },
+      {
+        "id": "parameter-rule-blizkiy-description",
+        "name": "Описание",
+        "enabled": true,
+        "values": {
+          "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — {{Square}} м², этаж — {{Floor}} из 9. Количество комнат — {{Rooms}}."
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
+      }
+    ]
+  }
+}
