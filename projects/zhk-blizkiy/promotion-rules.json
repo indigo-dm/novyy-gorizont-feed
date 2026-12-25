@@ -1,9 +1,341 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [],
+  "excluded_lot_ids": [],
   "image_settings": {
     "lot_overrides": {},
-    "bulk_rules": []
+    "bulk_rules": [
+      {
+        "id": "image-add-rule-1798187580154",
+        "name": "Из библиотеки · 11 изобр.",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": [],
+        "action": "add",
+        "images": [
+          {
+            "id": "lib-eb505c689cbb2909fd41",
+            "url": "https://feed-api.indigo-dm.ru/media/uploads/zhk-blizkiy/library/lib-eb505c689cbb2909fd41.jpg",
+            "path": "uploads/zhk-blizkiy/library/lib-eb505c689cbb2909fd41.jpg",
+            "name": "Заснеженныи-бирюзово-терракотовыи-жилои-дом-1.jpg"
+          },
+          {
+            "id": "lib-9dd0f4645e2199a181c2",
+            "url": "https://feed-api.indigo-dm.ru/media/uploads/zhk-blizkiy/library/lib-9dd0f4645e2199a181c2.jpg",
+            "path": "uploads/zhk-blizkiy/library/lib-9dd0f4645e2199a181c2.jpg",
+            "name": "Зимняя-архитектура-в-ясном-свете-1.jpg"
+          },
+          {
+            "id": "lib-23e6ef0e5dbaa2e4bc62",
+            "url": "https://feed-api.indigo-dm.ru/media/uploads/zhk-blizkiy/library/lib-23e6ef0e5dbaa2e4bc62.jpg",
+            "path": "uploads/zhk-blizkiy/library/lib-23e6ef0e5dbaa2e4bc62.jpg",
+            "name": "Мама-и-ребе-нок-на-зимних-качелях-1.jpg"
+          },
+          {
+            "id": "lib-d25f833f6eea63ac05e5",
+            "url": "https://feed-api.indigo-dm.ru/media/uploads/zhk-blizkiy/library/lib-d25f833f6eea63ac05e5.jpg",
+            "path": "uploads/zhk-blizkiy/library/lib-d25f833f6eea63ac05e5.jpg",
+            "name": "Солнечныи-зимнии-фасад-в-снегу-1.jpg"
+          },
+          {
+            "id": "asset-asset-67e51a10d47f",
+            "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/assets/render-evening.webp",
+            "path": "assets/render-evening.webp",
+            "name": "Вечерний фасад"
+          },
+          {
+            "id": "lib-654d88ba862a2954685b",
+            "url": "https://feed-api.indigo-dm.ru/media/uploads/zhk-blizkiy/library/lib-654d88ba862a2954685b.jpg",
+            "path": "uploads/zhk-blizkiy/library/lib-654d88ba862a2954685b.jpg",
+            "name": "apartment_01_4K-1.jpg"
+          },
+          {
+            "id": "lib-5ed66dc253db34144280",
+            "url": "https://feed-api.indigo-dm.ru/media/uploads/zhk-blizkiy/library/lib-5ed66dc253db34144280.jpg",
+            "path": "uploads/zhk-blizkiy/library/lib-5ed66dc253db34144280.jpg",
+            "name": "apartment_04_4K-1.jpg"
+          },
+          {
+            "id": "lib-ada14ee6732b45c0dfd0",
+            "url": "https://feed-api.indigo-dm.ru/media/uploads/zhk-blizkiy/library/lib-ada14ee6732b45c0dfd0.jpg",
+            "path": "uploads/zhk-blizkiy/library/lib-ada14ee6732b45c0dfd0.jpg",
+            "name": "apartment_05_4K-1.jpg"
+          },
+          {
+            "id": "lib-5762ad8f3a6fc853141d",
+            "url": "https://feed-api.indigo-dm.ru/media/uploads/zhk-blizkiy/library/lib-5762ad8f3a6fc853141d.jpg",
+            "path": "uploads/zhk-blizkiy/library/lib-5762ad8f3a6fc853141d.jpg",
+            "name": "apartment_06_4K-1.jpg"
+          },
+          {
+            "id": "lib-880710bafb4aca70de74",
+            "url": "https://feed-api.indigo-dm.ru/media/uploads/zhk-blizkiy/library/lib-880710bafb4aca70de74.jpg",
+            "path": "uploads/zhk-blizkiy/library/lib-880710bafb4aca70de74.jpg",
+            "name": "apartment_02_4K-1.jpg"
+          },
+          {
+            "id": "lib-50422c3ffcdef1808016",
+            "url": "https://feed-api.indigo-dm.ru/media/uploads/zhk-blizkiy/library/lib-50422c3ffcdef1808016.jpg",
+            "path": "uploads/zhk-blizkiy/library/lib-50422c3ffcdef1808016.jpg",
+            "name": "bathroom_mixer_corrected_4K-1.jpg"
+          }
+        ],
+        "position_mode": "end",
+        "position": 1
+      },
+      {
+        "id": "image-rule-1798187598738",
+        "name": "Перестановка 2 → 14",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": [],
+        "from_position": 2,
+        "to_position": 14
+      },
+      {
+        "id": "image-rule-1798187602366",
+        "name": "Перестановка 2 → 14",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": [],
+        "from_position": 2,
+        "to_position": 14
+      },
+      {
+        "id": "image-rule-1798187735934",
+        "name": "Перестановка 2 → 1",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [
+          "6493",
+          "6391",
+          "6359",
+          "6331",
+          "6336",
+          "6345",
+          "6452",
+          "6479",
+          "6371",
+          "6376",
+          "6499"
+        ],
+        "exclude_ids": [],
+        "from_position": 2,
+        "to_position": 1
+      },
+      {
+        "id": "image-rule-1798187742304",
+        "name": "Перестановка 2 → 12",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [
+          "6493",
+          "6391",
+          "6359",
+          "6331",
+          "6336",
+          "6345",
+          "6452",
+          "6479",
+          "6371",
+          "6376",
+          "6499"
+        ],
+        "exclude_ids": [],
+        "from_position": 2,
+        "to_position": 12
+      },
+      {
+        "id": "image-rule-1798187784168",
+        "name": "Перестановка 4 → 2",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [
+          "6493",
+          "6391",
+          "6359",
+          "6331",
+          "6336",
+          "6345",
+          "6452",
+          "6479",
+          "6371",
+          "6376",
+          "6499"
+        ],
+        "exclude_ids": [],
+        "from_position": 4,
+        "to_position": 2
+      },
+      {
+        "id": "image-rule-1798187796034",
+        "name": "Перестановка 4 → 3",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [
+          "6493",
+          "6391",
+          "6359",
+          "6331",
+          "6336",
+          "6345",
+          "6452",
+          "6479",
+          "6371",
+          "6376",
+          "6499"
+        ],
+        "exclude_ids": [],
+        "from_position": 4,
+        "to_position": 3
+      },
+      {
+        "id": "image-rule-1798187832766",
+        "name": "Перестановка 5 → 1",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [
+          "6461",
+          "6377",
+          "6338",
+          "6370",
+          "6468",
+          "6484",
+          "6495",
+          "6355",
+          "6392",
+          "6344",
+          "6332"
+        ],
+        "exclude_ids": [],
+        "from_position": 5,
+        "to_position": 1
+      },
+      {
+        "id": "image-rule-1798187839694",
+        "name": "Перестановка 2 → 12",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [
+          "6461",
+          "6377",
+          "6338",
+          "6370",
+          "6468",
+          "6484",
+          "6495",
+          "6355",
+          "6392",
+          "6344",
+          "6332"
+        ],
+        "exclude_ids": [],
+        "from_position": 2,
+        "to_position": 12
+      },
+      {
+        "id": "image-rule-1798187886493",
+        "name": "Перестановка 3 → 2",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [
+          "6461",
+          "6377",
+          "6338",
+          "6370",
+          "6468",
+          "6484",
+          "6495",
+          "6355",
+          "6392",
+          "6344",
+          "6332"
+        ],
+        "exclude_ids": [],
+        "from_position": 3,
+        "to_position": 2
+      },
+      {
+        "id": "image-rule-1798187894972",
+        "name": "Перестановка 4 → 3",
+        "enabled": true,
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [
+          "6461",
+          "6377",
+          "6338",
+          "6370",
+          "6468",
+          "6484",
+          "6495",
+          "6355",
+          "6392",
+          "6344",
+          "6332"
+        ],
+        "exclude_ids": [],
+        "from_position": 4,
+        "to_position": 3
+      }
+    ]
   },
   "parameter_settings": {
     "lot_values": {},
@@ -73,5 +405,45 @@
         "exclude_ids": []
       }
     ]
-  }
+  },
+  "material_settings": {
+    "logo": "logo.svg",
+    "key_render": "key-render.webp",
+    "background_render": "render-facade.webp",
+    "primary_color": "#004F7B",
+    "background_color": "#1B2C4C",
+    "text_color": "#FFFFFF",
+    "subtitle_color": "#004F7B",
+    "promotion_frame_color": "#004F7B",
+    "promotion_text_color": "#FFFFFF",
+    "palette": [
+      {
+        "name": "Тёмно-синий",
+        "value": "#1B2C4C"
+      },
+      {
+        "name": "Синий",
+        "value": "#004F7B"
+      },
+      {
+        "name": "Кремовый",
+        "value": "#F3F1E6"
+      },
+      {
+        "name": "Белый",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "Графитовый",
+        "value": "#231F20"
+      }
+    ]
+  },
+  "card_settings": {
+    "show_key_render": true,
+    "show_house_badge": false,
+    "show_decoration": false,
+    "show_logo_panel": false
+  },
+  "pending_upload_deletions": []
 }
