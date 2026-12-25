@@ -3794,7 +3794,7 @@
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается уютная 1-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;br&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;/strong&gt;&lt;br&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Кухня с выходом на лоджию, много места под рабочую поверхность&lt;br&gt;• Отдельная гардеробная комната в прихожей.&lt;br&gt;• Светлая спальня 13 кв. м.&lt;br&gt;• Совмещенный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 2 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;br&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;br&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;br&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>4927500</Price>
@@ -3819,56 +3819,6 @@
       <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/interior/01a0c412-af23-7193-b57e-5696bd73c137/01a0c412-af74-7be3-8762-73be43b4c344_36.5-crop.jpg" />
       <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_2/01a0c43a-1ab0-712d-9385-6d03e25b45a7_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
-    </Images>
-    <NewDevelopmentId>15152371</NewDevelopmentId>
-    <Decoration>Предчистовая</Decoration>
-    <Courtyard>
-      <Option>Закрытая территория</Option>
-      <Option>Детская площадка</Option>
-      <Option>Спортивная площадка</Option>
-    </Courtyard>
-    <PassengerElevator>1</PassengerElevator>
-    <FreightElevator>1</FreightElevator>
-    <Floors>19</Floors>
-    <Parking>
-      <Option>Открытая во дворе</Option>
-    </Parking>
-    <HouseType>Монолитный</HouseType>
-    <CeilingHeight>2.7</CeilingHeight>
-    <BalconyOrLoggiaMulti>
-      <Option>Лоджия</Option>
-    </BalconyOrLoggiaMulti>
-  </Ad>
-  <Ad>
-    <Id>6737</Id>
-    <AdStatus>Free</AdStatus>
-    <ContactPhone>+7(906)1828596</ContactPhone>
-    <ContactMethod>По телефону</ContactMethod>
-    <Description>&lt;strong&gt;Продается уютная 1-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;br&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;/strong&gt;&lt;br&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Кухня с выходом на лоджию, много места под рабочую поверхность&lt;br&gt;• Отдельная гардеробная комната в прихожей.&lt;br&gt;• Светлая спальня 13 кв. м.&lt;br&gt;• Совмещенный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 5 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;br&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;br&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;br&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;&lt;br&gt;</Description>
-    <Category>Квартиры</Category>
-    <OperationType>Продам</OperationType>
-    <Price>4927500</Price>
-    <Rooms>1</Rooms>
-    <Square>36.50</Square>
-    <Floor>5</Floor>
-    <MarketType>Новостройка</MarketType>
-    <PropertyRights>Застройщик</PropertyRights>
-    <ApartmentNumber>230</ApartmentNumber>
-    <Status>Квартира</Status>
-    <Address>Азов, ул. Ленина, д. 279 </Address>
-    <Latitude>47.090678</Latitude>
-    <Longitude>39.451411</Longitude>
-    <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6737/2ed32119ad22c439.png" />
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp" />
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg" />
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp" />
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg" />
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp" />
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp" />
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg" />
-      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c412-af23-7193-b57e-5696bd73c137/01a0c412-af74-7be3-8762-73be43b4c344_36.5-crop.jpg" />
-      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_5/01a0c43a-8108-7c4e-aae7-b8d6ecb9dd96_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg" />
     </Images>
     <NewDevelopmentId>15152371</NewDevelopmentId>
     <Decoration>Предчистовая</Decoration>
@@ -11926,7 +11876,7 @@
     <AdStatus>Free</AdStatus>
     <ContactPhone>+7(906)1828596</ContactPhone>
     <ContactMethod>По телефону</ContactMethod>
-    <Description />
+    <Description>&lt;strong&gt;Продается светлая евро 4-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!&lt;/strong&gt; Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.&lt;br&gt;&lt;br&gt;&lt;strong&gt;⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.&lt;/strong&gt;&lt;br&gt;&lt;br&gt;&lt;strong&gt;🏠 О квартире:&lt;/strong&gt;&lt;br&gt;• Большая кухня-столовая 27 кв. м с выходом на лоджию. Комнату удобно разделить на зоны отдыха и приготовления пищи.&lt;br&gt;• Отдельная гардеробная комната в прихожей.&lt;br&gt;• 3 изолированные спальни правильной формы.&lt;br&gt;• Просторный раздельный санузел.&lt;br&gt;• Большие окна с двухкамерными стеклопакетами.&lt;br&gt;• Высота потолков от стяжки — 2,7 м.&lt;br&gt;• 8 этаж.&lt;br&gt;• Предчистовая отделка: штукатурка стен и стяжка пола.&lt;br&gt;&lt;br&gt;&lt;strong&gt;🏢 О жилом комплексе:&lt;/strong&gt;&lt;br&gt;• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.&lt;br&gt;• Панорамное остекление лоджий.&lt;br&gt;• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.&lt;br&gt;• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.&lt;br&gt;• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.&lt;br&gt;• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.&lt;br&gt;• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.&lt;br&gt;• Доступны квартиры в предчистовой отделке и с ремонтом.&lt;br&gt;• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.&lt;br&gt;&lt;br&gt;&lt;strong&gt;📍 Расположение:&lt;/strong&gt;&lt;br&gt;• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.&lt;br&gt;• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.&lt;br&gt;• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.&lt;br&gt;&lt;br&gt;&lt;strong&gt;📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.&lt;/strong&gt;</Description>
     <Category>Квартиры</Category>
     <OperationType>Продам</OperationType>
     <Price>8369400</Price>
@@ -11970,6 +11920,17 @@
     <BalconyOrLoggiaMulti>
       <Option>Лоджия</Option>
     </BalconyOrLoggiaMulti>
+    <LivingSpace>33.2</LivingSpace>
+    <KitchenSpace>26.4</KitchenSpace>
+    <BathroomMulti>
+      <Option>Раздельный</Option>
+    </BathroomMulti>
+    <RoomType>
+      <Option>Изолированные</Option>
+    </RoomType>
+    <NDAdditionally>
+      <Option>Гардеробная</Option>
+    </NDAdditionally>
   </Ad>
   <Ad>
     <Id>6590</Id>

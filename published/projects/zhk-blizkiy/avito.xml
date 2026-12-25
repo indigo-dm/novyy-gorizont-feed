@@ -1,0 +1,1207 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Ads formatVersion="3" target="Avito.ru">
+  <Ad>
+    <Id>6374</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 38.80 м², этаж — 6 из 9. Количество комнат — 1.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>5354400</Price>
+    <Rooms>1</Rooms>
+    <Square>38.80</Square>
+    <Floor>6</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>44</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6374/f4b8b76f38ac78a7.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b486-bb28-784b-bd69-01a79856f41f/01a0b486-bbde-7ebe-b41e-6a4c79e98bd9_44_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6330</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 39.00 м², этаж — 1 из 9. Количество комнат — 1.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>5382000</Price>
+    <Rooms>1</Rooms>
+    <Square>39.00</Square>
+    <Floor>1</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>1</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6330/4c7166175f8ea3ff.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b437-e4bd-7464-8cd8-948436d701c5/01a0b43e-f4c5-7bc1-8394-eb1b9ade7410_1_%D0%BA%D0%B2._1_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6388</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 39.00 м², этаж — 8 из 9. Количество комнат — 1.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>5382000</Price>
+    <Rooms>1</Rooms>
+    <Square>39.00</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>58</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6388/ab7f8129271615a9.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b49f-3a5d-7aaa-a876-ad96c6beecea/01a0b49f-3b57-79ed-b6f2-cf388fe03949_58_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6494</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 56.20 м², этаж — 8 из 9. Количество комнат — 2.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7193600</Price>
+    <Rooms>2</Rooms>
+    <Square>56.20</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>128</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6494/77896462a696108b.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c455-7f8f-79f2-bdc9-fb1dac6dcb4d/01a0c455-7fd2-750a-a7ca-233de58f6728_128_8-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6493</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 58.80 м², этаж — 8 из 9. Количество комнат — 2.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7526400</Price>
+    <Rooms>2</Rooms>
+    <Square>58.80</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>127</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6493/6b639bd41a7a8372.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c454-cfd5-796e-b23f-bd5769b3003e/01a0c454-d015-7f08-a9eb-d9fdb91ad953_127_8-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6461</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 58.90 м², этаж — 4 из 9. Количество комнат — 2.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7539200</Price>
+    <Rooms>2</Rooms>
+    <Square>58.90</Square>
+    <Floor>4</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>95</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6461/931868f5dc4caf99.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c2aa-5eba-7ede-b43e-dd13e3713076/01a0c2aa-5f10-7372-8a52-3fc13aed2a82_95_4-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6391</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.40 м², этаж — 8 из 9. Количество комнат — 2.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7603200</Price>
+    <Rooms>2</Rooms>
+    <Square>59.40</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>61</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6391/3cfa77f8c3c5c7ec.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b4a1-8567-7a1e-8005-09860d1dd549/01a0b4a1-8711-7897-950b-33fbc6d3b82b_61_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6343</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.50 м², этаж — 2 из 9. Количество комнат — 2.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7616000</Price>
+    <Rooms>2</Rooms>
+    <Square>59.50</Square>
+    <Floor>2</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>13</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6343/a23d29e84be91530.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b44c-b53b-7609-a24d-fc09de76878d/01a0b44c-b675-7bfb-8063-0ef8600415e2_13_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6359</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.50 м², этаж — 4 из 9. Количество комнат — 2.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7616000</Price>
+    <Rooms>2</Rooms>
+    <Square>59.50</Square>
+    <Floor>4</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>29</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6359/09bce020c88485e7.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b46c-159d-7781-a43c-2732a5c6b357/01a0b46c-16d1-797e-a51d-d1fa023efaaf_29_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6375</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.50 м², этаж — 6 из 9. Количество комнат — 2.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7616000</Price>
+    <Rooms>2</Rooms>
+    <Square>59.50</Square>
+    <Floor>6</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>45</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6375/85ad72c9385f9d4b.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b487-3711-71fa-84a9-b4130b893271/01a0b487-37f8-7f34-8944-e7a997c3d909_45_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6331</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.80 м², этаж — 1 из 9. Количество комнат — 2.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7654400</Price>
+    <Rooms>2</Rooms>
+    <Square>59.80</Square>
+    <Floor>1</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>2</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6331/d69eb334dd1f025a.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b439-01f2-76fa-98da-d25294248ebb/01a0b43f-0562-7653-8c40-b35b72c73c90_2_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6336</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 61.50 м², этаж — 1 из 9. Количество комнат — 2.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7872000</Price>
+    <Rooms>2</Rooms>
+    <Square>61.50</Square>
+    <Floor>1</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>7</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6336/494a21faa72c4c5d.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b440-b444-7ec4-8c64-0ce5b2bc2c4c/01a0b440-b5a6-79ca-bb5d-f5e09141749c_7_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6393</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.30 м², этаж — 8 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7531100</Price>
+    <Rooms>3</Rooms>
+    <Square>59.30</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>63</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6393/ab76eaf03a4fe956.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b4a6-1726-75b8-a714-4e2c42244d0c/01a0b4a6-184a-7a1f-8ddd-fa168659e79f_63_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6345</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.40 м², этаж — 2 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7543800</Price>
+    <Rooms>3</Rooms>
+    <Square>59.40</Square>
+    <Floor>2</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>15</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6345/cf3eb6c8b1ea33d9.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b44d-e20a-76b5-9454-028fbacc8377/01a0b44d-e344-79a1-9378-b798b98920da_15_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6361</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.40 м², этаж — 4 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7543800</Price>
+    <Rooms>3</Rooms>
+    <Square>59.40</Square>
+    <Floor>4</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>31</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6361/d038a8f00bfe0bd4.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b46d-2652-7656-934c-fa79f268b973/01a0b46d-2778-7e60-8a96-dc6fff3682d5_31_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6377</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.40 м², этаж — 6 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7543800</Price>
+    <Rooms>3</Rooms>
+    <Square>59.40</Square>
+    <Floor>6</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>47</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6377/a7a49d6b07ae4554.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b488-5e76-725e-8880-71bd058f9d97/01a0b488-5f17-7796-a95c-a26f9f26b785_47_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6333</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.90 м², этаж — 1 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7607300</Price>
+    <Rooms>3</Rooms>
+    <Square>59.90</Square>
+    <Floor>1</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>4</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6333/52463f2865821d02.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b43f-899c-7ea5-bdac-a7ea9a4178da/01a0b43f-8aa5-7c54-b0fa-ec26dc5c4772_4_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6386</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 61.60 м², этаж — 8 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7823200</Price>
+    <Rooms>3</Rooms>
+    <Square>61.60</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>56</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6386/f909294d617b735e.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b49e-25fc-7d3d-b35c-5d28aaa669c1/01a0b4a4-f53f-7e60-9206-014f8f6e9494_56_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6338</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 61.80 м², этаж — 2 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7848600</Price>
+    <Rooms>3</Rooms>
+    <Square>61.80</Square>
+    <Floor>2</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>8</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6338/f762c3e566c8bd57.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b448-2a9d-7e5c-9c1c-a545880ac5d3/01a0b448-2b9d-7ae5-9f70-347cd142b33f_8_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6354</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 61.80 м², этаж — 4 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7848600</Price>
+    <Rooms>3</Rooms>
+    <Square>61.80</Square>
+    <Floor>4</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>24</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6354/7b727013779f7d2b.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b469-d0ed-7059-a6bc-62e836abd9ac/01a0b469-d208-77e6-aff1-d129f752e8e6_24_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6370</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 61.80 м², этаж — 6 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7848600</Price>
+    <Rooms>3</Rooms>
+    <Square>61.80</Square>
+    <Floor>6</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>40</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6370/0a4392b255e040c8.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b484-67e8-7026-851f-f4e1b3eeecd4/01a0b484-68ed-78c1-bb49-33db5e1f16ba_40_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6500</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 62.10 м², этаж — 8 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7886700</Price>
+    <Rooms>3</Rooms>
+    <Square>62.10</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>134</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6500/28c4689e1bfa920b.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c459-3f19-793b-9188-381a747cf17d/01a0c459-3f5e-7eb6-a9a1-021b54b099a3_134_8-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6334</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 62.30 м², этаж — 1 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7912100</Price>
+    <Rooms>3</Rooms>
+    <Square>62.30</Square>
+    <Floor>1</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>5</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6334/ba18ccbf339ad584.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b43f-f74f-78c2-b25d-a1065da525aa/01a0b43f-f89a-7627-98e2-86be8f4e6d30_5_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6452</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 62.30 м², этаж — 2 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7912100</Price>
+    <Rooms>3</Rooms>
+    <Square>62.30</Square>
+    <Floor>2</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>86</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6452/377f11242a709671.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b4da-60c4-7eab-aa14-50d3adeec40d/01a0b4da-6102-74d2-ab97-2a884420d202_86_2-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_2/01a0b4f0-4dc3-7835-b788-84eee9234d03_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_2.png" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6468</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 62.30 м², этаж — 4 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7912100</Price>
+    <Rooms>3</Rooms>
+    <Square>62.30</Square>
+    <Floor>4</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>102</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6468/64cd73ecc70c322a.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c443-10f0-78ef-b283-e0bf801a3f4e/01a0c443-1149-7eea-9e11-ce7aff57818c_102_4-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6484</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 62.30 м², этаж — 6 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>7912100</Price>
+    <Rooms>3</Rooms>
+    <Square>62.30</Square>
+    <Floor>6</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>118</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6484/538dfb21320b3522.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c44e-3930-796b-974b-d1567a523125/01a0c44e-3972-7d69-9ea6-89204310d0ba_118_6-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_6/01a0b4f6-154a-7d09-b887-43d8ae10cabb_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_6.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6495</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 65.70 м², этаж — 8 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>8212500</Price>
+    <Rooms>3</Rooms>
+    <Square>65.70</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>129</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6495/498e62f19c8b8d70.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c456-0718-7a4f-8a48-f8548b99bb72/01a0c456-075d-773e-85ac-c935b7d9a3db_129_8-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6447</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 65.80 м², этаж — 2 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>8225000</Price>
+    <Rooms>3</Rooms>
+    <Square>65.80</Square>
+    <Floor>2</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>81</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6447/bd818f7bee56bffa.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b4d7-67f4-7730-ada9-809010f5f4e0/01a0b4d7-6833-7533-b1e5-6cd0d65f43e7_81_2-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_2/01a0b4f0-4dc3-7835-b788-84eee9234d03_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_2.png" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6463</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 65.80 м², этаж — 4 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>8225000</Price>
+    <Rooms>3</Rooms>
+    <Square>65.80</Square>
+    <Floor>4</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>97</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6463/4a856401246939f6.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c2b7-5db5-7988-878e-8840a9cbb66b/01a0c2b7-5e20-7363-9eb0-02f2f0b71e34_97_4-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6479</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 65.80 м², этаж — 6 из 9. Количество комнат — 3.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>8225000</Price>
+    <Rooms>3</Rooms>
+    <Square>65.80</Square>
+    <Floor>6</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>113</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6479/f1b6b69fb8c97f28.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c44b-432d-7d9d-9203-78ef38aea91f/01a0c44b-4378-7962-ba7c-b692f3a58865_113_6-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_6/01a0b4f6-154a-7d09-b887-43d8ae10cabb_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_6.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6387</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 72.10 м², этаж — 8 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>8868300</Price>
+    <Rooms>4</Rooms>
+    <Square>72.10</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>57</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6387/bcfd62e5c0b05b57.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b49e-cbd0-7f0d-9b6a-befd4f025b3b/01a0b49e-cd41-7584-be1a-dd74cfcf912c_57_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6339</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 72.20 м², этаж — 2 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>8880600</Price>
+    <Rooms>4</Rooms>
+    <Square>72.20</Square>
+    <Floor>2</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>9</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6339/56d161f3b8e55713.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b448-e91b-7156-b641-aa8017a987ab/01a0b448-ea6c-79ad-beee-c7a0b996cfa0_9_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6355</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 72.20 м², этаж — 4 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>8880600</Price>
+    <Rooms>4</Rooms>
+    <Square>72.20</Square>
+    <Floor>4</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>25</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6355/73ef1e45967adc06.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b46a-442f-7edc-8971-d44d6decf4b1/01a0b46a-4550-70d2-8012-d8ab3e85d1cc_25_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6371</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 72.20 м², этаж — 6 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>8880600</Price>
+    <Rooms>4</Rooms>
+    <Square>72.20</Square>
+    <Floor>6</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>41</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6371/e479fddf0b26b7db.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b485-11ed-778e-856b-2ce4d03dd7f4/01a0b485-1315-78a4-97c4-0d01ca3ca4b8_41_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6335</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 72.40 м², этаж — 1 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>8905200</Price>
+    <Rooms>4</Rooms>
+    <Square>72.40</Square>
+    <Floor>1</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>6</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6335/fff7f9674c4562c4.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b440-5c1d-73d5-8148-59c973064d2e/01a0b440-5d7a-79ba-be14-69b614dc1729_6_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6392</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 76.80 м², этаж — 8 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>9446400</Price>
+    <Rooms>4</Rooms>
+    <Square>76.80</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>62</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6392/a183fef5d4530190.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b4a5-9a05-7dd6-bb24-b05add241d04/01a0b4a5-9b75-7df7-bab9-02f75e1cab76_62_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6344</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 76.90 м², этаж — 2 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>9458700</Price>
+    <Rooms>4</Rooms>
+    <Square>76.90</Square>
+    <Floor>2</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>14</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6344/912f18f12f0d528e.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b44d-5aeb-7ecf-abc3-a056f819ea59/01a0b44d-5c2a-7140-a82b-1b0175b1eb08_14_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6376</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 76.90 м², этаж — 6 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>9458700</Price>
+    <Rooms>4</Rooms>
+    <Square>76.90</Square>
+    <Floor>6</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>46</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6376/819e570a34ee0f37.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b487-c2af-7835-b18f-25257ee400e6/01a0b487-c3a4-7c44-ae59-2d6773608ce4_46_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6332</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 77.30 м², этаж — 1 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>9507900</Price>
+    <Rooms>4</Rooms>
+    <Square>77.30</Square>
+    <Floor>1</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>3</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6332/0f0172d095b6279a.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b439-f228-7b3a-8ce5-5c99e6069fd3/01a0b43f-18e9-746c-b706-d61583b1e4d0_3_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6499</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 77.80 м², этаж — 8 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>9569400</Price>
+    <Rooms>4</Rooms>
+    <Square>77.80</Square>
+    <Floor>8</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>133</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6499/e764525b667d3218.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c458-7e6d-7ea0-a171-2cb4523b9b96/01a0c458-7ef4-7724-941d-8d16f31e9351_133_8-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6451</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 77.90 м², этаж — 2 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>9581700</Price>
+    <Rooms>4</Rooms>
+    <Square>77.90</Square>
+    <Floor>2</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>85</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6451/01e319c118af08c8.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0b4d9-df7f-79c0-ae51-ad04f7fc71a1/01a0b4d9-dfd5-7e1a-8223-1f156235c40f_85_2-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_2/01a0b4f0-4dc3-7835-b788-84eee9234d03_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_2.png" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6467</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 77.90 м², этаж — 4 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>9581700</Price>
+    <Rooms>4</Rooms>
+    <Square>77.90</Square>
+    <Floor>4</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>101</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6467/d549965b80fe24c5.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c442-3aec-7c9c-b055-c5cedc46baf1/01a0c442-3b47-7637-99e6-60b437e2b4b1_101_4-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+  <Ad>
+    <Id>6483</Id>
+    <AdStatus>Free</AdStatus>
+    <ContactPhone>+7(906)1864185</ContactPhone>
+    <ContactMethod>По телефону</ContactMethod>
+    <Description>Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 77.90 м², этаж — 6 из 9. Количество комнат — 4.</Description>
+    <Category>Квартиры</Category>
+    <OperationType>Продам</OperationType>
+    <Price>9581700</Price>
+    <Rooms>4</Rooms>
+    <Square>77.90</Square>
+    <Floor>6</Floor>
+    <MarketType>Новостройка</MarketType>
+    <PropertyRights>Застройщик</PropertyRights>
+    <ApartmentNumber>117</ApartmentNumber>
+    <Status>Квартира</Status>
+    <Address>Батайск, Микрорайон Авиагородок, 35</Address>
+    <Latitude>47.123643</Latitude>
+    <Longitude>39.776814</Longitude>
+    <Images>
+      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6483/be496f073e3b689a.png" />
+      <Image url="https://developer.granidevelopment.ru/media/interior/01a0c44d-b52b-7055-9ac4-97b42d0fee42/01a0c44d-b576-7181-b548-63610529236a_117_6-crop.jpg" />
+      <Image url="https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_6/01a0b4f6-154a-7d09-b887-43d8ae10cabb_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_6.jpeg" />
+    </Images>
+    <NewDevelopmentId>15973683</NewDevelopmentId>
+    <Floors>9</Floors>
+    <HouseType>Монолитно-кирпичный</HouseType>
+  </Ad>
+</Ads>

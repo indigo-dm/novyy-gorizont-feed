@@ -1,41 +1,41 @@
 {
   "slug": "teatral",
   "project": "ЖК Театрал",
-  "checked_at": "2026-12-24T00:23:48+03:00",
-  "source_ads": 20,
-  "full_ads": 20,
+  "checked_at": "2026-12-25T00:19:00+03:00",
+  "source_ads": 18,
+  "full_ads": 18,
   "excluded_ads": 0,
-  "unique_plans": 15,
+  "unique_plans": 14,
   "source_tag_counts": {
-    "AdStatus": 20,
-    "Address": 20,
-    "BalconyOrLoggiaMulti": 18,
-    "BuiltYear": 20,
-    "Category": 20,
-    "ContactMethod": 20,
-    "ContactPhone": 20,
-    "Decoration": 20,
-    "Description": 20,
-    "Floor": 20,
-    "Floors": 20,
-    "HouseType": 20,
-    "Id": 20,
-    "KitchenSpace": 20,
-    "Latitude": 20,
-    "LivingSpace": 20,
-    "Longitude": 20,
-    "ManagerName": 20,
-    "MarketType": 20,
-    "NewDevelopmentId": 20,
-    "OperationType": 20,
-    "Price": 20,
-    "PropertyRights": 20,
-    "RoomType": 20,
-    "Rooms": 20,
-    "Square": 20,
-    "Status": 20,
-    "VideoURL": 19,
-    "BathroomMulti": 18
+    "AdStatus": 18,
+    "Address": 18,
+    "BalconyOrLoggiaMulti": 16,
+    "BuiltYear": 18,
+    "Category": 18,
+    "ContactMethod": 18,
+    "ContactPhone": 18,
+    "Decoration": 18,
+    "Description": 18,
+    "Floor": 18,
+    "Floors": 18,
+    "HouseType": 18,
+    "Id": 18,
+    "KitchenSpace": 18,
+    "Latitude": 18,
+    "LivingSpace": 18,
+    "Longitude": 18,
+    "ManagerName": 18,
+    "MarketType": 18,
+    "NewDevelopmentId": 18,
+    "OperationType": 18,
+    "Price": 18,
+    "PropertyRights": 18,
+    "RoomType": 18,
+    "Rooms": 18,
+    "Square": 18,
+    "Status": 18,
+    "VideoURL": 17,
+    "BathroomMulti": 16
   },
   "parameter_catalog": [
     {
@@ -647,196 +647,6 @@
         "VideoURL": "https://rutube.ru/shorts/5ceb3098f27243772def9b3f3b5ef6a6/"
       },
       "source_description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается большая светлая 2-комнатная квартира 70 кв.м. в новостройке в центре Ростова. Дом сдан.<br><br>Планировка<br>– 2 изолированные комнаты<br>– кухня 15,6 кв.м.<br>– 2 санузла<br>– 3 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-      "excluded_from_feed": false
-    },
-    {
-      "id": "10479550",
-      "house_id": "4974615",
-      "house": "Дом · ID 4974615",
-      "rooms": "2",
-      "area": "70.2",
-      "floor": "4",
-      "floors": "17",
-      "price": "14742000",
-      "decoration": "Без отделки",
-      "plan_id": "plan-fdab7ad4fcca",
-      "card_version": "714a402f326e5811",
-      "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479550.webp",
-      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479550.webp",
-      "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479550.png",
-      "promotion": null,
-      "source_images": [
-        {
-          "id": "src-7e3f9a852352",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/62beaad9bd078.png",
-          "position": 1
-        },
-        {
-          "id": "src-427a0d6778af",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/62a047cd2e4b5.jpg",
-          "position": 2
-        },
-        {
-          "id": "src-5d07aab49d43",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/631746ab9a20d.jpg",
-          "position": 3
-        },
-        {
-          "id": "src-cbbe195ba5fc",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593c822f481.jpg",
-          "position": 4
-        },
-        {
-          "id": "src-b12a0daa35d3",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593c9ef2f01.jpg",
-          "position": 5
-        },
-        {
-          "id": "src-d3aa6e2792f7",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593cb07028e.jpg",
-          "position": 6
-        },
-        {
-          "id": "src-284c513156d3",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593cbf7d684.jpg",
-          "position": 7
-        },
-        {
-          "id": "src-618eb5e848eb",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593ce227fbf.jpg",
-          "position": 8
-        },
-        {
-          "id": "src-f4bd804dade9",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/675942d897cf8.JPG",
-          "position": 9
-        },
-        {
-          "id": "src-c2119a2dd5b1",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/62bef48708247.png",
-          "position": 10
-        }
-      ],
-      "feed_images": [
-        {
-          "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479550/714a402f326e5811.png",
-          "kind": "generated"
-        },
-        {
-          "id": "src-7e3f9a852352",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/62beaad9bd078.png",
-          "kind": "source"
-        },
-        {
-          "id": "src-427a0d6778af",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/62a047cd2e4b5.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-5d07aab49d43",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/631746ab9a20d.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-cbbe195ba5fc",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593c822f481.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-b12a0daa35d3",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593c9ef2f01.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-d3aa6e2792f7",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593cb07028e.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-284c513156d3",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593cbf7d684.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-618eb5e848eb",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593ce227fbf.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-f4bd804dade9",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/675942d897cf8.JPG",
-          "kind": "source"
-        },
-        {
-          "id": "src-c2119a2dd5b1",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/62bef48708247.png",
-          "kind": "source"
-        }
-      ],
-      "feed_parameters": {},
-      "avito_section": {},
-      "housing_group": {
-        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
-      },
-      "source_tags": [
-        "AdStatus",
-        "Address",
-        "BalconyOrLoggiaMulti",
-        "BathroomMulti",
-        "BuiltYear",
-        "Category",
-        "ContactMethod",
-        "ContactPhone",
-        "Decoration",
-        "Description",
-        "Floor",
-        "Floors",
-        "HouseType",
-        "Id",
-        "KitchenSpace",
-        "Latitude",
-        "LivingSpace",
-        "Longitude",
-        "ManagerName",
-        "MarketType",
-        "NewDevelopmentId",
-        "OperationType",
-        "Price",
-        "PropertyRights",
-        "RoomType",
-        "Rooms",
-        "Square",
-        "Status",
-        "VideoURL"
-      ],
-      "source_values": {
-        "Id": "10479550",
-        "ContactMethod": "По телефону и в сообщениях",
-        "ManagerName": "Отдел продаж",
-        "ContactPhone": "+78632043586",
-        "Category": "Квартиры",
-        "OperationType": "Продам",
-        "PropertyRights": "Застройщик",
-        "Address": "Ростов-на-Дону, улица Максима Горького, 295, Ростовская область",
-        "Latitude": "47.232951",
-        "Longitude": "39.742723",
-        "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается большая светлая 2-комнатная квартира 70,2 кв.м. в новостройке в центре Ростова. Дом сдан.<br><br>Планировка<br>– 2 изолированные комнаты<br>– кухня 15,6 кв.м.<br>– 2 санузла<br>– панорамные окна<br>– 4 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "14742000",
-        "Square": "70.2",
-        "Decoration": "Без отделки",
-        "Floor": "4",
-        "Status": "Квартира",
-        "MarketType": "Новостройка",
-        "NewDevelopmentId": "4974615",
-        "Rooms": "2",
-        "BuiltYear": "2024",
-        "Floors": "17",
-        "HouseType": "Монолитно-кирпичный",
-        "AdStatus": "Free",
-        "VideoURL": "https://rutube.ru/shorts/5ceb3098f27243772def9b3f3b5ef6a6/"
-      },
-      "source_description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается большая светлая 2-комнатная квартира 70,2 кв.м. в новостройке в центре Ростова. Дом сдан.<br><br>Планировка<br>– 2 изолированные комнаты<br>– кухня 15,6 кв.м.<br>– 2 санузла<br>– панорамные окна<br>– 4 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
       "excluded_from_feed": false
     },
     {
@@ -1596,196 +1406,6 @@
         "VideoURL": "https://rutube.ru/video/ef275edc4b0aae16125311bd07f3a9de/"
       },
       "source_description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 3-комнатная квартира 89,2 кв.м. в новостройке у парка Революции. Дом сдан.<br><br>Планировка<br>– свободная планировка – создайте свое индивидуальное пространство<br>– увеличенное остекление<br>– юго-восточная сторона<br>– 2 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br><br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br><br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Подземный паркинг<br>• Впечатляющие стильные холлы<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-      "excluded_from_feed": false
-    },
-    {
-      "id": "10479496",
-      "house_id": "4974615",
-      "house": "Дом · ID 4974615",
-      "rooms": "3",
-      "area": "89.4",
-      "floor": "10",
-      "floors": "17",
-      "price": "18774000",
-      "decoration": "Без отделки",
-      "plan_id": "plan-ed875b5467e4",
-      "card_version": "9fd336466e1add54",
-      "image": "https://feed-api.indigo-dm.ru/media/projects/teatral/previews/10479496.webp",
-      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/teatral/thumbnails/10479496.webp",
-      "final_image": "https://feed-api.indigo-dm.ru/media/projects/teatral/images/10479496.png",
-      "promotion": null,
-      "source_images": [
-        {
-          "id": "src-756977247714",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/62bee11e4576f.png",
-          "position": 1
-        },
-        {
-          "id": "src-427a0d6778af",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/62a047cd2e4b5.jpg",
-          "position": 2
-        },
-        {
-          "id": "src-5d07aab49d43",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/631746ab9a20d.jpg",
-          "position": 3
-        },
-        {
-          "id": "src-cbbe195ba5fc",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593c822f481.jpg",
-          "position": 4
-        },
-        {
-          "id": "src-b12a0daa35d3",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593c9ef2f01.jpg",
-          "position": 5
-        },
-        {
-          "id": "src-d3aa6e2792f7",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593cb07028e.jpg",
-          "position": 6
-        },
-        {
-          "id": "src-284c513156d3",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593cbf7d684.jpg",
-          "position": 7
-        },
-        {
-          "id": "src-618eb5e848eb",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593ce227fbf.jpg",
-          "position": 8
-        },
-        {
-          "id": "src-f4bd804dade9",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/675942d897cf8.JPG",
-          "position": 9
-        },
-        {
-          "id": "src-c2119a2dd5b1",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/62bef48708247.png",
-          "position": 10
-        }
-      ],
-      "feed_images": [
-        {
-          "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479496/9fd336466e1add54.png",
-          "kind": "generated"
-        },
-        {
-          "id": "src-756977247714",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/62bee11e4576f.png",
-          "kind": "source"
-        },
-        {
-          "id": "src-427a0d6778af",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/62a047cd2e4b5.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-5d07aab49d43",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/631746ab9a20d.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-cbbe195ba5fc",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593c822f481.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-b12a0daa35d3",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593c9ef2f01.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-d3aa6e2792f7",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593cb07028e.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-284c513156d3",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593cbf7d684.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-618eb5e848eb",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/67593ce227fbf.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-f4bd804dade9",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/675942d897cf8.JPG",
-          "kind": "source"
-        },
-        {
-          "id": "src-c2119a2dd5b1",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/62bef48708247.png",
-          "kind": "source"
-        }
-      ],
-      "feed_parameters": {},
-      "avito_section": {},
-      "housing_group": {
-        "key": "0148292867e8570cfa0d2cbc30527396a0eb9b2bab5eddfd1bffddeb1845d9b9"
-      },
-      "source_tags": [
-        "AdStatus",
-        "Address",
-        "BalconyOrLoggiaMulti",
-        "BathroomMulti",
-        "BuiltYear",
-        "Category",
-        "ContactMethod",
-        "ContactPhone",
-        "Decoration",
-        "Description",
-        "Floor",
-        "Floors",
-        "HouseType",
-        "Id",
-        "KitchenSpace",
-        "Latitude",
-        "LivingSpace",
-        "Longitude",
-        "ManagerName",
-        "MarketType",
-        "NewDevelopmentId",
-        "OperationType",
-        "Price",
-        "PropertyRights",
-        "RoomType",
-        "Rooms",
-        "Square",
-        "Status",
-        "VideoURL"
-      ],
-      "source_values": {
-        "Id": "10479496",
-        "ContactMethod": "По телефону и в сообщениях",
-        "ManagerName": "Отдел продаж",
-        "ContactPhone": "+78632043586",
-        "Category": "Квартиры",
-        "OperationType": "Продам",
-        "PropertyRights": "Застройщик",
-        "Address": "Ростов-на-Дону, улица Максима Горького, 295, Ростовская область",
-        "Latitude": "47.232951",
-        "Longitude": "39.742723",
-        "Description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 3-комнатная квартира 89,4 кв.м. в новостройке у парка Революции. Дом сдан.<br><br>Планировка<br>– свободная планировка – создайте свое индивидуальное пространство<br>– панорамные окна<br>– юго-восточная сторона<br>– 10 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
-        "Price": "18774000",
-        "Square": "89.4",
-        "Decoration": "Без отделки",
-        "Floor": "10",
-        "Status": "Квартира",
-        "MarketType": "Новостройка",
-        "NewDevelopmentId": "4974615",
-        "Rooms": "3",
-        "BuiltYear": "2024",
-        "Floors": "17",
-        "HouseType": "Монолитно-кирпичный",
-        "AdStatus": "Free",
-        "VideoURL": "https://rutube.ru/video/ef275edc4b0aae16125311bd07f3a9de/"
-      },
-      "source_description": "Закрытие продаж! Последние квартиры в статусной локации Ростова.<br>Продается просторная 3-комнатная квартира 89,4 кв.м. в новостройке у парка Революции. Дом сдан.<br><br>Планировка<br>– свободная планировка – создайте свое индивидуальное пространство<br>– панорамные окна<br>– юго-восточная сторона<br>– 10 этаж<br><br>Локация<br>Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:<br>– Школа - 2 мин.<br>– Детский сад - 5 мин.<br>– Медицинский центр - 3 мин.<br>– Ул. Пушкинская - 3 мин.<br>– Парк Революции - 4 мин.<br><br>ЖК \"Театрал\"<br>Дом бизнес-класса с выразительной архитектурой в центре Ростова. <br>• Премиум локация<br>• Собственная котельная<br>• 5-6 квартир на этаже<br>• Закрытая территория<br>• Впечатляющие стильные холлы<br>• Подземный паркинг<br>• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов<br>• Кафе, супермаркеты на 1 этаже<br><br>Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!",
       "excluded_from_feed": false
     },
     {

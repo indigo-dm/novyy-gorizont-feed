@@ -1,0 +1,153 @@
+{
+  "project": "ЖК Близкий",
+  "slug": "zhk-blizkiy",
+  "upload_url": "https://github.com/indigo-dm/novyy-gorizont-feed/upload/main/projects/zhk-blizkiy/assets",
+  "upload_service_url": "https://feed-api.indigo-dm.ru",
+  "items": [
+    {
+      "key": "asset-15484805f551",
+      "name": "Ключевой рендер",
+      "description": "Главное изображение проекта в левой части макета.",
+      "filename": "key-render.webp",
+      "required": true,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/assets/key-render.webp",
+      "active_for": [
+        "key_render"
+      ],
+      "uploaded": false
+    },
+    {
+      "key": "asset-145770c269c5",
+      "name": "Логотип",
+      "description": "Основной логотип объекта для брендированных карточек.",
+      "filename": "logo.svg",
+      "required": true,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/assets/logo.svg",
+      "active_for": [
+        "logo"
+      ],
+      "uploaded": false
+    },
+    {
+      "key": "asset-3eb75cdd271e",
+      "name": "Фоновый рендер",
+      "description": "Изображение, используемое фоном брендированной карточки.",
+      "filename": "render-facade.webp",
+      "required": true,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/assets/render-facade.webp",
+      "active_for": [
+        "background_render"
+      ],
+      "uploaded": false
+    },
+    {
+      "key": "asset-3f4be5adeaf7",
+      "name": "Близкий · синий",
+      "description": "Дополнительный вариант фирменного логотипа объекта.",
+      "filename": "logo-blue.svg",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/assets/logo-blue.svg",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-96baae2bd2cc",
+      "name": "Близкий · тёмный",
+      "description": "Дополнительный вариант фирменного логотипа объекта.",
+      "filename": "logo-dark.svg",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/assets/logo-dark.svg",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-a6c831c81b45",
+      "name": "РСК",
+      "description": "Дополнительный вариант фирменного логотипа объекта.",
+      "filename": "logo-rsk.svg",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/assets/logo-rsk.svg",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-67e51a10d47f",
+      "name": "Вечерний фасад",
+      "description": "Дополнительный фирменный рендер объекта.",
+      "filename": "render-evening.webp",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/assets/render-evening.webp",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-f08b690c5bea",
+      "name": "Боковой фасад",
+      "description": "Дополнительный фирменный рендер объекта.",
+      "filename": "render-side.webp",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/assets/render-side.webp",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-7face4a4fe83",
+      "name": "Вид с улицы",
+      "description": "Дополнительный фирменный рендер объекта.",
+      "filename": "render-street.webp",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/assets/render-street.webp",
+      "active_for": [],
+      "uploaded": false
+    }
+  ],
+  "current": {
+    "logo": "logo.svg",
+    "key_render": "key-render.webp",
+    "background_render": "render-facade.webp"
+  },
+  "brand": {
+    "green": "#004F7B",
+    "background_color": "#1B2C4C",
+    "text_color": "#FFFFFF",
+    "subtitle_color": "#004F7B",
+    "promotion_frame_color": "#004F7B",
+    "promotion_text_color": "#FFFFFF",
+    "green_dark": "#1B2C4C",
+    "gold": "#004F7B",
+    "gray": "#1B2C4C",
+    "white": "#FFFFFF",
+    "font": "Manrope",
+    "palette": [
+      {
+        "name": "Тёмно-синий",
+        "value": "#1B2C4C"
+      },
+      {
+        "name": "Синий",
+        "value": "#004F7B"
+      },
+      {
+        "name": "Кремовый",
+        "value": "#F3F1E6"
+      },
+      {
+        "name": "Белый",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "Графитовый",
+        "value": "#231F20"
+      }
+    ]
+  }
+}

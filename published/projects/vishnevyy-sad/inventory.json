@@ -1,37 +1,37 @@
 {
   "slug": "vishnevyy-sad",
   "project": "ЖК Вишнёвый сад",
-  "checked_at": "2026-12-24T00:19:24+03:00",
-  "source_ads": 279,
-  "full_ads": 279,
+  "checked_at": "2026-12-25T00:19:09+03:00",
+  "source_ads": 278,
+  "full_ads": 278,
   "excluded_ads": 0,
   "unique_plans": 82,
   "source_tag_counts": {
-    "AdStatus": 279,
-    "Address": 279,
+    "AdStatus": 278,
+    "Address": 278,
     "BuiltYear": 136,
-    "Category": 279,
-    "ContactMethod": 279,
-    "ContactPhone": 279,
-    "Decoration": 279,
-    "Description": 279,
-    "Floor": 279,
-    "Floors": 279,
-    "HouseType": 279,
-    "Id": 279,
-    "KitchenSpace": 279,
-    "Latitude": 251,
-    "LivingSpace": 279,
-    "Longitude": 251,
-    "ManagerName": 279,
-    "MarketType": 279,
-    "NewDevelopmentId": 279,
-    "OperationType": 279,
-    "Price": 279,
-    "PropertyRights": 279,
-    "Rooms": 279,
-    "Square": 279,
-    "Status": 279
+    "Category": 278,
+    "ContactMethod": 278,
+    "ContactPhone": 278,
+    "Decoration": 278,
+    "Description": 278,
+    "Floor": 278,
+    "Floors": 278,
+    "HouseType": 278,
+    "Id": 278,
+    "KitchenSpace": 278,
+    "Latitude": 250,
+    "LivingSpace": 278,
+    "Longitude": 250,
+    "ManagerName": 278,
+    "MarketType": 278,
+    "NewDevelopmentId": 278,
+    "OperationType": 278,
+    "Price": 278,
+    "PropertyRights": 278,
+    "Rooms": 278,
+    "Square": 278,
+    "Status": 278
   },
   "parameter_catalog": [
     {
@@ -39151,169 +39151,6 @@
         "Description": "Первый жилой комплекс в Аксае, созданный по принципам ответственного девелопмента.",
         "Price": "7327600",
         "Square": "52.34",
-        "Decoration": "Без отделки",
-        "Floor": "1",
-        "Status": "Квартира",
-        "MarketType": "Новостройка",
-        "NewDevelopmentId": "9464279",
-        "Rooms": "2",
-        "Floors": "9",
-        "HouseType": "Монолитно-кирпичный",
-        "AdStatus": "Free"
-      },
-      "source_description": "Первый жилой комплекс в Аксае, созданный по принципам ответственного девелопмента.",
-      "excluded_from_feed": false
-    },
-    {
-      "id": "13832750",
-      "house_id": "9464279",
-      "house": "Дом · ID 9464279",
-      "rooms": "2",
-      "area": "58.54",
-      "floor": "1",
-      "floors": "9",
-      "price": "8488300",
-      "decoration": "Без отделки",
-      "plan_id": "plan-64c7e8106f26",
-      "card_version": "e110bdad1ab9c2b4",
-      "image": "https://feed-api.indigo-dm.ru/media/projects/vishnevyy-sad/previews/13832750.webp",
-      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/vishnevyy-sad/thumbnails/13832750.webp",
-      "final_image": "https://feed-api.indigo-dm.ru/media/projects/vishnevyy-sad/images/13832750.png",
-      "promotion": null,
-      "source_images": [
-        {
-          "id": "src-6bb802986909",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/0654e7ad525d04ef00dddf030f8580c3.png",
-          "position": 1
-        },
-        {
-          "id": "src-5cb60c6fd14f",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/cb2f2d9a492d23b3f3fb1a428b48daeb.png",
-          "position": 2
-        },
-        {
-          "id": "src-b040c37e1715",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a00c5930.jpg",
-          "position": 3
-        },
-        {
-          "id": "src-9ead460df0d9",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a1c6c351.jpg",
-          "position": 4
-        },
-        {
-          "id": "src-2edf9c52ac82",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a62242ee.jpg",
-          "position": 5
-        },
-        {
-          "id": "src-5c37f3bbff91",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88aa90acca.jpg",
-          "position": 6
-        },
-        {
-          "id": "src-5daac3957db8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/678e47cf92ab4.jpg",
-          "position": 7
-        },
-        {
-          "id": "src-994afcc9bf88",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/307ddda48d058ec445e3427889684809.jpg",
-          "position": 8
-        }
-      ],
-      "feed_images": [
-        {
-          "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/vishnevyy-sad/images/13832750/e110bdad1ab9c2b4.png",
-          "kind": "generated"
-        },
-        {
-          "id": "src-6bb802986909",
-          "url": "https://pb12296.profitbase.ru/uploads/preset/12296/0654e7ad525d04ef00dddf030f8580c3.png",
-          "kind": "source"
-        },
-        {
-          "id": "src-5cb60c6fd14f",
-          "url": "https://pb12296.profitbase.ru/uploads/house/12296/cb2f2d9a492d23b3f3fb1a428b48daeb.png",
-          "kind": "source"
-        },
-        {
-          "id": "src-b040c37e1715",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a00c5930.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-9ead460df0d9",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a1c6c351.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-2edf9c52ac82",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88a62242ee.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-5c37f3bbff91",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/64e88aa90acca.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-5daac3957db8",
-          "url": "https://pb12296.profitbase.ru/uploads/building_image/12296/678e47cf92ab4.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-994afcc9bf88",
-          "url": "https://pb12296.profitbase.ru/uploads/layout/12296/307ddda48d058ec445e3427889684809.jpg",
-          "kind": "source"
-        }
-      ],
-      "feed_parameters": {},
-      "avito_section": {},
-      "housing_group": {
-        "key": "574c9945cbf8fdf7cd969b52db8f21222555d8de7af023c447778b24ee37e4d9"
-      },
-      "source_tags": [
-        "AdStatus",
-        "Address",
-        "Category",
-        "ContactMethod",
-        "ContactPhone",
-        "Decoration",
-        "Description",
-        "Floor",
-        "Floors",
-        "HouseType",
-        "Id",
-        "KitchenSpace",
-        "Latitude",
-        "LivingSpace",
-        "Longitude",
-        "ManagerName",
-        "MarketType",
-        "NewDevelopmentId",
-        "OperationType",
-        "Price",
-        "PropertyRights",
-        "Rooms",
-        "Square",
-        "Status"
-      ],
-      "source_values": {
-        "Id": "13832750",
-        "ContactMethod": "По телефону и в сообщениях",
-        "ManagerName": "Отдел продаж",
-        "ContactPhone": "+78632098967",
-        "Category": "Квартиры",
-        "OperationType": "Продам",
-        "PropertyRights": "Застройщик",
-        "Address": "Аксай, Аксайский район, Ростовская область, Ленина",
-        "Latitude": "47.282374",
-        "Longitude": "39.862154",
-        "Description": "Первый жилой комплекс в Аксае, созданный по принципам ответственного девелопмента.",
-        "Price": "8488300",
-        "Square": "58.54",
         "Decoration": "Без отделки",
         "Floor": "1",
         "Status": "Квартира",

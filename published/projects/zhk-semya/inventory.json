@@ -1,30 +1,30 @@
 {
   "slug": "zhk-semya",
   "project": "ЖК Семья",
-  "checked_at": "2026-12-24T00:20:13+03:00",
-  "source_ads": 271,
-  "full_ads": 271,
+  "checked_at": "2026-12-25T00:20:13+03:00",
+  "source_ads": 270,
+  "full_ads": 270,
   "excluded_ads": 0,
   "unique_plans": 43,
   "source_tag_counts": {
-    "AdStatus": 271,
-    "Address": 271,
-    "ApartmentNumber": 271,
-    "Category": 271,
-    "ContactMethod": 271,
-    "ContactPhone": 271,
-    "Description": 271,
-    "Floor": 271,
-    "Id": 271,
-    "Latitude": 271,
-    "Longitude": 271,
-    "MarketType": 271,
-    "OperationType": 271,
-    "Price": 271,
-    "PropertyRights": 271,
-    "Rooms": 271,
-    "Square": 271,
-    "Status": 271
+    "AdStatus": 270,
+    "Address": 270,
+    "ApartmentNumber": 270,
+    "Category": 270,
+    "ContactMethod": 270,
+    "ContactPhone": 270,
+    "Description": 270,
+    "Floor": 270,
+    "Id": 270,
+    "Latitude": 270,
+    "Longitude": 270,
+    "MarketType": 270,
+    "OperationType": 270,
+    "Price": 270,
+    "PropertyRights": 270,
+    "Rooms": 270,
+    "Square": 270,
+    "Status": 270
   },
   "parameter_catalog": [
     {
@@ -11082,6 +11082,15 @@
         "CeilingHeight": "2.7",
         "BalconyOrLoggiaMulti": [
           "Лоджия"
+        ],
+        "Description": "<strong>Продается уютная 1-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!</strong> Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.<br><br><strong>⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.</strong><br><br><strong>🏠 О квартире:</strong><br>• Кухня с выходом на лоджию, много места под рабочую поверхность<br>• Отдельная гардеробная комната в прихожей.<br>• Светлая спальня 13 кв. м.<br>• Совмещенный санузел.<br>• Большие окна с двухкамерными стеклопакетами.<br>• Высота потолков от стяжки — 2,7 м.<br>• 2 этаж.<br>• Предчистовая отделка: штукатурка стен и стяжка пола.<br><br><strong>🏢 О жилом комплексе:</strong><br>• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.<br>• Панорамное остекление лоджий.<br>• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.<br>• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.<br>• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.<br>• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.<br>• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.<br>• Доступны квартиры в предчистовой отделке и с ремонтом.<br>• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.<br><br><strong>📍 Расположение:</strong><br>• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.<br>• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.<br>• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.<br><br><strong>📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.</strong>",
+        "LivingSpace": "12.9",
+        "KitchenSpace": "11.1",
+        "BathroomMulti": [
+          "Совмещенный"
+        ],
+        "NDAdditionally": [
+          "Гардеробная"
         ]
       },
       "avito_section": {
@@ -11127,166 +11136,6 @@
         "MarketType": "Новостройка",
         "PropertyRights": "Застройщик",
         "ApartmentNumber": "200",
-        "Status": "Квартира",
-        "Address": "Азов, ул. Ленина, д. 279",
-        "Latitude": "47.090678",
-        "Longitude": "39.451411"
-      },
-      "source_description": "",
-      "excluded_from_feed": false
-    },
-    {
-      "id": "6737",
-      "house_id": "",
-      "house": "Дом ",
-      "rooms": "1",
-      "area": "36.50",
-      "floor": "5",
-      "floors": "19",
-      "price": "4927500",
-      "decoration": "Без отделки",
-      "plan_id": "plan-f064660be900",
-      "card_version": "2ed32119ad22c439",
-      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/previews/6737.webp",
-      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/thumbnails/6737.webp",
-      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/images/6737.png",
-      "promotion": null,
-      "source_images": [
-        {
-          "id": "src-134cda5a7bdb",
-          "url": "https://developer.granidevelopment.ru/media/interior/01a0c412-af23-7193-b57e-5696bd73c137/01a0c412-af74-7be3-8762-73be43b4c344_36.5-crop.jpg",
-          "position": 1
-        },
-        {
-          "id": "src-2e7c2b904a47",
-          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_5/01a0c43a-8108-7c4e-aae7-b8d6ecb9dd96_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg",
-          "position": 2
-        }
-      ],
-      "feed_images": [
-        {
-          "id": "brand-card",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/images/6737/2ed32119ad22c439.png",
-          "kind": "generated"
-        },
-        {
-          "id": "asset-asset-768e2a1c36a4",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-first.webp",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-c283ecb249b3720b1d85",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-c283ecb249b3720b1d85.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "asset-asset-3eb75cdd271e",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-facade.webp",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-4ebfd42125be9143dd30",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-4ebfd42125be9143dd30.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "asset-asset-d1f990b8325c",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-playground.webp",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "asset-asset-67e51a10d47f",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-semya/assets/render-evening.webp",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "lib-6758ba2d90d4766b39e3",
-          "url": "https://indigo-feed-studio-gateway.pages.dev/media/uploads/zhk-semya/library/lib-6758ba2d90d4766b39e3.jpg",
-          "kind": "bulk-added"
-        },
-        {
-          "id": "src-134cda5a7bdb",
-          "url": "https://developer.granidevelopment.ru/media/interior/01a0c412-af23-7193-b57e-5696bd73c137/01a0c412-af74-7be3-8762-73be43b4c344_36.5-crop.jpg",
-          "kind": "source"
-        },
-        {
-          "id": "src-2e7c2b904a47",
-          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07826-edc5-7db1-9bf7-7594f70ea116_5/01a0c43a-8108-7c4e-aae7-b8d6ecb9dd96_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0%D0%B6%D0%BA%D0%B0_1_%D1%81%D0%B5%D0%BA_2-9_%D1%8D%D1%82%D0%B0%D0%B6.jpg",
-          "kind": "source"
-        }
-      ],
-      "feed_parameters": {
-        "NewDevelopmentId": "15152371",
-        "Decoration": "Предчистовая",
-        "Courtyard": [
-          "Закрытая территория",
-          "Детская площадка",
-          "Спортивная площадка"
-        ],
-        "PassengerElevator": "1",
-        "FreightElevator": "1",
-        "Floors": "19",
-        "Parking": [
-          "Открытая во дворе"
-        ],
-        "HouseType": "Монолитный",
-        "Description": "<strong>Продается уютная 1-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!</strong> Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.<br><br><strong>⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.</strong><br><br><strong>🏠 О квартире:</strong><br>• Кухня с выходом на лоджию, много места под рабочую поверхность<br>• Отдельная гардеробная комната в прихожей.<br>• Светлая спальня 13 кв. м.<br>• Совмещенный санузел.<br>• Большие окна с двухкамерными стеклопакетами.<br>• Высота потолков от стяжки — 2,7 м.<br>• 5 этаж.<br>• Предчистовая отделка: штукатурка стен и стяжка пола.<br><br><strong>🏢 О жилом комплексе:</strong><br>• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.<br>• Панорамное остекление лоджий.<br>• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.<br>• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.<br>• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.<br>• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.<br>• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.<br>• Доступны квартиры в предчистовой отделке и с ремонтом.<br>• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.<br><br><strong>📍 Расположение:</strong><br>• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.<br>• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.<br>• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.<br><br><strong>📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.</strong><br>",
-        "CeilingHeight": "2.7",
-        "BalconyOrLoggiaMulti": [
-          "Лоджия"
-        ],
-        "LivingSpace": "12.9",
-        "KitchenSpace": "11.1",
-        "BathroomMulti": [
-          "Совмещенный"
-        ],
-        "NDAdditionally": [
-          "Гардеробная"
-        ]
-      },
-      "avito_section": {
-        "section": "1",
-        "housing_id": "15152371"
-      },
-      "housing_group": {
-        "key": "191ef46bfa72dda7abcd5c4c9a699f03fc0a69e2a3f60ee882bf9f4d04f824da",
-        "section": "1",
-        "plan": "developer.granidevelopment.ru/01a07826-edc5-7db1-9bf7-7594f70ea116"
-      },
-      "source_tags": [
-        "AdStatus",
-        "Address",
-        "ApartmentNumber",
-        "Category",
-        "ContactMethod",
-        "ContactPhone",
-        "Description",
-        "Floor",
-        "Id",
-        "Latitude",
-        "Longitude",
-        "MarketType",
-        "OperationType",
-        "Price",
-        "PropertyRights",
-        "Rooms",
-        "Square",
-        "Status"
-      ],
-      "source_values": {
-        "Id": "6737",
-        "AdStatus": "Free",
-        "ContactPhone": "+7(906)1828596",
-        "ContactMethod": "По телефону",
-        "Category": "Квартиры",
-        "OperationType": "Продам",
-        "Price": "4927500",
-        "Rooms": "1",
-        "Square": "36.50",
-        "Floor": "5",
-        "MarketType": "Новостройка",
-        "PropertyRights": "Застройщик",
-        "ApartmentNumber": "230",
         "Status": "Квартира",
         "Address": "Азов, ул. Ленина, д. 279",
         "Latitude": "47.090678",
@@ -33697,6 +33546,18 @@
         "CeilingHeight": "2.7",
         "BalconyOrLoggiaMulti": [
           "Лоджия"
+        ],
+        "Description": "<strong>Продается светлая евро 4-комнатная квартира в ЖК «Семья» на ул. Ленина в Азове. Ремонт в подарок при покупке квартиры!</strong> Рядом школы, детские сады, магазины и сквер. Удобный выезд на развязку Азов — Ростов.<br><br><strong>⚡️ Напишите «ИПОТЕКА» в чат — пришлем персональный расчет и подберем вам новую идеальную квартиру.</strong><br><br><strong>🏠 О квартире:</strong><br>• Большая кухня-столовая 27 кв. м с выходом на лоджию. Комнату удобно разделить на зоны отдыха и приготовления пищи.<br>• Отдельная гардеробная комната в прихожей.<br>• 3 изолированные спальни правильной формы.<br>• Просторный раздельный санузел.<br>• Большие окна с двухкамерными стеклопакетами.<br>• Высота потолков от стяжки — 2,7 м.<br>• 8 этаж.<br>• Предчистовая отделка: штукатурка стен и стяжка пола.<br><br><strong>🏢 О жилом комплексе:</strong><br>• Современный архитектурный стиль: навесной фасад из керамогранита, архитектурная подсветка.<br>• Панорамное остекление лоджий.<br>• Закрытая территория: Въезд через КПП, круглосуточная охрана. Камеры во дворе, в холлах и лифтах.<br>• 2 880 м² ландшафтного озеленения: газоны, деревья и кустарники, брусчатка.<br>• 3 спортивные зоны: стадион, теннисный корт и зона воркаута. Также предусмотрена детская игровая площадка.<br>• Своя котельная на крыше. Терморегуляторы на радиаторах позволят настраивать температуру в каждой комнате.<br>• В каждом подъезде по два лифта. Для велосипедов и сезонных вещей предусмотрены кладовые на нулевом этаже.<br>• Доступны квартиры в предчистовой отделке и с ремонтом.<br>• 190 парковочных мест, в том числе 60 гостевых. Предусмотрена зарядная станция для электромобилей.<br><br><strong>📍 Расположение:</strong><br>• Развитая инфраструктура рядом с домом: в радиусе 500 м — школа, детский сад, магазины и аптеки.<br>• В пешей доступности — сквер «Восток», детская поликлиника № 2, «Магнит», «Пятёрочка», спортивный центр «Китики» и пункты выдачи заказов Ozon и Wildberries.<br>• Остановка автобусов до Ростова-на-Дону — в 50 м от дома. Прямой выезд на развязку Азов — Ростов-на-Дону.<br><br><strong>📞 Позвоните нам — подберем квартиру под ваш запрос и расскажем об акциях.</strong>",
+        "LivingSpace": "33.2",
+        "KitchenSpace": "26.4",
+        "BathroomMulti": [
+          "Раздельный"
+        ],
+        "RoomType": [
+          "Изолированные"
+        ],
+        "NDAdditionally": [
+          "Гардеробная"
         ]
       },
       "avito_section": {

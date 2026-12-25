@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "build_id": "20261223212422",
+  "build_id": "20261224212321",
   "default_project": "novyy-gorizont",
   "projects": [
     {
@@ -44,6 +44,13 @@
       "status": "setup",
       "available": true,
       "base": "projects/zhk-semya"
+    },
+    {
+      "slug": "zhk-blizkiy",
+      "name": "ЖК Близкий",
+      "status": "setup",
+      "available": true,
+      "base": "projects/zhk-blizkiy"
     }
   ]
 }

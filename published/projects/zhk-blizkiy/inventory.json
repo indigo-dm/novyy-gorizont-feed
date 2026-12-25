@@ -1,0 +1,4477 @@
+{
+  "slug": "zhk-blizkiy",
+  "project": "ЖК Близкий",
+  "checked_at": "2026-12-25T00:20:03+03:00",
+  "source_ads": 43,
+  "full_ads": 43,
+  "excluded_ads": 0,
+  "unique_plans": 25,
+  "source_tag_counts": {
+    "AdStatus": 43,
+    "Address": 43,
+    "ApartmentNumber": 43,
+    "Category": 43,
+    "ContactMethod": 43,
+    "ContactPhone": 43,
+    "Description": 43,
+    "Floor": 43,
+    "Id": 43,
+    "Latitude": 43,
+    "Longitude": 43,
+    "MarketType": 43,
+    "OperationType": 43,
+    "Price": 43,
+    "PropertyRights": 43,
+    "Rooms": 43,
+    "Square": 43,
+    "Status": 43
+  },
+  "parameter_catalog": [
+    {
+      "tag": "Floors",
+      "name": "Этажность",
+      "kind": "text",
+      "supported": true
+    },
+    {
+      "tag": "Price",
+      "name": "Цена",
+      "kind": "text",
+      "supported": true
+    },
+    {
+      "tag": "Description",
+      "name": "Описание",
+      "kind": "richtext",
+      "max": 7500,
+      "supported": true
+    },
+    {
+      "tag": "Rooms",
+      "name": "Количество комнат",
+      "kind": "select",
+      "values": [
+        "Студия",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "NewDevelopmentId",
+      "name": "ID новостройки",
+      "kind": "text",
+      "max": 200,
+      "supported": true
+    },
+    {
+      "tag": "Address",
+      "name": "Адрес",
+      "kind": "text",
+      "max": 500,
+      "supported": true
+    },
+    {
+      "tag": "ViewFromWindows",
+      "name": "Вид из окон",
+      "kind": "multi",
+      "values": [
+        "Во двор",
+        "На улицу",
+        "На солнечную сторону"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "PassengerElevator",
+      "name": "Пассажирские лифты",
+      "kind": "select",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "FreightElevator",
+      "name": "Грузовые лифты",
+      "kind": "select",
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "BathroomMulti",
+      "name": "Санузел",
+      "kind": "multi",
+      "values": [
+        "Раздельный",
+        "Совмещенный"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "CeilingHeight",
+      "name": "Высота потолков",
+      "kind": "number",
+      "min": 2,
+      "max": 10,
+      "step": 0.01,
+      "supported": true
+    },
+    {
+      "tag": "KitchenSpace",
+      "name": "Площадь кухни",
+      "kind": "number",
+      "min": 2,
+      "max": 100,
+      "step": 0.01,
+      "supported": true
+    },
+    {
+      "tag": "LivingSpace",
+      "name": "Жилая площадь",
+      "kind": "number",
+      "min": 5,
+      "max": 5000,
+      "step": 0.01,
+      "supported": true
+    },
+    {
+      "tag": "Courtyard",
+      "name": "Двор",
+      "kind": "multi",
+      "values": [
+        "Закрытая территория",
+        "Детская площадка",
+        "Спортивная площадка"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "Parking",
+      "name": "Парковка",
+      "kind": "multi",
+      "values": [
+        "Подземная",
+        "Наземная многоуровневая",
+        "Открытая во дворе",
+        "За шлагбаумом во дворе",
+        "Гостевая"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "RoomType",
+      "name": "Тип комнат",
+      "kind": "multi",
+      "values": [
+        "Изолированные",
+        "Смежные"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "HouseType",
+      "name": "Тип дома",
+      "kind": "select",
+      "values": [
+        "Кирпичный",
+        "Панельный",
+        "Блочный",
+        "Монолитный",
+        "Монолитно-кирпичный"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "Decoration",
+      "name": "Отделка",
+      "kind": "select",
+      "values": [
+        "Без отделки",
+        "Предчистовая",
+        "Чистовая"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "ContactPhone",
+      "name": "Контактный телефон",
+      "kind": "text",
+      "max": 40,
+      "supported": true
+    },
+    {
+      "tag": "ContactMethod",
+      "name": "Способ связи",
+      "kind": "select",
+      "values": [
+        "По телефону и в сообщениях",
+        "По телефону"
+      ],
+      "default": "По телефону",
+      "supported": true
+    },
+    {
+      "tag": "BalconyOrLoggiaMulti",
+      "name": "Балкон или лоджия",
+      "kind": "multi",
+      "values": [
+        "Балкон",
+        "Лоджия"
+      ],
+      "supported": true
+    },
+    {
+      "tag": "VideoURL",
+      "name": "Видео",
+      "kind": "url",
+      "max": 1500,
+      "supported": true
+    },
+    {
+      "tag": "NDAdditionally",
+      "name": "Дополнительно о планировке",
+      "kind": "multi",
+      "values": [
+        "Гардеробная",
+        "Панорамные окна"
+      ],
+      "supported": true
+    }
+  ],
+  "items": [
+    {
+      "id": "6374",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "1",
+      "area": "38.80",
+      "floor": "6",
+      "floors": "9",
+      "price": "5354400",
+      "decoration": "Без отделки",
+      "plan_id": "plan-558004847988",
+      "card_version": "f4b8b76f38ac78a7",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6374.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6374.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6374.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-b9212ba3c545",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b486-bb28-784b-bd69-01a79856f41f/01a0b486-bbde-7ebe-b41e-6a4c79e98bd9_44_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6374/f4b8b76f38ac78a7.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-b9212ba3c545",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b486-bb28-784b-bd69-01a79856f41f/01a0b486-bbde-7ebe-b41e-6a4c79e98bd9_44_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 38.80 м², этаж — 6 из 9. Количество комнат — 1."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6374",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "5354400",
+        "Rooms": "1",
+        "Square": "38.80",
+        "Floor": "6",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "44",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6330",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "1",
+      "area": "39.00",
+      "floor": "1",
+      "floors": "9",
+      "price": "5382000",
+      "decoration": "Без отделки",
+      "plan_id": "plan-56ce7d09f263",
+      "card_version": "4c7166175f8ea3ff",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6330.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6330.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6330.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-ee7307e58b26",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b437-e4bd-7464-8cd8-948436d701c5/01a0b43e-f4c5-7bc1-8394-eb1b9ade7410_1_%D0%BA%D0%B2._1_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6330/4c7166175f8ea3ff.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-ee7307e58b26",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b437-e4bd-7464-8cd8-948436d701c5/01a0b43e-f4c5-7bc1-8394-eb1b9ade7410_1_%D0%BA%D0%B2._1_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 39.00 м², этаж — 1 из 9. Количество комнат — 1."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6330",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "5382000",
+        "Rooms": "1",
+        "Square": "39.00",
+        "Floor": "1",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "1",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6388",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "1",
+      "area": "39.00",
+      "floor": "8",
+      "floors": "9",
+      "price": "5382000",
+      "decoration": "Без отделки",
+      "plan_id": "plan-56ce7d09f263",
+      "card_version": "ab7f8129271615a9",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6388.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6388.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6388.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-c62a65a38b81",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b49f-3a5d-7aaa-a876-ad96c6beecea/01a0b49f-3b57-79ed-b6f2-cf388fe03949_58_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6388/ab7f8129271615a9.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-c62a65a38b81",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b49f-3a5d-7aaa-a876-ad96c6beecea/01a0b49f-3b57-79ed-b6f2-cf388fe03949_58_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 39.00 м², этаж — 8 из 9. Количество комнат — 1."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6388",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "5382000",
+        "Rooms": "1",
+        "Square": "39.00",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "58",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6494",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "2",
+      "area": "56.20",
+      "floor": "8",
+      "floors": "9",
+      "price": "7193600",
+      "decoration": "Без отделки",
+      "plan_id": "plan-fbbadc9b9fbc",
+      "card_version": "77896462a696108b",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6494.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6494.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6494.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-553c9cdd2454",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c455-7f8f-79f2-bdc9-fb1dac6dcb4d/01a0c455-7fd2-750a-a7ca-233de58f6728_128_8-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-a9d2d7776de2",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6494/77896462a696108b.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-553c9cdd2454",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c455-7f8f-79f2-bdc9-fb1dac6dcb4d/01a0c455-7fd2-750a-a7ca-233de58f6728_128_8-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-a9d2d7776de2",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 56.20 м², этаж — 8 из 9. Количество комнат — 2."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6494",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7193600",
+        "Rooms": "2",
+        "Square": "56.20",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "128",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6493",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "2",
+      "area": "58.80",
+      "floor": "8",
+      "floors": "9",
+      "price": "7526400",
+      "decoration": "Без отделки",
+      "plan_id": "plan-cb618d9e75aa",
+      "card_version": "6b639bd41a7a8372",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6493.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6493.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6493.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-2b394723a5fd",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c454-cfd5-796e-b23f-bd5769b3003e/01a0c454-d015-7f08-a9eb-d9fdb91ad953_127_8-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-a9d2d7776de2",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6493/6b639bd41a7a8372.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-2b394723a5fd",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c454-cfd5-796e-b23f-bd5769b3003e/01a0c454-d015-7f08-a9eb-d9fdb91ad953_127_8-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-a9d2d7776de2",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 58.80 м², этаж — 8 из 9. Количество комнат — 2."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6493",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7526400",
+        "Rooms": "2",
+        "Square": "58.80",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "127",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6461",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "2",
+      "area": "58.90",
+      "floor": "4",
+      "floors": "9",
+      "price": "7539200",
+      "decoration": "Без отделки",
+      "plan_id": "plan-acbb9f9c4ef2",
+      "card_version": "931868f5dc4caf99",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6461.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6461.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6461.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-d6d03cdff9e7",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c2aa-5eba-7ede-b43e-dd13e3713076/01a0c2aa-5f10-7372-8a52-3fc13aed2a82_95_4-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-3ffc24446266",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6461/931868f5dc4caf99.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-d6d03cdff9e7",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c2aa-5eba-7ede-b43e-dd13e3713076/01a0c2aa-5f10-7372-8a52-3fc13aed2a82_95_4-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-3ffc24446266",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 58.90 м², этаж — 4 из 9. Количество комнат — 2."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6461",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7539200",
+        "Rooms": "2",
+        "Square": "58.90",
+        "Floor": "4",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "95",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6391",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "2",
+      "area": "59.40",
+      "floor": "8",
+      "floors": "9",
+      "price": "7603200",
+      "decoration": "Без отделки",
+      "plan_id": "plan-1b7f6ef384cc",
+      "card_version": "3cfa77f8c3c5c7ec",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6391.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6391.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6391.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-4d9476363bbd",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4a1-8567-7a1e-8005-09860d1dd549/01a0b4a1-8711-7897-950b-33fbc6d3b82b_61_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6391/3cfa77f8c3c5c7ec.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-4d9476363bbd",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4a1-8567-7a1e-8005-09860d1dd549/01a0b4a1-8711-7897-950b-33fbc6d3b82b_61_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.40 м², этаж — 8 из 9. Количество комнат — 2."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6391",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7603200",
+        "Rooms": "2",
+        "Square": "59.40",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "61",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6343",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "2",
+      "area": "59.50",
+      "floor": "2",
+      "floors": "9",
+      "price": "7616000",
+      "decoration": "Без отделки",
+      "plan_id": "plan-13433f30dde8",
+      "card_version": "a23d29e84be91530",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6343.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6343.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6343.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-9fb1cbf47692",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b44c-b53b-7609-a24d-fc09de76878d/01a0b44c-b675-7bfb-8063-0ef8600415e2_13_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-634f3e57afae",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6343/a23d29e84be91530.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-9fb1cbf47692",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b44c-b53b-7609-a24d-fc09de76878d/01a0b44c-b675-7bfb-8063-0ef8600415e2_13_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-634f3e57afae",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.50 м², этаж — 2 из 9. Количество комнат — 2."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6343",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7616000",
+        "Rooms": "2",
+        "Square": "59.50",
+        "Floor": "2",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "13",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6359",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "2",
+      "area": "59.50",
+      "floor": "4",
+      "floors": "9",
+      "price": "7616000",
+      "decoration": "Без отделки",
+      "plan_id": "plan-13433f30dde8",
+      "card_version": "09bce020c88485e7",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6359.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6359.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6359.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-167d42e6f5b0",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b46c-159d-7781-a43c-2732a5c6b357/01a0b46c-16d1-797e-a51d-d1fa023efaaf_29_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-23612eae546f",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6359/09bce020c88485e7.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-167d42e6f5b0",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b46c-159d-7781-a43c-2732a5c6b357/01a0b46c-16d1-797e-a51d-d1fa023efaaf_29_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-23612eae546f",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.50 м², этаж — 4 из 9. Количество комнат — 2."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6359",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7616000",
+        "Rooms": "2",
+        "Square": "59.50",
+        "Floor": "4",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "29",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6375",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "2",
+      "area": "59.50",
+      "floor": "6",
+      "floors": "9",
+      "price": "7616000",
+      "decoration": "Без отделки",
+      "plan_id": "plan-13433f30dde8",
+      "card_version": "85ad72c9385f9d4b",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6375.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6375.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6375.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-7aacc92bc59f",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b487-3711-71fa-84a9-b4130b893271/01a0b487-37f8-7f34-8944-e7a997c3d909_45_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6375/85ad72c9385f9d4b.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-7aacc92bc59f",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b487-3711-71fa-84a9-b4130b893271/01a0b487-37f8-7f34-8944-e7a997c3d909_45_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.50 м², этаж — 6 из 9. Количество комнат — 2."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6375",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7616000",
+        "Rooms": "2",
+        "Square": "59.50",
+        "Floor": "6",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "45",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6331",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "2",
+      "area": "59.80",
+      "floor": "1",
+      "floors": "9",
+      "price": "7654400",
+      "decoration": "Без отделки",
+      "plan_id": "plan-6e1d5808b7ad",
+      "card_version": "d69eb334dd1f025a",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6331.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6331.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6331.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-d4ddfcb2abcb",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b439-01f2-76fa-98da-d25294248ebb/01a0b43f-0562-7653-8c40-b35b72c73c90_2_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6331/d69eb334dd1f025a.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-d4ddfcb2abcb",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b439-01f2-76fa-98da-d25294248ebb/01a0b43f-0562-7653-8c40-b35b72c73c90_2_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.80 м², этаж — 1 из 9. Количество комнат — 2."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6331",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7654400",
+        "Rooms": "2",
+        "Square": "59.80",
+        "Floor": "1",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "2",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6336",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "2",
+      "area": "61.50",
+      "floor": "1",
+      "floors": "9",
+      "price": "7872000",
+      "decoration": "Без отделки",
+      "plan_id": "plan-6a082e7184e6",
+      "card_version": "494a21faa72c4c5d",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6336.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6336.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6336.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-3775f1f4be71",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b440-b444-7ec4-8c64-0ce5b2bc2c4c/01a0b440-b5a6-79ca-bb5d-f5e09141749c_7_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6336/494a21faa72c4c5d.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-3775f1f4be71",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b440-b444-7ec4-8c64-0ce5b2bc2c4c/01a0b440-b5a6-79ca-bb5d-f5e09141749c_7_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 61.50 м², этаж — 1 из 9. Количество комнат — 2."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6336",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7872000",
+        "Rooms": "2",
+        "Square": "61.50",
+        "Floor": "1",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "7",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6393",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "59.30",
+      "floor": "8",
+      "floors": "9",
+      "price": "7531100",
+      "decoration": "Без отделки",
+      "plan_id": "plan-f1da6fad2211",
+      "card_version": "ab76eaf03a4fe956",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6393.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6393.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6393.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-1daa8cefb8a4",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4a6-1726-75b8-a714-4e2c42244d0c/01a0b4a6-184a-7a1f-8ddd-fa168659e79f_63_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6393/ab76eaf03a4fe956.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-1daa8cefb8a4",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4a6-1726-75b8-a714-4e2c42244d0c/01a0b4a6-184a-7a1f-8ddd-fa168659e79f_63_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.30 м², этаж — 8 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6393",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7531100",
+        "Rooms": "3",
+        "Square": "59.30",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "63",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6345",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "59.40",
+      "floor": "2",
+      "floors": "9",
+      "price": "7543800",
+      "decoration": "Без отделки",
+      "plan_id": "plan-1b7f6ef384cc",
+      "card_version": "cf3eb6c8b1ea33d9",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6345.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6345.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6345.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-d39c821a5c41",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b44d-e20a-76b5-9454-028fbacc8377/01a0b44d-e344-79a1-9378-b798b98920da_15_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-634f3e57afae",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6345/cf3eb6c8b1ea33d9.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-d39c821a5c41",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b44d-e20a-76b5-9454-028fbacc8377/01a0b44d-e344-79a1-9378-b798b98920da_15_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-634f3e57afae",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.40 м², этаж — 2 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6345",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7543800",
+        "Rooms": "3",
+        "Square": "59.40",
+        "Floor": "2",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "15",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6361",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "59.40",
+      "floor": "4",
+      "floors": "9",
+      "price": "7543800",
+      "decoration": "Без отделки",
+      "plan_id": "plan-1b7f6ef384cc",
+      "card_version": "d038a8f00bfe0bd4",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6361.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6361.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6361.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-1ed15f12741a",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b46d-2652-7656-934c-fa79f268b973/01a0b46d-2778-7e60-8a96-dc6fff3682d5_31_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-23612eae546f",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6361/d038a8f00bfe0bd4.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-1ed15f12741a",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b46d-2652-7656-934c-fa79f268b973/01a0b46d-2778-7e60-8a96-dc6fff3682d5_31_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-23612eae546f",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.40 м², этаж — 4 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6361",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7543800",
+        "Rooms": "3",
+        "Square": "59.40",
+        "Floor": "4",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "31",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6377",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "59.40",
+      "floor": "6",
+      "floors": "9",
+      "price": "7543800",
+      "decoration": "Без отделки",
+      "plan_id": "plan-1b7f6ef384cc",
+      "card_version": "a7a49d6b07ae4554",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6377.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6377.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6377.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-3af14948ebca",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b488-5e76-725e-8880-71bd058f9d97/01a0b488-5f17-7796-a95c-a26f9f26b785_47_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6377/a7a49d6b07ae4554.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-3af14948ebca",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b488-5e76-725e-8880-71bd058f9d97/01a0b488-5f17-7796-a95c-a26f9f26b785_47_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.40 м², этаж — 6 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6377",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7543800",
+        "Rooms": "3",
+        "Square": "59.40",
+        "Floor": "6",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "47",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6333",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "59.90",
+      "floor": "1",
+      "floors": "9",
+      "price": "7607300",
+      "decoration": "Без отделки",
+      "plan_id": "plan-675248cf656a",
+      "card_version": "52463f2865821d02",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6333.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6333.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6333.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-6cdbab9ee716",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b43f-899c-7ea5-bdac-a7ea9a4178da/01a0b43f-8aa5-7c54-b0fa-ec26dc5c4772_4_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6333/52463f2865821d02.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-6cdbab9ee716",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b43f-899c-7ea5-bdac-a7ea9a4178da/01a0b43f-8aa5-7c54-b0fa-ec26dc5c4772_4_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 59.90 м², этаж — 1 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6333",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7607300",
+        "Rooms": "3",
+        "Square": "59.90",
+        "Floor": "1",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "4",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6386",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "61.60",
+      "floor": "8",
+      "floors": "9",
+      "price": "7823200",
+      "decoration": "Без отделки",
+      "plan_id": "plan-8b45b8913b5d",
+      "card_version": "f909294d617b735e",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6386.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6386.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6386.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-a67c3965e3c8",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b49e-25fc-7d3d-b35c-5d28aaa669c1/01a0b4a4-f53f-7e60-9206-014f8f6e9494_56_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6386/f909294d617b735e.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-a67c3965e3c8",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b49e-25fc-7d3d-b35c-5d28aaa669c1/01a0b4a4-f53f-7e60-9206-014f8f6e9494_56_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 61.60 м², этаж — 8 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6386",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7823200",
+        "Rooms": "3",
+        "Square": "61.60",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "56",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6338",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "61.80",
+      "floor": "2",
+      "floors": "9",
+      "price": "7848600",
+      "decoration": "Без отделки",
+      "plan_id": "plan-c77cd5e575b6",
+      "card_version": "f762c3e566c8bd57",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6338.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6338.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6338.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-dbfdc3f8948f",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b448-2a9d-7e5c-9c1c-a545880ac5d3/01a0b448-2b9d-7ae5-9f70-347cd142b33f_8_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-634f3e57afae",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6338/f762c3e566c8bd57.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-dbfdc3f8948f",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b448-2a9d-7e5c-9c1c-a545880ac5d3/01a0b448-2b9d-7ae5-9f70-347cd142b33f_8_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-634f3e57afae",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 61.80 м², этаж — 2 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6338",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7848600",
+        "Rooms": "3",
+        "Square": "61.80",
+        "Floor": "2",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "8",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6354",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "61.80",
+      "floor": "4",
+      "floors": "9",
+      "price": "7848600",
+      "decoration": "Без отделки",
+      "plan_id": "plan-c77cd5e575b6",
+      "card_version": "7b727013779f7d2b",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6354.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6354.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6354.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-50861cb035d7",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b469-d0ed-7059-a6bc-62e836abd9ac/01a0b469-d208-77e6-aff1-d129f752e8e6_24_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-23612eae546f",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6354/7b727013779f7d2b.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-50861cb035d7",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b469-d0ed-7059-a6bc-62e836abd9ac/01a0b469-d208-77e6-aff1-d129f752e8e6_24_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-23612eae546f",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 61.80 м², этаж — 4 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6354",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7848600",
+        "Rooms": "3",
+        "Square": "61.80",
+        "Floor": "4",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "24",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6370",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "61.80",
+      "floor": "6",
+      "floors": "9",
+      "price": "7848600",
+      "decoration": "Без отделки",
+      "plan_id": "plan-c77cd5e575b6",
+      "card_version": "0a4392b255e040c8",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6370.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6370.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6370.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-5923e5f57415",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b484-67e8-7026-851f-f4e1b3eeecd4/01a0b484-68ed-78c1-bb49-33db5e1f16ba_40_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6370/0a4392b255e040c8.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-5923e5f57415",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b484-67e8-7026-851f-f4e1b3eeecd4/01a0b484-68ed-78c1-bb49-33db5e1f16ba_40_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 61.80 м², этаж — 6 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6370",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7848600",
+        "Rooms": "3",
+        "Square": "61.80",
+        "Floor": "6",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "40",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6500",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "62.10",
+      "floor": "8",
+      "floors": "9",
+      "price": "7886700",
+      "decoration": "Без отделки",
+      "plan_id": "plan-b8bdae169d9d",
+      "card_version": "28c4689e1bfa920b",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6500.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6500.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6500.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-017967addb8c",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c459-3f19-793b-9188-381a747cf17d/01a0c459-3f5e-7eb6-a9a1-021b54b099a3_134_8-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-a9d2d7776de2",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6500/28c4689e1bfa920b.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-017967addb8c",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c459-3f19-793b-9188-381a747cf17d/01a0c459-3f5e-7eb6-a9a1-021b54b099a3_134_8-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-a9d2d7776de2",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 62.10 м², этаж — 8 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6500",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7886700",
+        "Rooms": "3",
+        "Square": "62.10",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "134",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6334",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "62.30",
+      "floor": "1",
+      "floors": "9",
+      "price": "7912100",
+      "decoration": "Без отделки",
+      "plan_id": "plan-5f41a1a50f13",
+      "card_version": "ba18ccbf339ad584",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6334.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6334.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6334.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-34bc40fee6c9",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b43f-f74f-78c2-b25d-a1065da525aa/01a0b43f-f89a-7627-98e2-86be8f4e6d30_5_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6334/ba18ccbf339ad584.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-34bc40fee6c9",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b43f-f74f-78c2-b25d-a1065da525aa/01a0b43f-f89a-7627-98e2-86be8f4e6d30_5_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 62.30 м², этаж — 1 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6334",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7912100",
+        "Rooms": "3",
+        "Square": "62.30",
+        "Floor": "1",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "5",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6452",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "62.30",
+      "floor": "2",
+      "floors": "9",
+      "price": "7912100",
+      "decoration": "Без отделки",
+      "plan_id": "plan-5f41a1a50f13",
+      "card_version": "377f11242a709671",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6452.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6452.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6452.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-45f96da386cb",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4da-60c4-7eab-aa14-50d3adeec40d/01a0b4da-6102-74d2-ab97-2a884420d202_86_2-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-e8c368f2a848",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_2/01a0b4f0-4dc3-7835-b788-84eee9234d03_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_2.png",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6452/377f11242a709671.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-45f96da386cb",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4da-60c4-7eab-aa14-50d3adeec40d/01a0b4da-6102-74d2-ab97-2a884420d202_86_2-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-e8c368f2a848",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_2/01a0b4f0-4dc3-7835-b788-84eee9234d03_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_2.png",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 62.30 м², этаж — 2 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6452",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7912100",
+        "Rooms": "3",
+        "Square": "62.30",
+        "Floor": "2",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "86",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6468",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "62.30",
+      "floor": "4",
+      "floors": "9",
+      "price": "7912100",
+      "decoration": "Без отделки",
+      "plan_id": "plan-5f41a1a50f13",
+      "card_version": "64cd73ecc70c322a",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6468.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6468.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6468.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-329532c7afe8",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c443-10f0-78ef-b283-e0bf801a3f4e/01a0c443-1149-7eea-9e11-ce7aff57818c_102_4-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-3ffc24446266",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6468/64cd73ecc70c322a.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-329532c7afe8",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c443-10f0-78ef-b283-e0bf801a3f4e/01a0c443-1149-7eea-9e11-ce7aff57818c_102_4-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-3ffc24446266",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 62.30 м², этаж — 4 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6468",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7912100",
+        "Rooms": "3",
+        "Square": "62.30",
+        "Floor": "4",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "102",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6484",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "62.30",
+      "floor": "6",
+      "floors": "9",
+      "price": "7912100",
+      "decoration": "Без отделки",
+      "plan_id": "plan-5f41a1a50f13",
+      "card_version": "538dfb21320b3522",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6484.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6484.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6484.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-32f430835c82",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c44e-3930-796b-974b-d1567a523125/01a0c44e-3972-7d69-9ea6-89204310d0ba_118_6-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-12815dd9f42d",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_6/01a0b4f6-154a-7d09-b887-43d8ae10cabb_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_6.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6484/538dfb21320b3522.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-32f430835c82",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c44e-3930-796b-974b-d1567a523125/01a0c44e-3972-7d69-9ea6-89204310d0ba_118_6-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-12815dd9f42d",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_6/01a0b4f6-154a-7d09-b887-43d8ae10cabb_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_6.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 62.30 м², этаж — 6 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6484",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "7912100",
+        "Rooms": "3",
+        "Square": "62.30",
+        "Floor": "6",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "118",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6495",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "65.70",
+      "floor": "8",
+      "floors": "9",
+      "price": "8212500",
+      "decoration": "Без отделки",
+      "plan_id": "plan-09d24010c8c3",
+      "card_version": "498e62f19c8b8d70",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6495.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6495.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6495.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-f024aee1a946",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c456-0718-7a4f-8a48-f8548b99bb72/01a0c456-075d-773e-85ac-c935b7d9a3db_129_8-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-a9d2d7776de2",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6495/498e62f19c8b8d70.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-f024aee1a946",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c456-0718-7a4f-8a48-f8548b99bb72/01a0c456-075d-773e-85ac-c935b7d9a3db_129_8-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-a9d2d7776de2",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 65.70 м², этаж — 8 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6495",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "8212500",
+        "Rooms": "3",
+        "Square": "65.70",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "129",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6447",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "65.80",
+      "floor": "2",
+      "floors": "9",
+      "price": "8225000",
+      "decoration": "Без отделки",
+      "plan_id": "plan-3c7f10209a4c",
+      "card_version": "bd818f7bee56bffa",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6447.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6447.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6447.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-81c4e999f9e4",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4d7-67f4-7730-ada9-809010f5f4e0/01a0b4d7-6833-7533-b1e5-6cd0d65f43e7_81_2-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-e8c368f2a848",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_2/01a0b4f0-4dc3-7835-b788-84eee9234d03_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_2.png",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6447/bd818f7bee56bffa.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-81c4e999f9e4",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4d7-67f4-7730-ada9-809010f5f4e0/01a0b4d7-6833-7533-b1e5-6cd0d65f43e7_81_2-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-e8c368f2a848",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_2/01a0b4f0-4dc3-7835-b788-84eee9234d03_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_2.png",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 65.80 м², этаж — 2 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6447",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "8225000",
+        "Rooms": "3",
+        "Square": "65.80",
+        "Floor": "2",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "81",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6463",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "65.80",
+      "floor": "4",
+      "floors": "9",
+      "price": "8225000",
+      "decoration": "Без отделки",
+      "plan_id": "plan-3c7f10209a4c",
+      "card_version": "4a856401246939f6",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6463.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6463.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6463.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-ae30e24d3fe9",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c2b7-5db5-7988-878e-8840a9cbb66b/01a0c2b7-5e20-7363-9eb0-02f2f0b71e34_97_4-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-3ffc24446266",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6463/4a856401246939f6.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-ae30e24d3fe9",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c2b7-5db5-7988-878e-8840a9cbb66b/01a0c2b7-5e20-7363-9eb0-02f2f0b71e34_97_4-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-3ffc24446266",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 65.80 м², этаж — 4 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6463",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "8225000",
+        "Rooms": "3",
+        "Square": "65.80",
+        "Floor": "4",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "97",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6479",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "3",
+      "area": "65.80",
+      "floor": "6",
+      "floors": "9",
+      "price": "8225000",
+      "decoration": "Без отделки",
+      "plan_id": "plan-3c7f10209a4c",
+      "card_version": "f1b6b69fb8c97f28",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6479.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6479.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6479.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-589eb1a0f628",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c44b-432d-7d9d-9203-78ef38aea91f/01a0c44b-4378-7962-ba7c-b692f3a58865_113_6-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-12815dd9f42d",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_6/01a0b4f6-154a-7d09-b887-43d8ae10cabb_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_6.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6479/f1b6b69fb8c97f28.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-589eb1a0f628",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c44b-432d-7d9d-9203-78ef38aea91f/01a0c44b-4378-7962-ba7c-b692f3a58865_113_6-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-12815dd9f42d",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_6/01a0b4f6-154a-7d09-b887-43d8ae10cabb_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_6.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 65.80 м², этаж — 6 из 9. Количество комнат — 3."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6479",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "8225000",
+        "Rooms": "3",
+        "Square": "65.80",
+        "Floor": "6",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "113",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6387",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "72.10",
+      "floor": "8",
+      "floors": "9",
+      "price": "8868300",
+      "decoration": "Без отделки",
+      "plan_id": "plan-8fd6b7489d66",
+      "card_version": "bcfd62e5c0b05b57",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6387.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6387.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6387.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-1dfc3ca71a30",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b49e-cbd0-7f0d-9b6a-befd4f025b3b/01a0b49e-cd41-7584-be1a-dd74cfcf912c_57_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6387/bcfd62e5c0b05b57.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-1dfc3ca71a30",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b49e-cbd0-7f0d-9b6a-befd4f025b3b/01a0b49e-cd41-7584-be1a-dd74cfcf912c_57_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 72.10 м², этаж — 8 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6387",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "8868300",
+        "Rooms": "4",
+        "Square": "72.10",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "57",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6339",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "72.20",
+      "floor": "2",
+      "floors": "9",
+      "price": "8880600",
+      "decoration": "Без отделки",
+      "plan_id": "plan-afe8e7da9647",
+      "card_version": "56d161f3b8e55713",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6339.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6339.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6339.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-5f6246d1adfc",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b448-e91b-7156-b641-aa8017a987ab/01a0b448-ea6c-79ad-beee-c7a0b996cfa0_9_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-634f3e57afae",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6339/56d161f3b8e55713.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-5f6246d1adfc",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b448-e91b-7156-b641-aa8017a987ab/01a0b448-ea6c-79ad-beee-c7a0b996cfa0_9_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-634f3e57afae",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 72.20 м², этаж — 2 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6339",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "8880600",
+        "Rooms": "4",
+        "Square": "72.20",
+        "Floor": "2",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "9",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6355",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "72.20",
+      "floor": "4",
+      "floors": "9",
+      "price": "8880600",
+      "decoration": "Без отделки",
+      "plan_id": "plan-afe8e7da9647",
+      "card_version": "73ef1e45967adc06",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6355.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6355.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6355.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-3298c09ece32",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b46a-442f-7edc-8971-d44d6decf4b1/01a0b46a-4550-70d2-8012-d8ab3e85d1cc_25_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-23612eae546f",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6355/73ef1e45967adc06.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-3298c09ece32",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b46a-442f-7edc-8971-d44d6decf4b1/01a0b46a-4550-70d2-8012-d8ab3e85d1cc_25_%D0%BA%D0%B2,_4_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-23612eae546f",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_4/01a0b4cc-4e88-7be7-995d-51479cc88ac0_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-4.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 72.20 м², этаж — 4 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6355",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "8880600",
+        "Rooms": "4",
+        "Square": "72.20",
+        "Floor": "4",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "25",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6371",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "72.20",
+      "floor": "6",
+      "floors": "9",
+      "price": "8880600",
+      "decoration": "Без отделки",
+      "plan_id": "plan-afe8e7da9647",
+      "card_version": "e479fddf0b26b7db",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6371.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6371.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6371.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-dfc4cde4fb8d",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b485-11ed-778e-856b-2ce4d03dd7f4/01a0b485-1315-78a4-97c4-0d01ca3ca4b8_41_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6371/e479fddf0b26b7db.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-dfc4cde4fb8d",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b485-11ed-778e-856b-2ce4d03dd7f4/01a0b485-1315-78a4-97c4-0d01ca3ca4b8_41_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 72.20 м², этаж — 6 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6371",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "8880600",
+        "Rooms": "4",
+        "Square": "72.20",
+        "Floor": "6",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "41",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6335",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "72.40",
+      "floor": "1",
+      "floors": "9",
+      "price": "8905200",
+      "decoration": "Без отделки",
+      "plan_id": "plan-37c7becadfe7",
+      "card_version": "fff7f9674c4562c4",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6335.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6335.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6335.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-6f13060ca94c",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b440-5c1d-73d5-8148-59c973064d2e/01a0b440-5d7a-79ba-be14-69b614dc1729_6_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6335/fff7f9674c4562c4.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-6f13060ca94c",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b440-5c1d-73d5-8148-59c973064d2e/01a0b440-5d7a-79ba-be14-69b614dc1729_6_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 72.40 м², этаж — 1 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6335",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "8905200",
+        "Rooms": "4",
+        "Square": "72.40",
+        "Floor": "1",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "6",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6392",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "76.80",
+      "floor": "8",
+      "floors": "9",
+      "price": "9446400",
+      "decoration": "Без отделки",
+      "plan_id": "plan-5f21151bfeb3",
+      "card_version": "a183fef5d4530190",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6392.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6392.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6392.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-c771292e78e9",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4a5-9a05-7dd6-bb24-b05add241d04/01a0b4a5-9b75-7df7-bab9-02f75e1cab76_62_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6392/a183fef5d4530190.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-c771292e78e9",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4a5-9a05-7dd6-bb24-b05add241d04/01a0b4a5-9b75-7df7-bab9-02f75e1cab76_62_%D0%BA%D0%B2,_8_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-de5802036718",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_8/01a0b4cd-2c6f-723c-aaa0-0e6d4eb6272c_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-8.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 76.80 м², этаж — 8 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6392",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "9446400",
+        "Rooms": "4",
+        "Square": "76.80",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "62",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6344",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "76.90",
+      "floor": "2",
+      "floors": "9",
+      "price": "9458700",
+      "decoration": "Без отделки",
+      "plan_id": "plan-74821dd07673",
+      "card_version": "912f18f12f0d528e",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6344.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6344.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6344.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-e80d40f1c6cc",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b44d-5aeb-7ecf-abc3-a056f819ea59/01a0b44d-5c2a-7140-a82b-1b0175b1eb08_14_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-634f3e57afae",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6344/912f18f12f0d528e.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-e80d40f1c6cc",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b44d-5aeb-7ecf-abc3-a056f819ea59/01a0b44d-5c2a-7140-a82b-1b0175b1eb08_14_%D0%BA%D0%B2,_2_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-634f3e57afae",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_2/01a0b4c8-4195-7678-b43d-181fca7de3a4_2026-09-18_16.50.01.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 76.90 м², этаж — 2 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6344",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "9458700",
+        "Rooms": "4",
+        "Square": "76.90",
+        "Floor": "2",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "14",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6376",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "76.90",
+      "floor": "6",
+      "floors": "9",
+      "price": "9458700",
+      "decoration": "Без отделки",
+      "plan_id": "plan-74821dd07673",
+      "card_version": "819e570a34ee0f37",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6376.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6376.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6376.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-1ebc7f6e7248",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b487-c2af-7835-b18f-25257ee400e6/01a0b487-c3a4-7c44-ae59-2d6773608ce4_46_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6376/819e570a34ee0f37.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-1ebc7f6e7248",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b487-c2af-7835-b18f-25257ee400e6/01a0b487-c3a4-7c44-ae59-2d6773608ce4_46_%D0%BA%D0%B2,_6_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-80559f0eabfb",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_6/01a0b4cc-cc3e-748d-8022-cb2bf7122ac5_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_1_%D1%8D%D1%82%D0%B0%D0%B6_6_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%289%29.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 76.90 м², этаж — 6 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6376",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "9458700",
+        "Rooms": "4",
+        "Square": "76.90",
+        "Floor": "6",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "46",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6332",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "77.30",
+      "floor": "1",
+      "floors": "9",
+      "price": "9507900",
+      "decoration": "Без отделки",
+      "plan_id": "plan-9edcc82bd068",
+      "card_version": "0f0172d095b6279a",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6332.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6332.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6332.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-34c98eb585a5",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b439-f228-7b3a-8ce5-5c99e6069fd3/01a0b43f-18e9-746c-b706-d61583b1e4d0_3_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6332/0f0172d095b6279a.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-34c98eb585a5",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b439-f228-7b3a-8ce5-5c99e6069fd3/01a0b43f-18e9-746c-b706-d61583b1e4d0_3_%D0%BA%D0%B2,_1_%D1%8D%D1%82-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-8b80cbcc9463",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07814-0eca-7c98-8f38-7160c1f04720_1/01a0b42c-6f9b-7475-807a-26a18f26ddc2_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F-1-%D1%8D%D1%82%D0%B0%D0%B6-1.jpg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 77.30 м², этаж — 1 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "683f22b8da0b3754a68e7da6efe53148caa5099bc3ca6bf7f526fe007c25929e",
+        "plan": "developer.granidevelopment.ru/01a07814-0eca-7c98-8f38-7160c1f04720"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6332",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "9507900",
+        "Rooms": "4",
+        "Square": "77.30",
+        "Floor": "1",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "3",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6499",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "77.80",
+      "floor": "8",
+      "floors": "9",
+      "price": "9569400",
+      "decoration": "Без отделки",
+      "plan_id": "plan-7619e307bbec",
+      "card_version": "e764525b667d3218",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6499.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6499.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6499.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-b2c60825f747",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c458-7e6d-7ea0-a171-2cb4523b9b96/01a0c458-7ef4-7724-941d-8d16f31e9351_133_8-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-a9d2d7776de2",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6499/e764525b667d3218.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-b2c60825f747",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c458-7e6d-7ea0-a171-2cb4523b9b96/01a0c458-7ef4-7724-941d-8d16f31e9351_133_8-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-a9d2d7776de2",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_8/01a0b4f6-6577-7762-8493-87432eadc8ce_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_8.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 77.80 м², этаж — 8 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6499",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "9569400",
+        "Rooms": "4",
+        "Square": "77.80",
+        "Floor": "8",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "133",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6451",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "77.90",
+      "floor": "2",
+      "floors": "9",
+      "price": "9581700",
+      "decoration": "Без отделки",
+      "plan_id": "plan-84d1138d31db",
+      "card_version": "01e319c118af08c8",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6451.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6451.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6451.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-0605022b6985",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4d9-df7f-79c0-ae51-ad04f7fc71a1/01a0b4d9-dfd5-7e1a-8223-1f156235c40f_85_2-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-e8c368f2a848",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_2/01a0b4f0-4dc3-7835-b788-84eee9234d03_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_2.png",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6451/01e319c118af08c8.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-0605022b6985",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0b4d9-df7f-79c0-ae51-ad04f7fc71a1/01a0b4d9-dfd5-7e1a-8223-1f156235c40f_85_2-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-e8c368f2a848",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_2/01a0b4f0-4dc3-7835-b788-84eee9234d03_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_2.png",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 77.90 м², этаж — 2 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6451",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "9581700",
+        "Rooms": "4",
+        "Square": "77.90",
+        "Floor": "2",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "85",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6467",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "77.90",
+      "floor": "4",
+      "floors": "9",
+      "price": "9581700",
+      "decoration": "Без отделки",
+      "plan_id": "plan-84d1138d31db",
+      "card_version": "d549965b80fe24c5",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6467.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6467.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6467.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-376661402a0b",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c442-3aec-7c9c-b055-c5cedc46baf1/01a0c442-3b47-7637-99e6-60b437e2b4b1_101_4-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-3ffc24446266",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6467/d549965b80fe24c5.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-376661402a0b",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c442-3aec-7c9c-b055-c5cedc46baf1/01a0c442-3b47-7637-99e6-60b437e2b4b1_101_4-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-3ffc24446266",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_4/01a0b4f5-1ed0-7bc0-a540-ee0238aee4f4_%D0%9F%D0%9E%D0%AD%D0%A2%D0%90%D0%96%D0%9A%D0%90_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_4_%E2%80%94_%D0%BA%D0%BE%D0%BF%D0%B8%D1%8F_%282%29.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 77.90 м², этаж — 4 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6467",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "9581700",
+        "Rooms": "4",
+        "Square": "77.90",
+        "Floor": "4",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "101",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    },
+    {
+      "id": "6483",
+      "house_id": "",
+      "house": "Дом ",
+      "rooms": "4",
+      "area": "77.90",
+      "floor": "6",
+      "floors": "9",
+      "price": "9581700",
+      "decoration": "Без отделки",
+      "plan_id": "plan-84d1138d31db",
+      "card_version": "be496f073e3b689a",
+      "image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/previews/6483.webp",
+      "thumbnail": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/thumbnails/6483.webp",
+      "final_image": "https://feed-api.indigo-dm.ru/media/projects/zhk-blizkiy/images/6483.png",
+      "promotion": null,
+      "source_images": [
+        {
+          "id": "src-ecd9a9b0000b",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c44d-b52b-7055-9ac4-97b42d0fee42/01a0c44d-b576-7181-b548-63610529236a_117_6-crop.jpg",
+          "position": 1
+        },
+        {
+          "id": "src-12815dd9f42d",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_6/01a0b4f6-154a-7d09-b887-43d8ae10cabb_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_6.jpeg",
+          "position": 2
+        }
+      ],
+      "feed_images": [
+        {
+          "id": "brand-card",
+          "url": "https://indigo-feed-studio-gateway.pages.dev/media/projects/zhk-blizkiy/images/6483/be496f073e3b689a.png",
+          "kind": "generated"
+        },
+        {
+          "id": "src-ecd9a9b0000b",
+          "url": "https://developer.granidevelopment.ru/media/interior/01a0c44d-b52b-7055-9ac4-97b42d0fee42/01a0c44d-b576-7181-b548-63610529236a_117_6-crop.jpg",
+          "kind": "source"
+        },
+        {
+          "id": "src-12815dd9f42d",
+          "url": "https://developer.granidevelopment.ru/media/section_floor/01a07815-64c2-74d5-9bb5-8de566af3360_6/01a0b4f6-154a-7d09-b887-43d8ae10cabb_%D0%A1%D0%B5%D0%BA%D1%86%D0%B8%D1%8F_2_%D1%8D%D1%82%D0%B0%D0%B6_6.jpeg",
+          "kind": "source"
+        }
+      ],
+      "feed_parameters": {
+        "NewDevelopmentId": "15973683",
+        "Floors": "9",
+        "HouseType": "Монолитно-кирпичный",
+        "Description": "Квартира в ЖК «Близкий», Батайск, микрорайон Авиагородок. Площадь — 77.90 м², этаж — 6 из 9. Количество комнат — 4."
+      },
+      "avito_section": {},
+      "housing_group": {
+        "key": "dab8042adcba796edc5015e8d06c041e52cabe9c00ab0e7959b01fc74a3f273b",
+        "plan": "developer.granidevelopment.ru/01a07815-64c2-74d5-9bb5-8de566af3360"
+      },
+      "source_tags": [
+        "AdStatus",
+        "Address",
+        "ApartmentNumber",
+        "Category",
+        "ContactMethod",
+        "ContactPhone",
+        "Description",
+        "Floor",
+        "Id",
+        "Latitude",
+        "Longitude",
+        "MarketType",
+        "OperationType",
+        "Price",
+        "PropertyRights",
+        "Rooms",
+        "Square",
+        "Status"
+      ],
+      "source_values": {
+        "Id": "6483",
+        "AdStatus": "Free",
+        "ContactPhone": "+7(906)1864185",
+        "ContactMethod": "По телефону",
+        "Category": "Квартиры",
+        "OperationType": "Продам",
+        "Price": "9581700",
+        "Rooms": "4",
+        "Square": "77.90",
+        "Floor": "6",
+        "MarketType": "Новостройка",
+        "PropertyRights": "Застройщик",
+        "ApartmentNumber": "117",
+        "Status": "Квартира",
+        "Address": "Батайск, Микрорайон Авиагородок, 35",
+        "Latitude": "47.123643",
+        "Longitude": "39.776814"
+      },
+      "source_description": "",
+      "excluded_from_feed": false
+    }
+  ]
+}
