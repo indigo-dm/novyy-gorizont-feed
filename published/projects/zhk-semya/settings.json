@@ -3413,6 +3413,22 @@
           "6705"
         ],
         "exclude_ids": []
+      },
+      {
+        "id": "parameter-rule-1798188591787",
+        "name": "Контактный телефон",
+        "enabled": true,
+        "values": {
+          "ContactPhone": "+7(863)2042835"
+        },
+        "house_ids": [],
+        "rooms": [],
+        "floors": [],
+        "plan_ids": [],
+        "area_min": null,
+        "area_max": null,
+        "include_ids": [],
+        "exclude_ids": []
       }
     ]
   },

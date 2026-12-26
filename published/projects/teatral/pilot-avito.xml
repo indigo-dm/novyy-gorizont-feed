@@ -99,57 +99,6 @@
     <VideoURL>https://rutube.ru/shorts/5ceb3098f27243772def9b3f3b5ef6a6/</VideoURL>
   </Ad>
   <Ad>
-    <Id>10479560</Id>
-    <ContactMethod>По телефону и в сообщениях</ContactMethod>
-    <ManagerName>Отдел продаж</ManagerName>
-    <ContactPhone>+78632043586</ContactPhone>
-    <Category>Квартиры</Category>
-    <OperationType>Продам</OperationType>
-    <PropertyRights>Застройщик</PropertyRights>
-    <Address>Ростов-на-Дону, улица Максима Горького, 295, Ростовская область</Address>
-    <Latitude>47.232951</Latitude>
-    <Longitude>39.742723</Longitude>
-    <Description>Закрытие продаж! Последние квартиры в статусной локации Ростова.&lt;br&gt;Продается большая светлая 2-комнатная квартира 70,2 кв.м. в новостройке в центре Ростова. Дом сдан.&lt;br&gt;&lt;br&gt;Планировка&lt;br&gt;– 2 изолированные комнаты&lt;br&gt;– кухня 15,6 кв.м.&lt;br&gt;– 2 санузла&lt;br&gt;– панорамные окна&lt;br&gt;– 6 этаж&lt;br&gt;&lt;br&gt;Локация&lt;br&gt;Угол ул. М. Горького/ул. Ченцова. В шаговой доступности:&lt;br&gt;– Школа - 2 мин.&lt;br&gt;– Детский сад - 5 мин.&lt;br&gt;– Медицинский центр - 3 мин.&lt;br&gt;– Ул. Пушкинская - 3 мин.&lt;br&gt;– Парк Революции - 4 мин.&lt;br&gt;&lt;br&gt;ЖК "Театрал"&lt;br&gt;Дом бизнес-класса с выразительной архитектурой в центре Ростова. &lt;br&gt;• Премиум локация&lt;br&gt;• Собственная котельная&lt;br&gt;• 5-6 квартир на этаже&lt;br&gt;• Закрытая территория&lt;br&gt;• Впечатляющие стильные холлы&lt;br&gt;• Подземный паркинг&lt;br&gt;• Ландшафтный дизайн внутреннего пространства, зоны отдыха из природных материалов для жителей всех возрастов&lt;br&gt;• Кафе, супермаркеты на 1 этаже&lt;br&gt;&lt;br&gt;Напишите или позвоните нам, и менеджер отдела продаж подберет идеальный вариант для нового сценария вашей жизни!</Description>
-    <Price>14742000</Price>
-    <Square>70.2</Square>
-    <Decoration>Без отделки</Decoration>
-    <Floor>6</Floor>
-    <Status>Квартира</Status>
-    <MarketType>Новостройка</MarketType>
-    <NewDevelopmentId>4974615</NewDevelopmentId>
-    <Rooms>2</Rooms>
-    <BuiltYear>2024</BuiltYear>
-    <KitchenSpace />
-    <LivingSpace />
-    <Floors>17</Floors>
-    <HouseType>Монолитно-кирпичный</HouseType>
-    <BalconyOrLoggiaMulti>
-      <Option>Лоджия</Option>
-    </BalconyOrLoggiaMulti>
-    <Images>
-      <Image url="https://indigo-feed-studio-gateway.pages.dev/media/projects/teatral/images/10479560/dc54173d705b1025.png" />
-      <Image url="https://pb12296.profitbase.ru/uploads/preset/12296/62beaad9bd078.png" />
-      <Image url="https://pb12296.profitbase.ru/uploads/house/12296/62a047cd2e4b5.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/631746ab9a20d.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/67593c822f481.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/67593c9ef2f01.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/67593cb07028e.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/67593cbf7d684.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/67593ce227fbf.jpg" />
-      <Image url="https://pb12296.profitbase.ru/uploads/building_image/12296/675942d897cf8.JPG" />
-      <Image url="https://pb12296.profitbase.ru/uploads/layout/12296/62bef48708247.png" />
-    </Images>
-    <RoomType>
-      <Option>изолированные</Option>
-    </RoomType>
-    <BathroomMulti>
-      <Option>Совмещенный</Option>
-      <Option>Раздельный</Option>
-    </BathroomMulti>
-    <AdStatus>Free</AdStatus>
-    <VideoURL>https://rutube.ru/shorts/5ceb3098f27243772def9b3f3b5ef6a6/</VideoURL>
-  </Ad>
-  <Ad>
     <Id>10479540</Id>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <ManagerName>Отдел продаж</ManagerName>

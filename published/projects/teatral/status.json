@@ -1,11 +1,11 @@
 {
   "slug": "teatral",
   "project": "ЖК Театрал",
-  "checked_at": "2026-12-25T00:19:00+03:00",
-  "source_ads": 18,
-  "full_ads": 18,
+  "checked_at": "2026-12-26T00:18:56+03:00",
+  "source_ads": 17,
+  "full_ads": 17,
   "excluded_ads": 0,
-  "unique_plans": 14,
+  "unique_plans": 13,
   "active_promotions": 0,
   "publish_ready": false,
   "mode": "full-demo"
