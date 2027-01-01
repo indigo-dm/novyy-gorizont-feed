@@ -1,0 +1,167 @@
+{
+  "project": "ЖК Семья",
+  "slug": "zhk-semya",
+  "upload_url": "https://github.com/indigo-dm/novyy-gorizont-feed/upload/main/projects/zhk-semya/assets",
+  "upload_service_url": "https://feed-api.indigo-dm.ru",
+  "items": [
+    {
+      "key": "asset-15484805f551",
+      "name": "Ключевой рендер",
+      "description": "Главное изображение проекта в левой части макета.",
+      "filename": "key-render.webp",
+      "required": true,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/key-render.webp",
+      "active_for": [
+        "key_render"
+      ],
+      "uploaded": false
+    },
+    {
+      "key": "asset-145770c269c5",
+      "name": "Логотип",
+      "description": "Основной логотип объекта для брендированных карточек.",
+      "filename": "logo.svg",
+      "required": true,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/logo.svg",
+      "active_for": [
+        "logo"
+      ],
+      "uploaded": false
+    },
+    {
+      "key": "asset-3eb75cdd271e",
+      "name": "Фоновый рендер",
+      "description": "Изображение, используемое фоном брендированной карточки.",
+      "filename": "render-facade.webp",
+      "required": true,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/render-facade.webp",
+      "active_for": [
+        "background_render"
+      ],
+      "uploaded": false
+    },
+    {
+      "key": "asset-96baae2bd2cc",
+      "name": "Семья · тёмный",
+      "description": "Дополнительный вариант фирменного логотипа объекта.",
+      "filename": "logo-dark.svg",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/logo-dark.svg",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-a6c831c81b45",
+      "name": "Застройщик РСК",
+      "description": "Дополнительный вариант фирменного логотипа объекта.",
+      "filename": "logo-rsk.svg",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/logo-rsk.svg",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-dea05b75971c",
+      "name": "Въезд на территорию",
+      "description": "Дополнительный фирменный рендер объекта.",
+      "filename": "render-entrance.webp",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/render-entrance.webp",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-67e51a10d47f",
+      "name": "Вечерняя подсветка",
+      "description": "Дополнительный фирменный рендер объекта.",
+      "filename": "render-evening.webp",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/render-evening.webp",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-768e2a1c36a4",
+      "name": "Первая очередь",
+      "description": "Дополнительный фирменный рендер объекта.",
+      "filename": "render-first.webp",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/render-first.webp",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-d1f990b8325c",
+      "name": "Детская площадка",
+      "description": "Дополнительный фирменный рендер объекта.",
+      "filename": "render-playground.webp",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/render-playground.webp",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-7face4a4fe83",
+      "name": "Вид с улицы",
+      "description": "Дополнительный фирменный рендер объекта.",
+      "filename": "render-street.webp",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/render-street.webp",
+      "active_for": [],
+      "uploaded": false
+    },
+    {
+      "key": "asset-083721889688",
+      "name": "Вид из квартиры",
+      "description": "Дополнительный фирменный рендер объекта.",
+      "filename": "render-view.webp",
+      "required": false,
+      "exists": true,
+      "url": "https://feed-api.indigo-dm.ru/media/projects/zhk-semya/assets/render-view.webp",
+      "active_for": [],
+      "uploaded": false
+    }
+  ],
+  "current": {
+    "logo": "logo.svg",
+    "key_render": "key-render.webp",
+    "background_render": "render-facade.webp"
+  },
+  "brand": {
+    "green": "#054B7D",
+    "background_color": "#222A30",
+    "text_color": "#FFFFFF",
+    "subtitle_color": "#054B7D",
+    "promotion_frame_color": "#054B7D",
+    "promotion_text_color": "#FFFFFF",
+    "green_dark": "#222A30",
+    "gold": "#054B7D",
+    "gray": "#222A30",
+    "white": "#FFFFFF",
+    "font": "Manrope",
+    "palette": [
+      {
+        "name": "Синий",
+        "value": "#054B7D"
+      },
+      {
+        "name": "Белый",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "Графитовый",
+        "value": "#222A30"
+      }
+    ]
+  }
+}
